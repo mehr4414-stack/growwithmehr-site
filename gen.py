@@ -11,7 +11,7 @@ FV = "https://www.fiverr.com/mehrali155"
 TODAY = "2026-12-02"
 GA = "G-DQG5YNVCXX"
 OG = SITE + "/images/og-growwithmehr.png"
-V = "20261202c"
+V = "20261203a"
 e = html.escape
 SAMEAS = [FV, "https://medium.com/@mehr4414", "https://dev.to/mehrali155", "https://www.behance.net/mehrali12",
           "https://about.me/mehrali", "https://linktr.ee/mehrali155", "https://www.crunchbase.com/organization/grow-with-mehr",
