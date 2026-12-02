@@ -1,0 +1,314 @@
+# -*- coding: utf-8 -*-
+"""Site content. Prices and package text come from Mehr's live Fiverr gigs (checked 2 Dec 2026).
+Reviews are copied word for word from his public Fiverr reviews."""
+
+YE = "Year-end offer price on Fiverr"
+
+GIGS = {
+ "youtube-ads": dict(name="YouTube video promotion", slug="do-top-youtube-channel-promotion",
+   one="Google Ads that show your video to viewers in your niche, worldwide. Ad spend included.",
+   long="Send your link and I run Google Ads campaigns that put your video in front of people interested in your niche: music, vlogs, gaming, podcasts, tutorials or business content. Ad spend is included in the price. Views, subscribers and engagement depend on your video, so fixed numbers aren’t guaranteed.",
+   price_note=YE, pk=[("Basic", 10, "Promote 1 video to 1,000 niche-related viewers worldwide"),
+                      ("Standard", 30, "Promote 1 video to 2,000 niche-related viewers worldwide"),
+                      ("Premium", 90, "Promote 1 video to 6,000 niche-related viewers worldwide")]),
+ "music": dict(name="Music video promotion", slug="do-mega-youtube-video-promotion-to-music-lovers",
+   one="Ads aimed at music fans, for artists, labels and new releases.",
+   long="For artists and labels. I target audiences with music interests through Google Ads in-stream and in-feed placements, alongside social media posts. No fixed or guaranteed views, likes or subscribers.",
+   price_note="Ad spend included", pk=[("Basic", 15, "Promote 1 video to 1,000 music lovers worldwide"),
+                      ("Standard", 60, "Promote 1 video to 4,000 music lovers worldwide"),
+                      ("Premium", 145, "Promote 1 video to 10,000 music lovers worldwide")]),
+ "shorts": dict(name="YouTube Shorts promotion", slug="do-youtube-shorts-video-promotion",
+   one="Google Ads for your Shorts, shown to viewers interested in your niche.",
+   long="I review your Short and who it’s for, research matching interests, then set up, run and adjust a Google Ads campaign, with a summary at the end. Ad spend is included; you only send the link. No bots, click farms or view exchanges.",
+   price_note=YE, pk=[("Basic", 10, "Promote 1 Short to 1,000 people worldwide"),
+                      ("Standard", 45, "Promote 1 Short to 3,000 people worldwide"),
+                      ("Premium", 85, "Promote 1 Short to 6,000 people worldwide")]),
+ "podcast": dict(name="Podcast video promotion", slug="promote-your-youtube-podcast-videos-to-relevant-audiences",
+   one="Ads for podcast episodes, targeted by topic and audience interest.",
+   long="A targeted Google Ads campaign for one podcast episode, built around its topic, language, niche and audience interests, monitored and refined while it runs, with a final summary.",
+   price_note=YE, pk=[("Starter", 10, "Promote 1 podcast video to a worldwide audience of 1,000+ people"),
+                      ("Expanded", 45, "Promote 1 podcast video to a worldwide audience of 3,000+ people"),
+                      ("Premium", 90, "Promote 1 podcast video to a worldwide audience of 6,000+ people")]),
+ "multi": dict(name="Promote several videos at once", slug="promote-multiple-youtube-videos-with-google-ads",
+   one="One order, a Google Ads campaign for each of 2, 3 or 5 videos.",
+   long="Setup and management for each included video, with targeting by interests, topics, audience signals and placements, and a final performance summary. This is paid advertising, not organic promotion.",
+   price_note="Ad spend included", pk=[("2 videos", 30, "2 videos, 1,000+ people per video, worldwide"),
+                      ("3 videos", 45, "3 videos, 1,000+ people per video, worldwide"),
+                      ("5 videos", 75, "5 videos, 1,000+ people per video, worldwide")]),
+ "niche-targeted": dict(name="USA-targeted YouTube promotion", slug="do-targeted-countries-youtube-promotion",
+   one="Ads shown only to viewers in the United States.",
+   long="Your video advertised to viewers in the US, mainly through Google Ads in-stream and in-feed ads, plus niche-related playlists and social posts. US viewers cost more to reach than worldwide audiences. Drugs, gambling and explicit content aren’t accepted. No fixed or guaranteed numbers.",
+   price_note="Ad spend included", pk=[("USA Tester", 125, "Promote 1 video to 1,000 viewers in the USA"),
+                      ("USA Potential", 245, "Promote 1 video to 2,000 viewers in the USA"),
+                      ("USA King Maker", 625, "Promote 1 video to 5,000 viewers in the USA")]),
+ "organic": dict(name="Organic YouTube promotion", slug="promote-your-youtube-video-in-usa-and-canada",
+   one="Discovery through niche-related playlists, suggested videos and web placements.",
+   long="Promotion through niche-related playlists, suggested and related videos and website placements, aimed at more traffic and engagement over time. No fixed or guaranteed views or subscribers.",
+   price_note="Prices on Fiverr", pk=[("Tester", 20, "Promotion to 1,000 people worldwide"),
+                      ("Average", 55, "Promotion to 3,000 people worldwide"),
+                      ("Diamond", 115, "Promotion to 6,000 people worldwide")]),
+ "google-ads": dict(name="Google Ads setup for your YouTube videos", slug="set-up-google-ads-for-your-youtube-videos",
+   one="Video campaigns built in your own Google Ads account. Ad spend paid by you.",
+   long="I set up and manage a YouTube video campaign in your own Google Ads account: audience and keyword targeting, demographics, budget and bidding, and optimisation for cost per view. The price covers setup and management only; you choose and pay your ad budget directly to Google.",
+   price_note="Ad spend not included", pk=[("Starter", 155, "1 video campaign, one target segment, no management"),
+                      ("Viral", 295, "1 optimised campaign, 3 target segments, 7 days management"),
+                      ("Sales maker", 495, "1 optimised campaign, up to 6 segments, 14 days management")]),
+ "search-ads": dict(name="Google Search Ads (PPC)", slug="setup-google-search-ads-adwords-ppc-campaigns",
+   one="Search campaigns with keyword research, ad copy and bid management.",
+   long="A Google Search campaign built from scratch: keyword research, ad copy, audience targeting, negative keywords and placements, bids, devices and country targeting. Ad spend not included.",
+   price_note="Ad spend not included", pk=[("Basic", 105, "Setup of 1 Google Search Ads campaign"),
+                      ("Standard", 345, "Setup + 7 days management and optimisation"),
+                      ("Premium", 995, "Setup + 30 days management and optimisation")]),
+ "tracking": dict(name="Google Ads conversion tracking", slug="set-up-or-fix-google-ads-conversion-tracking-with-gtm",
+   one="Set up or fix conversion tracking with Google Tag Manager and GA4.",
+   long="Track the actions that matter, like form leads, purchases, calls, bookings and sign-ups, with Google Ads conversion actions, GTM tags and triggers, GA4 events and full testing for missing or duplicate firing.",
+   price_note="Prices on Fiverr", pk=[("Essential", 55, "Set up or fix 1 conversion goal with GTM, tested"),
+                      ("Business", 145, "Up to 3 conversion goals with GTM, GA4 and testing"),
+                      ("Advanced", 245, "Up to 5 goals with GTM, GA4 and ecommerce tracking")]),
+ "consulting": dict(name="Google Ads and YouTube ads coaching", slug="teach-google-ads-youtube-video-ads-one-to-one",
+   one="One-to-one calls to learn or audit your own Google and YouTube ads.",
+   long="Live one-to-one sessions covering Google and YouTube video advertising, from basics to optimisation and account management, with practical setup on your own account.",
+   price_note="Prices on Fiverr", pk=[("Consultation", 30, "30-minute business and niche discussion"),
+                      ("Mastering the basics", 545, "Account audit, 1-hour call and 2 video campaigns set up"),
+                      ("Continuous development", 695, "Account audit, 2-hour call and 3 video campaigns set up")]),
+ "meta-ads": dict(name="Facebook and Instagram ads", slug="set-up-and-manage-facebook-and-instagram-ads",
+   one="Meta ad campaigns for leads, sales, traffic and engagement.",
+   long="Facebook and Instagram campaigns set up or optimised for your goal, whether that’s leads, sales, website traffic, app installs or engagement, with interest, behaviour, retargeting and lookalike audiences.",
+   price_note="Ad spend not included", pk=[("Starter", 105, "1 Facebook ad with a targeted audience, no management"),
+                      ("Leads maker", 195, "1 optimised ad + 7 days management"),
+                      ("Sky rocket", 495, "1 ad + 30 days management")]),
+ "fb-page": dict(name="Facebook business page setup", slug="create-a-professional-facebook-business-page",
+   one="A complete, optimised Facebook business page.",
+   long="Page creation with buttons, settings and business details, optimisation, and on the full package a cover slider, social tabs, shop and automated responses.",
+   price_note="Prices on Fiverr", pk=[("Basic page", 55, "Page creation, buttons, settings, basic details"),
+                      ("Complete page", 145, "Creation, buttons, settings, business details and optimisation"),
+                      ("Full branding", 295, "Complete page + cover slider, tabs, shop and auto-replies")]),
+ "tiktok-ads": dict(name="TikTok ads", slug="set-up-and-manage-targeted-tiktok-ads-campaigns",
+   one="TikTok campaigns for views, followers, traffic or leads.",
+   long="Audience research, campaign, ad group and ad setup, budget and bidding, Spark Ads where needed, monitoring and reporting. Your TikTok ad budget is paid separately through your own Ads account.",
+   price_note="Ad spend not included", pk=[("Setup", 65, "1 targeted TikTok Ads campaign"),
+                      ("Growth", 155, "Multiple audiences and ads, testing, 7 days management"),
+                      ("Advanced", 295, "2 campaigns with testing, retargeting and 14 days management")]),
+ "seo-audit": dict(name="SEO and AI search visibility audit", slug="audit-your-website-for-seo-ai-search-visibility-and-growth-gaps",
+   one="A prioritised audit of what’s holding your site back in Google and AI search.",
+   long="Technical SEO, indexing, on-page, internal links, Core Web Vitals, schema, content and keyword gaps, backlinks, competitors and AI-search readiness, delivered as a prioritised action plan. Analysis only; implementation isn’t included.",
+   price_note="Prices on Fiverr", pk=[("Full audit", 295, "Complete SEO, technical, backlink, competitor and AI search audit")]),
+}
+
+GROUPS = [
+ ("YouTube promotion (ad spend included)", ["youtube-ads", "music", "shorts", "podcast", "multi", "niche-targeted", "organic"]),
+ ("Google Ads on your own account", ["google-ads", "search-ads", "tracking", "consulting"]),
+ ("Social ads and pages", ["meta-ads", "tiktok-ads", "fb-page"]),
+ ("SEO", ["seo-audit"]),
+]
+
+def _r(text, user, cc, date, score=5):
+    names = {"US": "United States", "GB": "United Kingdom", "CA": "Canada", "AU": "Australia", "IE": "Ireland",
+             "DE": "Germany", "FR": "France"}
+    return dict(text=text, user=user, country=names.get(cc, cc), date=date, score=score)
+
+REVIEWS = [
+ _r("Great results promoting my music video - It went from around 400 views to 9.2K in one week!", "melindaziji", "US", "Sep 2026"),
+ _r("We use Mehr for all of our Youtube promotion and he always excels and works really hard!  We appreciate everything he does and would highly recommend him.", "ateamdan", "CA", "Dec 2026"),
+ _r("He exceeded the promised amount of exposure on my two songs, and did so in a timely manner. Thanks for all your hard work on my behalf. I will certainly keep you in mind as a resource for the future.", "provotalent", "US", "Nov 2026"),
+ _r("I have worked with this seller in the past and I was impressed so I had to come back to him again. He is amazing and very skilled with YouTube. Also all his work is 100% organic no bots. I recommend him to anyone needing authentic YouTube promotion", "bibiana200", "GB", "Oct 2026"),
+ _r("He did an amazing job, and went beyond. And it really meant a lot to me how he said that I have amazing content. That got me emotional. I will gladly consider him again in the future.", "prevalentarts", "US", "Nov 2026"),
+ _r("As an artist, getting your work seen by the right audience is everything. The promotional support on my recent release sparked incredible engagement, boosting my views and helping take my project's hype to the next level. Fast, creative, and insanely effective collaboration!", "transconduit", "US", "Oct 2026"),
+ _r("The ad he created was great and exceeded expectations.", "joshuaoyinlola", "GB", "Sep 2026"),
+ _r("Mehr A did a great job. He went above and beyond expectations. Would definitely recommend his services.", "ajay199100", "GB", "Nov 2026"),
+ _r("He’s legit and the man! Over 10k views in under a week.", "nolekid1", "US", "Oct 2026", 4),
+ _r("Worth the investment, thank you!", "tossedsallad1", "CA", "Nov 2026"),
+ _r("Fast and consistent. If you want results go here!", "mark_soden", "US", "Nov 2026"),
+ _r("I highly recommend. Thank you for your professionalism and your special, personal attention! I’ve tried it out, and I’ll be back.", "corewave", "FR", "Oct 2026"),
+ _r("Results were as described. Thank you for your help.", "loredda", "US", "Nov 2026"),
+ _r("Excellent delivery timeframe and outcome!", "larryli1", "AU", "Nov 2026"),
+ _r("Exceeded expectations, once again! Terrific work!", "aaronross23", "US", "Sep 2026"),
+]
+
+FAQ = [
+ ("Is your YouTube promotion safe for my channel?",
+  'Yes. I promote videos with real, labelled ads through Google Ads, the same system YouTube’s own Promote tool uses. YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a> targets bots and views from people who never chose to watch, which I never use. <a href="/blog/is-youtube-promotion-safe.html">Read the full explanation</a>.'),
+ ("Do you guarantee views or subscribers?",
+  "No, and be careful with anyone who does. Ads put your video in front of the right people; how many watch, like or subscribe depends on your video. Packages describe the audience the ad reaches, not a promised number of views."),
+ ("Can I target only the US, UK or Canada?",
+  'Yes. The <a href="/services.html#niche-targeted">USA-targeted package</a> shows ads only to US viewers. For the UK, Canada or another country, message me on Fiverr before ordering and I’ll send a custom offer.'),
+ ("Is the ad budget included in the price?",
+  'For the promotion packages (video, music, Shorts, podcast, several videos, USA), yes: you only send the link. For Google Ads, Meta and TikTok setup on your own account, the price covers setup and management, and you pay the ad budget to the platform directly.'),
+ ("How quickly does a campaign start?",
+  "Ads go live once Google’s ad review approves your video. Google says most ads are reviewed within one business day, and I usually start work as soon as you send the link."),
+ ("How will I know the views are real?",
+  "In YouTube Studio, open Analytics and look at traffic sources. Views from my campaigns show up as YouTube advertising, with normal watch time and drop-off, and you get a campaign summary at the end."),
+ ("What kind of videos can you promote?",
+  "Music, vlogs, gaming, podcasts, tutorials, Shorts, product and business videos. The video must meet YouTube, Google Ads and Fiverr policies; drugs, gambling and explicit content aren’t accepted."),
+ ("Why do I order through Fiverr?",
+  "Fiverr holds your payment until the order is delivered, keeps all our messages in one place, and shows my full review history, so you can check my work before you pay."),
+ ("Can you run ads for my business, not just YouTube?",
+  'Yes. I set up and manage <a href="/services.html#search-ads">Google Search ads</a>, <a href="/services.html#meta-ads">Facebook and Instagram ads</a>, <a href="/services.html#tiktok-ads">TikTok ads</a> and <a href="/services.html#tracking">conversion tracking</a>, and I do <a href="/services.html#seo-audit">SEO audits</a>.'),
+]
+
+FAKE = "https://support.google.com/youtube/answer/3399767"
+INVALID = "https://support.google.com/youtube/answer/10285842"
+PROMOTE = "https://support.google.com/youtube/answer/12199105"
+PLAYBOOK = "https://services.google.com/fh/files/misc/youtube_promote_creator_playbook_us.pdf"
+F = "https://www.fiverr.com/mehrali155/"
+
+ARTICLES = [
+ dict(path="/blog/is-youtube-promotion-safe.html", short="Is YouTube promotion safe?",
+  title="Is YouTube Promotion Safe? Real Ads vs Fake Views (2026 Guide)",
+  h1="Is YouTube promotion safe? Real ads vs fake views",
+  desc="Is paid YouTube promotion safe? How YouTube treats real ads vs bought views, 6 checks to spot fake promotion, and what a safe campaign looks like.",
+  answer="<b>Short answer:</b> paid promotion is safe when it runs as real ads through Google Ads or YouTube’s own Promote tool. It isn’t safe when a service “sends views” through bots, view exchanges or hidden players. That difference decides whether your channel grows or gets flagged.",
+  published="2026-12-02", modified="2026-12-02", date_label="2 Dec 2026",
+  body=f'''<h2>What YouTube forbids</h2>
+<p>YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans anything that artificially increases views, likes or comments, whether through automated systems or by serving videos to viewers who didn’t choose to watch. Its <a href="{INVALID}" rel="noopener">invalid traffic guidance</a> warns creators that services selling “real” traffic can still be artificial, and that YouTube may remove those views from Analytics.</p>
+<h2>What YouTube allows: real ads</h2>
+<p>Advertising your own video is normal and supported. YouTube built <a href="{PROMOTE}" rel="noopener">Promote</a> into YouTube Studio so creators can turn a video into an ad and choose locations, languages and interests. Google Ads video campaigns use the same ad system with more control. Those views come from people who saw a labelled ad and decided to watch.</p>
+<h2>Six checks before you pay anyone</h2>
+<ol>
+<li><b>The method is named.</b> A safe provider says “Google Ads” or “YouTube Promote”. Vague phrases like “our network” or “partner sites” are a warning sign.</li>
+<li><b>No exact guarantees.</b> Ads deliver impressions; how many people watch depends on your video. Promising an exact number of views or subscribers usually means artificial traffic.</li>
+<li><b>You can see the targeting.</b> Countries, interests, topics: you should know who the ad is shown to.</li>
+<li><b>Analytics shows advertising traffic.</b> In YouTube Studio, ad views appear under YouTube advertising. A sudden spike from unknown external sites with near-zero watch time is suspicious.</li>
+<li><b>Viewing looks human.</b> Real viewers drop off naturally, and some like, comment or subscribe. Flat retention with no engagement isn’t human.</li>
+<li><b>Your video is checked first.</b> Real ads go through Google’s policy review, so a legitimate provider asks about your content before taking the job.</li>
+</ol>
+<h2>How I run promotion</h2>
+<p>My YouTube promotion runs mainly through Google Ads video campaigns, shown as labelled ads to people interested in your niche, with no bots, view exchanges or click farms. Results depend on your video, so I don’t guarantee fixed numbers. See <a href="{F}do-top-youtube-channel-promotion" rel="noopener">video promotion</a>, <a href="{F}do-youtube-shorts-video-promotion" rel="noopener">Shorts promotion</a>, <a href="{F}do-targeted-countries-youtube-promotion" rel="noopener">USA-targeted promotion</a> or <a href="{F}set-up-google-ads-for-your-youtube-videos" rel="noopener">Google Ads on your own account</a>.</p>''',
+  faq=[("Can paid promotion get my YouTube channel banned?", "Real ads through Google Ads or YouTube Promote are allowed. YouTube’s fake engagement policy targets artificial views from automated systems or from viewers who didn’t choose to watch, and channels using those services risk losing views or further action."),
+       ("Is buying YouTube views the same as running ads?", "No. Bought views usually come from bots or forced plays. Ads are shown to real people with a Sponsored label, and only the people who choose to watch become viewers."),
+       ("How can I tell if a promotion service is fake?", "Ask which platform it uses, avoid exact guarantees, and check YouTube Analytics for advertising traffic and realistic watch time once the campaign starts.")],
+  cta=("Promote your video the safe way", "Labelled Google Ads to viewers in your niche, ad spend included.", "do-top-youtube-channel-promotion", "See video promotion on Fiverr")),
+
+ dict(path="/blog/youtube-promotion-cost.html", short="YouTube promotion cost",
+  title="How Much Does YouTube Video Promotion Cost in 2026?",
+  h1="How much does YouTube video promotion cost in 2026?",
+  desc="What YouTube video promotion really costs in 2026: YouTube Promote from $5, Google Ads setup, done-for-you packages, what changes the price and what to avoid.",
+  answer="<b>Short answer:</b> you can start with a few dollars in YouTube’s own Promote tool, pay for a done-for-you package from about $10, or have a specialist build campaigns in your own Google Ads account. What you’re really paying for is ad budget plus the skill to reach the right viewers.",
+  published="2026-12-02", modified="2026-12-02", date_label="2 Dec 2026",
+  body=f'''<h2>Option 1: do it yourself with YouTube Promote</h2>
+<p><a href="{PROMOTE}" rel="noopener">Promote</a> lives in YouTube Studio. You pick a video, a goal, broad targeting, a budget and an end date. Google’s <a href="{PLAYBOOK}" rel="noopener">Promote creator playbook</a> says results can start from as little as $5, though it recommends a bigger budget for meaningful results. It suits creators testing one video who are fine with broad targeting.</p>
+<h2>Option 2: Google Ads on your own account</h2>
+<p>Google Ads gives far more control: specific topics and placements, keywords, countries, formats and bids. Your ad spend is whatever you set. The cost is your time to learn it, or a specialist to set it up. My <a href="{F}set-up-google-ads-for-your-youtube-videos" rel="noopener">Google Ads setup for YouTube</a> costs $155 to $495 for setup and management, and you pay ad spend directly to Google.</p>
+<h2>Option 3: done-for-you packages</h2>
+<p>A specialist runs the ads with the ad spend included in a fixed price, so you only send a link. My current Fiverr prices:</p>
+<table><thead><tr><th>Package</th><th>Prices</th><th>Who it’s for</th></tr></thead><tbody>
+<tr><td><a href="{F}do-top-youtube-channel-promotion" rel="noopener">YouTube video promotion</a></td><td>$10, $30, $90 (year-end offer)</td><td>Any video, worldwide niche targeting</td></tr>
+<tr><td><a href="{F}do-youtube-shorts-video-promotion" rel="noopener">Shorts promotion</a></td><td>$10, $45, $85</td><td>Shorts creators</td></tr>
+<tr><td><a href="{F}do-mega-youtube-video-promotion-to-music-lovers" rel="noopener">Music video promotion</a></td><td>$15, $60, $145</td><td>Artists and labels</td></tr>
+<tr><td><a href="{F}do-targeted-countries-youtube-promotion" rel="noopener">USA-targeted promotion</a></td><td>$125, $245, $625</td><td>Anyone who needs US viewers only</td></tr>
+</tbody></table>
+<p class="small">Prices as listed on Fiverr on 2 December 2026.</p>
+<h2>What changes the price</h2>
+<ul>
+<li><b>Country.</b> US, UK and Canadian viewers cost more to reach than a worldwide audience.</li>
+<li><b>How narrow the targeting is.</b> Tight interests cost more per viewer but bring better viewers.</li>
+<li><b>Your video.</b> A strong hook and thumbnail mean more people choose to watch, which lowers the cost of each view.</li>
+<li><b>The goal.</b> Views, subscribers and website clicks are priced differently by the ad system.</li>
+</ul>
+<h2>What not to pay for</h2>
+<p>Very cheap packages promising thousands of guaranteed views or subscribers usually aren’t ads at all. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans artificial views, so those numbers can be removed and put your channel at risk. Read <a href="/blog/is-youtube-promotion-safe.html">how to tell real ads from fake views</a> before you buy.</p>''',
+  faq=[("What is the minimum budget to promote a YouTube video?", "Google’s Promote creator playbook says results can start from as little as $5, but it recommends a larger budget for meaningful results."),
+       ("Is YouTube Promote or Google Ads better?", "Promote is simpler and fine for testing. Google Ads gives far more control over audiences, placements and countries, which matters when you need specific viewers such as a US audience."),
+       ("Why does US-targeted promotion cost more?", "Advertisers compete harder for US viewers, so each impression or view usually costs more than in a worldwide campaign.")],
+  cta=("Start from $10", "Done-for-you YouTube promotion with the ad budget included.", "do-top-youtube-channel-promotion", "See packages on Fiverr")),
+
+ dict(path="/blog/how-to-promote-youtube-video.html", short="How to promote a YouTube video",
+  title="How to Promote a YouTube Video in 2026: A Step-by-Step Guide",
+  h1="How to promote a YouTube video in 2026: a step-by-step guide",
+  desc="A practical 2026 checklist to promote a YouTube video: packaging, search, sharing, Shorts, collaborations, real ads and the Analytics numbers to watch.",
+  answer="<b>Short answer:</b> make the title, thumbnail and first seconds earn the click, help search understand the video, share it where your audience already is, use Shorts as trailers, then add real ads to reach people who don’t know you yet. Measure each step in YouTube Analytics.",
+  published="2026-06-12", modified="2026-12-02", date_label="2 Dec 2026",
+  body=f'''<h2>1. Fix the packaging first</h2>
+<p>Every other step sends people to your title and thumbnail. If they don’t earn the click, promotion is wasted. Keep the title specific and short, make the thumbnail readable at phone size, and make the opening seconds deliver what the title promised.</p>
+<h2>2. Help search understand the video</h2>
+<p>Put the words people would search in the title and the first lines of the description, add chapters to longer videos, and add captions. Search and suggested videos keep sending viewers long after launch day.</p>
+<h2>3. Share where your audience already is</h2>
+<p>Post to your own newsletter, community tab, Discord or group chats, and to communities where the topic is welcome. Add something useful to each post, not just a link, and follow each community’s rules. Spammy link-dropping does more harm than good.</p>
+<h2>4. Use Shorts as trailers</h2>
+<p>Cut the strongest moment into a Short and link it to the full video. Shorts reach people who don’t follow you yet and can send the curious ones to the long version.</p>
+<h2>5. Collaborate</h2>
+<p>A guest appearance, a duet or a shout-out from a creator in your niche puts you in front of an audience that already trusts them.</p>
+<h2>6. Add real ads for reach</h2>
+<p>Organic steps work on people who already find you. Ads reach people who don’t. You can use YouTube’s own <a href="{PROMOTE}" rel="noopener">Promote</a> tool or a Google Ads video campaign, targeted by country, interests and topics. Avoid anything that sells guaranteed views: YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans artificial traffic.</p>
+<h2>7. Measure and adjust</h2>
+<ul>
+<li><b>Impressions click-through rate:</b> are people choosing your thumbnail?</li>
+<li><b>Average view duration and retention:</b> where do viewers leave?</li>
+<li><b>Traffic sources:</b> which channel (search, suggested, external, advertising) is working?</li>
+</ul>
+<p>Fix the weakest number first, then promote again. Related: <a href="/blog/youtube-promotion-cost.html">what promotion costs</a> and <a href="/blog/youtube-ads-vs-organic-promotion.html">ads vs organic</a>.</p>''',
+  faq=[("What’s the fastest way to promote a YouTube video?", "Real ads through Google Ads or YouTube Promote reach new viewers as soon as the ad is approved. Organic methods build more slowly but keep working over time."),
+       ("Should I share my video in comment sections of other videos?", "No. YouTube treats repetitive, untargeted link comments as spam. Share where the topic is welcome and add something useful.")],
+  cta=("Want the ads part done for you?", "Google Ads to viewers in your niche, ad spend included, from $10.", "do-top-youtube-channel-promotion", "See video promotion on Fiverr")),
+
+ dict(path="/blog/youtube-ads-vs-organic-promotion.html", short="YouTube ads vs organic",
+  title="YouTube Ads vs Organic Promotion: Which Grows Your Channel Faster?",
+  h1="YouTube ads vs organic promotion: which grows your channel faster?",
+  desc="Paid YouTube ads vs organic promotion compared on speed, cost, control and how long results last, with a simple plan to combine both.",
+  answer="<b>Short answer:</b> ads are faster and more controllable; organic growth is slower but compounds. The best plan uses ads to give strong videos an early push to the right audience while search, suggested videos and Shorts carry them afterwards.",
+  published="2026-06-12", modified="2026-12-02", date_label="2 Dec 2026",
+  body=f'''<h2>Side by side</h2>
+<table><thead><tr><th></th><th>Ads</th><th>Organic</th></tr></thead><tbody>
+<tr><td>Speed</td><td>Starts once the ad is approved</td><td>Builds over weeks and months</td></tr>
+<tr><td>Cost</td><td>Ad budget, plus help if you hire it</td><td>Your time</td></tr>
+<tr><td>Control</td><td>Choose countries, interests, topics</td><td>The algorithm decides</td></tr>
+<tr><td>Who you reach</td><td>People who don’t know you yet</td><td>Mostly people already near your niche</td></tr>
+<tr><td>How long it lasts</td><td>Stops when spend stops, though new subscribers stay</td><td>Can keep bringing views for years</td></tr>
+</tbody></table>
+<h2>When ads make sense</h2>
+<ul><li>A new release you want seen in its first week</li><li>A new channel with no audience to share with yet</li><li>A video that needs a specific country, like the US or UK</li><li>Testing which video or thumbnail resonates before investing more</li></ul>
+<h2>When organic should come first</h2>
+<ul><li>The packaging isn’t working yet (low click-through rate)</li><li>Viewers leave in the first seconds (weak retention)</li><li>You have an engaged community you haven’t told yet</li></ul>
+<p>Ads amplify what a video already does. If people don’t click or stay, fix that first.</p>
+<h2>How to combine them</h2>
+<ol><li>Publish, then share with your existing audience.</li><li>Check click-through rate and retention after a few days.</li><li>Put ad budget behind the videos that hold attention.</li><li>Cut Shorts from those videos to keep new viewers coming.</li></ol>
+<p>Only use real ads: YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans bought or artificial views. More: <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a></p>''',
+  faq=[("Do YouTube ads help organic growth?", "Ads bring in viewers who may subscribe and keep watching, which can help a channel grow. They work best on videos that already hold attention."),
+       ("Can I grow without paying for ads?", "Yes, through search, suggested videos, Shorts and collaborations. It’s usually slower, especially for a new channel.")],
+  cta=("Give your best video a push", "Labelled Google Ads to the right audience, ad spend included.", "do-top-youtube-channel-promotion", "See video promotion on Fiverr")),
+
+ dict(path="/blog/how-to-promote-youtube-shorts-2026/", short="Promote YouTube Shorts in 2026",
+  title="How to Promote YouTube Shorts in 2026 (Safe, Real Growth)",
+  h1="How to promote YouTube Shorts in 2026",
+  desc="How to promote YouTube Shorts in 2026: hooks, loops, linking Shorts to long videos, consistent posting, real Shorts ads and the metrics that matter.",
+  answer="<b>Short answer:</b> win the first second, make the Short satisfying to rewatch, link it to a related long video, post consistently, and add real Shorts ads when a Short is already holding viewers. Skip anything that sells views.",
+  published="2026-06-15", modified="2026-12-02", date_label="2 Dec 2026",
+  body=f'''<h2>1. Win the first second</h2>
+<p>In the Shorts feed, viewers decide almost instantly. Open on the most interesting frame, put the hook on screen in text, and cut any intro.</p>
+<h2>2. Make it worth rewatching</h2>
+<p>Short, tight edits with a clear payoff, and endings that flow back into the start, keep people watching longer.</p>
+<h2>3. Link Shorts to your long videos</h2>
+<p>You can link a related video to a Short, which gives interested viewers a one-tap route to your full content. Use it on every Short that comes from a longer video.</p>
+<h2>4. Post consistently</h2>
+<p>Each Short is another chance to be shown. A steady rhythm you can sustain beats bursts followed by silence.</p>
+<h2>5. Watch the Shorts numbers</h2>
+<p>In YouTube Studio, check how many people chose to keep watching rather than swiping away, and where retention drops. Rework hooks on Shorts that lose people early.</p>
+<h2>6. Add real Shorts ads</h2>
+<p>YouTube’s <a href="{PROMOTE}" rel="noopener">Promote</a> tool and Google Ads can both run your Short as a labelled ad to the interests you choose. Put budget behind Shorts that already hold attention. Never buy views: YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans them. See also the <a href="/blog/youtube-shorts-promotion-guide.html">guide to how Shorts ads work</a>.</p>''',
+  faq=[("Can you advertise YouTube Shorts?", "Yes. Shorts can run as ads through YouTube’s Promote tool or Google Ads, shown to viewers with a Sponsored label."),
+       ("How often should I post Shorts?", "As often as you can keep quality up. Consistency matters more than any specific number.")],
+  cta=("Promote your Short", "Shorts ads through Google Ads, ad spend included, from $10.", "do-youtube-shorts-video-promotion", "See Shorts promotion on Fiverr")),
+
+ dict(path="/blog/youtube-shorts-promotion-guide.html", short="How Shorts ads work",
+  title="YouTube Shorts Promotion Guide: How Paid Shorts Ads Work",
+  h1="YouTube Shorts promotion: how paid Shorts ads work",
+  desc="How paid YouTube Shorts promotion works: where Shorts ads appear, targeting, what to expect, how to judge results and which Shorts are worth promoting.",
+  answer="<b>Short answer:</b> a promoted Short appears in the Shorts feed as a labelled ad to people matching the targeting you choose. You pay for the ad being shown; viewers decide whether to watch, like or subscribe. It works best on Shorts that already hold attention.",
+  published="2026-06-12", modified="2026-12-02", date_label="2 Dec 2026",
+  body=f'''<h2>Where promoted Shorts appear</h2>
+<p>Promoted Shorts run in the vertical Shorts feed among normal Shorts, marked as sponsored. Viewers can watch, like, subscribe or swipe on, just like any other Short.</p>
+<h2>Two ways to run them</h2>
+<ul><li><b><a href="{PROMOTE}" rel="noopener">YouTube Promote</a></b>, inside YouTube Studio: simple, with a goal, budget, end date and broad targeting.</li>
+<li><b>Google Ads</b>: more control over audiences, countries, bids and formats, either yourself or through a specialist.</li></ul>
+<h2>Targeting that works for Shorts</h2>
+<ul><li>Interests and topics that match the Short’s content</li><li>Countries where your audience lives, such as the US, UK or Canada</li><li>Language, so captions and speech match the viewer</li></ul>
+<h2>Which Shorts to promote</h2>
+<p>Pick Shorts with a strong hook and good organic retention. Ads amplify what a Short already does; a Short people swipe past organically will mostly be swiped past as an ad too.</p>
+<h2>How to judge results</h2>
+<ul><li>Views and watch time from advertising traffic in Analytics</li><li>New subscribers during the campaign</li><li>Whether viewers click through to your related long video</li></ul>
+<h2>What to avoid</h2>
+<p>Any package that guarantees an exact number of Shorts views for a tiny price. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans artificial views, and they can be removed. For organic tactics, read <a href="/blog/how-to-promote-youtube-shorts-2026/">how to promote Shorts in 2026</a>.</p>''',
+  faq=[("Do promoted Shorts look different from normal Shorts?", "They appear in the same feed but carry a sponsored label so viewers know it’s an ad."),
+       ("Is paid Shorts promotion worth it?", "It’s most worth it for Shorts that already hold viewers organically, because ads amplify existing performance.")],
+  cta=("Have a Short worth pushing?", "I run Shorts ads through Google Ads, ad spend included.", "do-youtube-shorts-video-promotion", "See Shorts promotion on Fiverr")),
+]
