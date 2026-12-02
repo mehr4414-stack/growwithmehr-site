@@ -3,6 +3,16 @@
 import json, html, os, re, shutil
 from content import ARTICLES, REVIEWS, FAQ, GIGS
 from gigs import PAGES, ORDER, CATS
+from guides import GUIDES
+ARTICLES = GUIDES + ARTICLES
+OLD_GIG = {"/blog/youtube-promote-vs-google-ads.html": ["google-ads", "youtube-ads"], "/blog/is-youtube-promotion-safe.html": ["youtube-ads", "niche-targeted"],
+           "/blog/youtube-promotion-cost.html": ["youtube-ads", "niche-targeted", "music"], "/blog/how-to-promote-youtube-video.html": ["youtube-ads"],
+           "/blog/youtube-ads-vs-organic-promotion.html": ["organic", "youtube-ads"], "/blog/how-to-promote-youtube-shorts-2026/": ["shorts"],
+           "/blog/youtube-shorts-promotion-guide.html": ["shorts"]}
+
+
+def guides_for(k):
+    return [a for a in ARTICLES if a.get("gig") == k or k in OLD_GIG.get(a["path"], [])]
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out")
@@ -328,6 +338,11 @@ def gig_page(k):
     revs = "".join(review_card(r) for r in rv)
     faqs = p["faq"] + (GENERAL_FAQ_INCL if included and p["cat"] == "yt" else GENERAL_FAQ_OWN)
     rel = "".join(gig_card(r) for r in p["rel"])
+    gl = guides_for(k)
+    guides_html = ""
+    if gl:
+        guides_html = '<section><div class="wrap"><div class="sec-head"><h2>Guides</h2></div><ul class="posts">' + "".join(
+            f'<li><time datetime="{a["modified"]}">{a["date_label"]}</time><h2><a href="{a["path"]}">{e(a["h1"])}</a></h2><p>{e(a["desc"])}</p></li>' for a in gl[:4]) + '</ul></div></section>'
     price_note = g["price_note"]
     single = " single" if len(pk) == 1 else ""
     url = SITE + gp(k)
@@ -366,6 +381,7 @@ def gig_page(k):
 
 <section><div class="wrap faq"><div class="sec-head"><h2>{e(g["name"])} FAQ</h2></div>{faq_html(faqs)}</div></section>
 
+{guides_html}
 <section class="alt"><div class="wrap"><div class="sec-head"><h2>Related services</h2></div><ul class="gigs">{rel}</ul></div></section>
 {cta_block(f"Ready to start? From ${lowest(k)}.", e(p["hook"]), fv(k), "Order on Fiverr", g["slug"])}
 </main>
