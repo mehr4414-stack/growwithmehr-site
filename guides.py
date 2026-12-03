@@ -353,3 +353,11 @@ GUIDES = [
         ("Does an audit include fixing the issues?", "Usually not; an audit diagnoses and prioritises. Implementation is a separate job.")],
    cta=("Get a full audit with a clear plan", "SEO, technical, backlink, competitor and AI search audit, $295.", "audit-your-website-for-seo-ai-search-visibility-and-growth-gaps", "See the SEO audit on Fiverr")),
 ]
+
+# Apply expanded versions (deeper guides), keeping published date and updating modified date
+from expand1 import EXPANDED as _EX1
+for _g in GUIDES:
+    if _g["path"] in _EX1:
+        _g.update(_EX1[_g["path"]])
+        _g["modified"] = "2026-12-03"
+        _g["date_label"] = "3 Dec 2026"
