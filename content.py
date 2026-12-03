@@ -151,8 +151,40 @@ INVALID = "https://support.google.com/youtube/answer/10285842"
 PROMOTE = "https://support.google.com/youtube/answer/12199105"
 PLAYBOOK = "https://services.google.com/fh/files/misc/youtube_promote_creator_playbook_us.pdf"
 F = "https://www.fiverr.com/mehrali155/"
+AUDIENCE = "https://support.google.com/youtube/answer/9314416"
+LOCATION = "https://support.google.com/google-ads/answer/1722038"
 
 ARTICLES = [
+ dict(gig="niche-targeted", path="/blog/youtube-promotion-uk-artists-creators.html", short="YouTube promotion for UK creators",
+  title="YouTube Promotion for UK Artists and Creators: How to Reach UK Viewers",
+  h1="YouTube promotion for UK artists and creators",
+  desc="How UK musicians and creators can reach more UK viewers on YouTube: check your audience by country, publish on UK time, and run ads targeted to the United Kingdom only.",
+  answer="<b>Short answer:</b> check where your viewers already come from in YouTube Analytics, make and schedule videos for UK viewers, then use country targeting in YouTube Promote or Google Ads so your ads are shown only to people in the United Kingdom. Paid ads are allowed by YouTube; bought views are not.",
+  published="2026-12-03", modified="2026-12-03", date_label="3 Dec 2026",
+  body=f'''<h2>Start with where your viewers are now</h2>
+<p>Before spending anything, open YouTube Studio and look at the Audience tab. YouTube’s guide to <a href="{AUDIENCE}" rel="noopener">understanding your audience</a> covers the reports that show who is watching, including where they are and when they are on YouTube. If most of your views come from outside the UK, a UK campaign will be reaching new people rather than your existing fans, so set your expectations and your budget accordingly.</p>
+<p>It also helps to know which of your videos UK viewers already watch. The video that holds UK viewers best is usually the one to promote first.</p>
+<h2>Make videos that feel local</h2>
+<p>A UK viewer notices quickly whether a video was made with them in mind. A few simple habits help:</p>
+<ul>
+<li><b>Use UK wording in titles and descriptions</b> where it fits your niche: the words people in the UK actually type into search.</li>
+<li><b>Mention UK places, scenes and references</b> when they are genuinely part of your story, such as the city you record in or the venues you play.</li>
+<li><b>Upload when the UK is awake.</b> The UK runs on GMT in winter and BST (one hour ahead) in summer. If you live in another time zone, schedule your upload for UK afternoon or evening rather than your own.</li>
+<li><b>Add English captions.</b> They help viewers who watch on mute and make your words easier to follow.</li>
+</ul>
+<h2>Music releases: build the release around a UK audience</h2>
+<p>For artists, a release week is the moment to concentrate attention. Premiere the video at a UK-friendly time, pin a comment with your streaming links, add the video to an artist playlist with your earlier releases, and share the YouTube link (not a re-upload) on your other channels. If you run ads, aim them at people interested in your genre in the UK rather than at a broad worldwide audience. More ideas in <a href="/blog/how-to-promote-music-video-youtube.html">how to promote a music video on YouTube</a>.</p>
+<h2>Target the United Kingdom in your ads</h2>
+<p>Both of YouTube’s legitimate paid options let you choose locations. <a href="{PROMOTE}" rel="noopener">YouTube Promote</a>, inside YouTube Studio, lets you set location, language, demographics and interests in a few minutes. Google Ads video campaigns give you more control, including <a href="{LOCATION}" rel="noopener">advanced location options</a> that decide whether ads reach people who are in, or regularly in, the locations you choose, or also people who have shown interest in those places. For a UK-only audience, the presence-based option is the usual choice, because it keeps ads focused on people who are actually in the UK.</p>
+<p>You can target the whole United Kingdom or narrow it to England, Scotland, Wales, Northern Ireland, or individual cities and regions. Narrow targeting suits a tour, a local business or a city-based scene; national targeting suits a release or a channel launch.</p>
+<h2>Keep it real</h2>
+<p>Real ads are shown with a Sponsored label to people who choose whether to watch. That is very different from services that “send views”, which YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> prohibits. YouTube also says that watch hours and subscribers that come from promotions don’t count toward YouTube Partner Program eligibility, so treat ads as a way to be discovered by new UK viewers, not as a shortcut to monetisation. See <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> for the checks to run before you pay anyone.</p>
+<h2>Want it done for you?</h2>
+<p>I run country-targeted YouTube campaigns through Google Ads. For UK targeting, message me on Fiverr before ordering so I can set up a custom offer for the United Kingdom. Related services: <a href="/services/usa-youtube-promotion.html">country-targeted YouTube promotion</a>, <a href="/services/music-video-promotion.html">music video promotion</a> and <a href="/services/google-ads-for-youtube.html">Google Ads set up on your own account</a>, where you keep full control of the budget and the targeting.</p>''',
+  faq=[("Can I promote a YouTube video only to viewers in the UK?", "Yes. YouTube Promote and Google Ads video campaigns both let you choose locations, so you can show ads only to people in the United Kingdom, or in a specific part of it."),
+       ("Do UK subscribers from ads count toward monetisation?", "No. YouTube says watch hours and subscribers that come from promotions don’t count toward YouTube Partner Program eligibility. Ads help new viewers discover you; the YPP thresholds still have to be met organically."),
+       ("When should I upload for UK viewers?", "Check the “When your viewers are on YouTube” report in YouTube Analytics. If you live outside the UK, schedule uploads for UK afternoon or evening, remembering the UK switches between GMT and BST.")],
+  cta=("Want UK-targeted YouTube ads?", "Message me before ordering and I’ll set up a custom offer for United Kingdom targeting through Google Ads.", "do-targeted-countries-youtube-promotion", "Message me on Fiverr")),
  dict(path="/blog/youtube-promote-vs-google-ads.html", short="YouTube Promote vs Google Ads",
   title="YouTube Promote vs Google Ads: Which Should You Use in 2026?",
   h1="YouTube Promote vs Google Ads: which should you use?",
