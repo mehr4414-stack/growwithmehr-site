@@ -153,8 +153,41 @@ PLAYBOOK = "https://services.google.com/fh/files/misc/youtube_promote_creator_pl
 F = "https://www.fiverr.com/mehrali155/"
 AUDIENCE = "https://support.google.com/youtube/answer/9314416"
 LOCATION = "https://support.google.com/google-ads/answer/1722038"
+TRANSLATE = "https://support.google.com/youtube/answer/4792576"
 
 ARTICLES = [
+ dict(gig="niche-targeted", path="/blog/youtube-promotion-canada-artists-creators.html", short="YouTube promotion for Canadian creators",
+  title="YouTube Promotion for Canadian Artists and Creators: How to Reach Viewers in Canada",
+  h1="YouTube promotion for Canadian artists and creators",
+  desc="How Canadian musicians and creators can reach more viewers in Canada on YouTube: read your audience by country, plan for English and French, time uploads across time zones, and run Canada-only ads.",
+  answer="<b>Short answer:</b> check how many of your viewers are already in Canada, decide whether you are speaking to English-speaking Canada, French-speaking Quebec or both, schedule uploads for the time zones that matter, then use location targeting in YouTube Promote or Google Ads so your ads are shown only to people in Canada or in the provinces and cities you choose. Real ads are allowed; bought views are not.",
+  published="2026-12-04", modified="2026-12-04", date_label="4 Dec 2026",
+  body=f'''<h2>Start with your Canadian audience today</h2>
+<p>Open YouTube Studio and go to the Audience tab. YouTube’s guide to <a href="{AUDIENCE}" rel="noopener">understanding your audience</a> explains the reports that show where your viewers are, which languages they use and when they are on YouTube. Canada shares a border, a lot of media and much of its online culture with the United States, so many Canadian creators find that a large part of their audience is actually American. That is not a problem, but if your goal is Canadian fans (for a tour, a local business or a Canadian music release) you need to know your starting point before you spend money.</p>
+<p>Look at which of your existing videos Canadian viewers watch for longest. That video is usually the best one to promote first, because it has already shown it can hold the audience you want.</p>
+<h2>English, French or both</h2>
+<p>Canada has two official languages, and Quebec in particular has a large French-speaking audience with its own artists, media and search habits. Decide who each video is for:</p>
+<ul>
+<li><b>English-language content</b> can be aimed at Canada as a whole, with Quebec included or left out depending on your goal.</li>
+<li><b>French-language content</b> fits Quebec and French-speaking communities in other provinces. Write the title and description in French so people searching in French can find it.</li>
+<li><b>Content for both audiences</b> can use YouTube’s <a href="{TRANSLATE}" rel="noopener">translation tools</a> to add a translated title, description and subtitles. YouTube says translated titles and descriptions can show up in search results for viewers who speak those languages.</li>
+</ul>
+<p>When you run ads, match the language setting to the video. An English video shown to people who browse in French tends to waste budget, and the reverse is true too.</p>
+<h2>Plan around six time zones</h2>
+<p>Canada spans six time zones, from Newfoundland in the east to Pacific time in British Columbia. If your viewers are spread across the country, an upload at late afternoon Eastern time lands in the early afternoon on the West Coast, which often works for both. If your audience is concentrated in one place, such as Toronto, Montreal or Vancouver, schedule for that city. The “When your viewers are on YouTube” report in Analytics shows the hours that work best for the viewers you already have.</p>
+<h2>Music releases in Canada</h2>
+<p>For artists, a release week is when attention matters most. Premiere the video at a time that suits your main Canadian cities, pin a comment with your streaming links, add the video to an artist playlist with your earlier releases, and share the YouTube link (not a re-upload) on your other channels. If you are playing shows, mention the cities and venues in the description when it is genuinely part of the release. If you run ads, aim them at people interested in your genre in Canada rather than a broad worldwide audience. More ideas in <a href="/blog/how-to-promote-music-video-youtube.html">how to promote a music video on YouTube</a>.</p>
+<h2>Target Canada in your ads</h2>
+<p>Both of YouTube’s legitimate paid options let you choose locations. <a href="{PROMOTE}" rel="noopener">YouTube Promote</a>, inside YouTube Studio, lets you set location, language, demographics and interests in a few minutes. Google Ads video campaigns give more control, including <a href="{LOCATION}" rel="noopener">advanced location options</a> that decide whether ads reach people who are in, or regularly in, your chosen locations, or also people who have shown interest in them. For a Canada-only audience, the presence-based option is the usual choice, because it keeps ads focused on people who are actually in Canada.</p>
+<p>You can target all of Canada, or narrow it to provinces such as Ontario, Quebec or British Columbia, or to individual cities. Narrow targeting suits a tour, a local business or a city music scene; national targeting suits a release or a channel launch. For bilingual campaigns, a common approach is two separate campaigns, one English and one French, so you can see which audience responds better.</p>
+<h2>Keep it real</h2>
+<p>Real ads are shown with a Sponsored label to people who decide whether to watch. Services that “send views” are a different thing, and YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> prohibits them. YouTube also says that watch hours and subscribers that come from promotions don’t count toward YouTube Partner Program eligibility, so use ads to be discovered by new Canadian viewers, not as a shortcut to monetisation. See <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> before you pay anyone, and <a href="/blog/youtube-promotion-uk-artists-creators.html">YouTube promotion for UK creators</a> if you are also building an audience in Britain.</p>
+<h2>Want it done for you?</h2>
+<p>I run country-targeted YouTube campaigns through Google Ads. For Canada, message me on Fiverr before ordering so I can set up a custom offer for Canadian targeting, in English, French or both. Related services: <a href="/services/usa-youtube-promotion.html">country-targeted YouTube promotion</a>, <a href="/services/music-video-promotion.html">music video promotion</a> and <a href="/services/google-ads-for-youtube.html">Google Ads set up on your own account</a>, where you keep full control of the budget and the targeting.</p>''',
+  faq=[("Can I promote a YouTube video only to viewers in Canada?", "Yes. YouTube Promote and Google Ads video campaigns both let you choose locations, so you can show ads only to people in Canada, or only in certain provinces or cities."),
+       ("Should I make French versions of my videos for Quebec?", "If Quebec matters to you, at least add a French title, description and subtitles with YouTube’s translation tools. For campaigns, run French ads with French videos so the language matches the viewer."),
+       ("Do Canadian subscribers from ads count toward monetisation?", "No. YouTube says watch hours and subscribers that come from promotions don’t count toward YouTube Partner Program eligibility. Ads help new viewers discover you; the YPP thresholds still have to be met organically.")],
+  cta=("Want Canada-targeted YouTube ads?", "Message me before ordering and I’ll set up a custom offer for Canadian targeting through Google Ads.", "do-targeted-countries-youtube-promotion", "Message me on Fiverr")),
  dict(gig="niche-targeted", path="/blog/youtube-promotion-uk-artists-creators.html", short="YouTube promotion for UK creators",
   title="YouTube Promotion for UK Artists and Creators: How to Reach UK Viewers",
   h1="YouTube promotion for UK artists and creators",
