@@ -155,7 +155,53 @@ AUDIENCE = "https://support.google.com/youtube/answer/9314416"
 LOCATION = "https://support.google.com/google-ads/answer/1722038"
 TRANSLATE = "https://support.google.com/youtube/answer/4792576"
 
+ADVIEWS = "https://support.google.com/youtube/answer/2375431"
+REACH = "https://support.google.com/youtube/answer/9314355"
+COUNTED = "https://support.google.com/youtube/answer/2991785"
+
 ARTICLES = [
+ dict(gig="youtube-ads", path="/blog/youtube-ad-views-in-analytics.html", short="YouTube ad views in Analytics",
+  title="How YouTube Ad Views Show in Analytics: Traffic Sources Explained",
+  h1="How YouTube ad views show in YouTube Analytics",
+  desc="Where views from YouTube ads appear in YouTube Studio, what the YouTube advertising traffic source means, how ad views count toward the public view count, and why the numbers can differ from Google Ads.",
+  answer="<b>Short answer:</b> in YouTube Studio, open Analytics, go to the Content tab and look at Traffic source types. Views from your video ads appear in the row called <b>YouTube advertising</b>. YouTube says the Views on that row match the public views ads add to your watch-page count, while Engaged views on the same row match the billable TrueView views in Google Ads. Traffic source data can take 48 to 72 hours to settle, so check again after a few days before comparing numbers.",
+  published="2026-12-05", modified="2026-12-05", date_label="5 Dec 2026",
+  body=f'''<h2>Where to find ad views in YouTube Studio</h2>
+<p>Open YouTube Studio, choose Analytics, then the Content tab (or open a single video’s analytics). The “How viewers find you” section breaks your views down by traffic source. YouTube’s guide to <a href="{REACH}" rel="noopener">understanding your video reach</a> lists every source type, and it is clear about ads: if your video is used as an ad on YouTube, you’ll see “YouTube advertising” as a traffic source. Click the row to see it on its own, and use the date picker to match the days your campaign ran.</p>
+<p>If you don’t see the row at all, either no ad has served yet or the data hasn’t caught up. YouTube says traffic source data runs on a 48- to 72-hour delay, while Google Ads reporting is only a few hours behind. That gap is the most common reason a creator thinks “my ad isn’t working” on day one.</p>
+<h2>The other traffic sources, in plain words</h2>
+<p>Knowing the other rows helps you see what ads did for you beyond the paid views themselves:</p>
+<ul>
+<li><b>Browse features</b>: the Home feed, Subscriptions and similar surfaces.</li>
+<li><b>Suggested videos</b>: recommendations next to or after other videos, plus links in descriptions.</li>
+<li><b>YouTube search</b>: people who searched and clicked your video. The search terms are listed on that row.</li>
+<li><b>Shorts</b>: views from the vertical Shorts experience.</li>
+<li><b>Channel pages, Playlists, End screens, Notifications</b>: views that come from your channel, playlists that include your video, end screens and subscriber alerts.</li>
+<li><b>External</b> and <b>Direct or unknown</b>: websites and apps that embed or link your video, and traffic YouTube can’t identify, such as typed URLs or signed-out viewers.</li>
+</ul>
+<p>A healthy campaign often shows the YouTube advertising row first, followed in the days after by small rises in Browse features, Suggested videos and Channel pages as some of the new viewers come back on their own. YouTube calls those organic views after someone saw your promoted content “follow-on views”.</p>
+<h2>How ad views count toward the public view count</h2>
+<p>YouTube’s page on <a href="{ADVIEWS}" rel="noopener">YouTube ads and view metrics</a> separates two numbers:</p>
+<ul>
+<li><b>YouTube public views</b> are added to the view count on your watch page. YouTube says they are counted the moment a video ad starts to play, for in-stream and Shorts ads, and they are not billed.</li>
+<li><b>TrueView views</b> are the views you pay for in Google Ads. For skippable in-stream ads, that means the viewer watched 30 seconds (or the whole ad if it is shorter) or clicked the ad. For in-feed ads, it means the viewer clicked through to watch, or watched at least 10 seconds of autoplay. For Shorts ads, it means 10 seconds watched or a click on the ad. Bumper and non-skippable ads don’t produce TrueView views.</li>
+</ul>
+<p>In YouTube Analytics, YouTube says the Views on the YouTube advertising row equal the public views, and the Engaged views on that row are the TrueView equivalent. So if Google Ads shows fewer views than YouTube Studio, that is expected: the two tools are counting different things.</p>
+<h2>Why the numbers don’t always match</h2>
+<ul>
+<li><b>Timing.</b> Google Ads updates within hours; traffic sources take two to three days. Compare data that is at least 72 hours old.</li>
+<li><b>Different metrics.</b> Public views and TrueView views follow different rules, as above.</li>
+<li><b>Quality checks.</b> YouTube’s page on <a href="{COUNTED}" rel="noopener">how engagement metrics are counted</a> explains that counts can be slowed, frozen or adjusted while YouTube checks they are legitimate, and that low-quality playbacks are removed.</li>
+<li><b>Realtime is an estimate.</b> YouTube says the realtime card in Analytics shows estimates that might not match the watch page.</li>
+</ul>
+<h2>What to check after a campaign</h2>
+<p>Views alone don’t tell you whether a campaign helped. On the YouTube advertising row, look at average view duration: if paid viewers leave in the first seconds, the video’s opening or the targeting needs work. Then look at subscribers gained over the campaign period, and at whether Browse and Suggested traffic rose in the following week. Keep in mind that YouTube says watch hours and subscribers that come from promotions don’t count toward YouTube Partner Program eligibility, so judge ads by discovery, not as a shortcut to monetisation. Real ads are also a world apart from bought views, which break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>; see <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> for the difference, and <a href="/blog/shorts-views-but-no-subscribers.html">Shorts views but no subscribers</a> if your numbers look good but the channel isn’t growing.</p>
+<h2>Want a campaign you can check yourself?</h2>
+<p>Every campaign I run is a real Google Ads campaign, so the views show up in your own YouTube Studio as YouTube advertising, with normal watch time and drop-off, and you get a summary at the end. Start with <a href="/services/youtube-video-promotion.html">YouTube video promotion</a> (ad spend included), <a href="/services/youtube-shorts-promotion.html">Shorts promotion</a>, or have me <a href="/services/google-ads-for-youtube.html">set up Google Ads on your own account</a> so you see every number in Google Ads too.</p>''',
+  faq=[("Do views from YouTube ads count toward my public view count?", "Yes. YouTube says public views from ads are added to the watch-page view count and are counted the moment a video ad starts to play, for in-stream and Shorts ads. They are separate from the TrueView views you pay for in Google Ads."),
+       ("Why does Google Ads show fewer views than YouTube Studio?", "Google Ads reports TrueView views, which need 30 seconds watched (or the whole ad if shorter) or a click for skippable ads, and 10 seconds or a click for in-feed and Shorts ads. YouTube Studio’s YouTube advertising row shows public views, which are counted as soon as the ad starts to play."),
+       ("How long until ad views show in YouTube Analytics?", "YouTube says traffic source data is on a 48- to 72-hour delay, while Google Ads data is only a few hours behind. Wait about three days before comparing the two.")],
+  cta=("Want ads you can see in your own Analytics?", "I run real Google Ads campaigns for your video, with ad spend included. Views show up in YouTube Studio as YouTube advertising.", "do-top-youtube-channel-promotion", "See packages on Fiverr")),
  dict(gig="niche-targeted", path="/blog/youtube-promotion-canada-artists-creators.html", short="YouTube promotion for Canadian creators",
   title="YouTube Promotion for Canadian Artists and Creators: How to Reach Viewers in Canada",
   h1="YouTube promotion for Canadian artists and creators",
