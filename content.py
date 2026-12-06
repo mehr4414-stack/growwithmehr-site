@@ -158,8 +158,50 @@ TRANSLATE = "https://support.google.com/youtube/answer/4792576"
 ADVIEWS = "https://support.google.com/youtube/answer/2375431"
 REACH = "https://support.google.com/youtube/answer/9314355"
 COUNTED = "https://support.google.com/youtube/answer/2991785"
+FORMATS = "https://support.google.com/google-ads/answer/2375464"
 
 ARTICLES = [
+ dict(gig="music", path="/blog/youtube-ad-formats-for-music-videos.html", short="YouTube ad formats for music videos",
+  title="Skippable, Bumper or Shorts Ads: Which YouTube Ad Format for a New Music Video?",
+  h1="Skippable, bumper or Shorts ads: which YouTube ad format suits a new music video?",
+  desc="A plain-English comparison of skippable in-stream, in-feed, bumper, non-skippable and Shorts ads for promoting a new music video, with how each one is billed and what counts as a view.",
+  answer="<b>Short answer:</b> for most new music videos, start with <b>skippable in-stream</b> and <b>in-feed</b> ads, because they can add TrueView views you pay for only when people choose to watch, and you can remarket to those viewers later. Add <b>Shorts ads</b> if you have a vertical clip of the song. Use <b>bumper</b> or <b>non-skippable</b> ads only to remind people who already know the track: Google bills them per impression and they don’t produce TrueView views.",
+  published="2026-12-06", modified="2026-12-06", date_label="6 Dec 2026",
+  body=f'''<h2>The formats, side by side</h2>
+<p>Google’s page <a href="{FORMATS}" rel="noopener">About video ad formats</a> lists six formats you can run from Google Ads: skippable in-stream, in-feed, non-skippable in-stream, bumper, YouTube Shorts and Masthead. Masthead is the big Home-page placement sold on a reservation basis, so it is out of reach for almost every independent release. The other five are the real choices:</p>
+<ul>
+<li><b>Skippable in-stream</b>: plays before, during or after other videos, and viewers can skip after 5 seconds. Google sets no maximum length (it recommends under 3 minutes).</li>
+<li><b>In-feed</b>: a thumbnail and text in YouTube search results, next to related videos, on the mobile Home feed and in the Subscriptions feed. People click to watch, and the video plays on its watch page.</li>
+<li><b>Shorts ads</b>: appear between Shorts in the Shorts feed and look like organic Shorts. Viewers can swipe past straight away.</li>
+<li><b>Non-skippable in-stream</b>: 15 to 60 seconds depending on the campaign subtype, and nobody can skip.</li>
+<li><b>Bumper</b>: non-skippable ads of 5 to 6 seconds.</li>
+</ul>
+<h2>How each one is billed</h2>
+<p>This is where the difference matters most for a music budget. According to Google:</p>
+<ul>
+<li><b>Skippable in-stream</b> with CPV bidding: you pay when a viewer watches 30 seconds (or the whole ad if it is shorter) or interacts with it, whichever comes first.</li>
+<li><b>In-feed</b>: you are charged when someone clicks to watch, or, in a Video view campaign, when they watch it autoplay for at least 10 seconds.</li>
+<li><b>Shorts ads</b> with CPV bidding: a TrueView view is counted at 10 seconds watched (or the end of the video, if sooner), a click on the call-to-action, or a like, comment or share. You are charged at most once per impression.</li>
+<li><b>Bumper</b> and <b>non-skippable</b>: Target CPM, so you pay for impressions whether or not anyone pays attention.</li>
+</ul>
+<p>Google’s comparison table also shows that all of these formats can add to your video’s public view count, but only skippable in-stream, in-feed and Shorts ads add TrueView views in Google Ads, and only those three let you remarket to the people who watched. For an artist trying to find new fans, that remarketing list is valuable: it is a group of people who actually chose to watch your song.</p>
+<h2>Which format fits which goal</h2>
+<p><b>Release week, new audience.</b> Lead with skippable in-stream. Someone who sits through 30 seconds of a song they didn’t pick is a strong signal of a possible fan, and that is exactly the moment you pay. Put the hook or the strongest visual in the first 5 seconds, because that is all you are guaranteed before the skip button appears.</p>
+<p><b>People already searching your genre.</b> In-feed ads sit in search results and next to related videos, so they meet viewers who are actively browsing. Your thumbnail and title do the selling here, so test them before you spend: see <a href="/blog/how-to-promote-music-video-youtube.html">how to promote a music video on YouTube</a> for a release checklist.</p>
+<p><b>A vertical cut of the song.</b> If you have a 15 to 60 second Short (a chorus, a dance moment, a behind-the-scenes clip), Shorts ads put it in the feed where it looks native. Point the call-to-action to the full video. Our <a href="/services/youtube-shorts-promotion.html">Shorts promotion</a> service does exactly this.</p>
+<p><b>Reminding people who already know you.</b> Bumpers and non-skippable ads are useful for a tour date or a release-day reminder to an audience that has already watched. As a first touch for an unknown song, 6 seconds rarely gives a listener enough to decide.</p>
+<h2>Common mistakes with music video ads</h2>
+<ul>
+<li><b>A slow intro.</b> A 20-second cinematic intro works on the watch page but burns budget in a skippable ad. Consider uploading a separate ad cut that starts on the hook.</li>
+<li><b>Judging by views alone.</b> Check average view duration and subscribers on the YouTube advertising row in YouTube Studio. Our guide to <a href="/blog/youtube-ad-views-in-analytics.html">how ad views show in Analytics</a> explains why Google Ads and Studio numbers differ.</li>
+<li><b>Mixing up ads and bought views.</b> Real ads are allowed; buying views from bots or exchanges breaks YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>.</li>
+</ul>
+<h2>Want it set up for you?</h2>
+<p>My <a href="/services/music-video-promotion.html">music video promotion</a> uses Google Ads in-stream and in-feed placements aimed at music fans, with ad spend included. If you would rather keep everything in your own account, I can <a href="/services/google-ads-for-youtube.html">set up Google Ads for your YouTube videos</a> and you choose the budget.</p>''',
+  faq=[("Which YouTube ad format is cheapest for a new song?", "There is no fixed price for any format, because costs depend on your targeting and competition. What differs is what you pay for: skippable in-stream ads with CPV bidding charge only when someone watches 30 seconds (or the whole ad if shorter) or interacts, while bumper and non-skippable ads are billed per impression."),
+       ("Do bumper ads add views to my music video?", "Google says bumper ads can increase your public view count, but they don’t add TrueView views in Google Ads and you can’t remarket to people who saw them."),
+       ("Can I run Shorts ads for a music video?", "Yes. Shorts ads appear between Shorts in the Shorts feed. A short vertical clip of the song usually works best, with the call-to-action pointing to the full video.")],
+  cta=("Want your new music video in front of music fans?", "I run Google Ads in-stream and in-feed campaigns aimed at people with music interests, with ad spend included.", "do-mega-youtube-video-promotion-to-music-lovers", "See packages on Fiverr")),
  dict(gig="youtube-ads", path="/blog/youtube-ad-views-in-analytics.html", short="YouTube ad views in Analytics",
   title="How YouTube Ad Views Show in Analytics: Traffic Sources Explained",
   h1="How YouTube ad views show in YouTube Analytics",
