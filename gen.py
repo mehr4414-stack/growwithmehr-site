@@ -25,7 +25,9 @@ V = "20261203a"
 e = html.escape
 SAMEAS = [FV, "https://medium.com/@mehr4414", "https://dev.to/mehrali155", "https://www.behance.net/mehrali12",
           "https://about.me/mehrali", "https://linktr.ee/mehrali155", "https://www.crunchbase.com/organization/grow-with-mehr",
-          "https://www.bark.com/en/gb/company/growwithmehr/Zlk9gK/"]
+          "https://www.bark.com/en/gb/company/growwithmehr/Zlk9gK/",
+          "https://www.youtube.com/@mehrali155", "https://www.tiktok.com/@mehrali_155", "https://www.instagram.com/mehrali_155/",
+          "https://www.pinterest.com/mehrali155/"]
 PERSON = {"@type": "Person", "@id": SITE + "/#mehr", "name": "Mehr Ali", "url": SITE + "/about.html",
           "image": SITE + "/images/profile.jpg", "jobTitle": "YouTube promotion and paid ads specialist",
           "knowsAbout": ["YouTube promotion", "Google Ads", "YouTube ads", "Meta ads", "TikTok ads", "SEO"], "sameAs": SAMEAS}
@@ -483,6 +485,13 @@ def misc():
         f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n" for u, p in urls) + "</urlset>\n"
     write("/sitemap.xml", sm)
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+    llms = ("# Grow With Mehr\n\n> Mehr Ali (Fiverr Pro, Top Rated seller mehrali155) helps creators, artists and businesses in the US, UK and Canada "
+            "grow on YouTube with real Google Ads promotion, and runs Google, Meta and TikTok ad campaigns and SEO / AI-search audits. "
+            "Services are ordered through Fiverr.\n\n## Services\n" +
+            "".join(f"- [{GIGS[k]['name']}]({SITE}{gp(k)})\n" for k in ORDER) +
+            "\n## Guides\n" + "".join(f"- [{a['title']}]({SITE}{a['path']}): {a['desc']}\n" for a in ARTICLES) +
+            f"\n## About\n- [About Mehr Ali]({SITE}/about.html)\n- [FAQ]({SITE}/faq.html)\n- [Fiverr profile]({FV})\n")
+    write("/llms.txt", llms)
     write("/favicon.svg", LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"') + "\n")
     for f in ("styles.css", "script.js"):
         shutil.copy(os.path.join(HERE, "src", f), os.path.join(OUT, f))
