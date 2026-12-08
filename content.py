@@ -159,8 +159,47 @@ ADVIEWS = "https://support.google.com/youtube/answer/2375431"
 REACH = "https://support.google.com/youtube/answer/9314355"
 COUNTED = "https://support.google.com/youtube/answer/2991785"
 FORMATS = "https://support.google.com/google-ads/answer/2375464"
+PREMIERE = "https://support.google.com/youtube/answer/9080341"
+PREMIERE_CUSTOM = "https://support.google.com/youtube/answer/10356739"
+RELEASE = "https://support.google.com/youtube/answer/18736733"
 
 ARTICLES = [
+ dict(gig="music", path="/blog/youtube-premiere-music-video-release.html", short="YouTube Premieres for a music release",
+  title="YouTube Premiere for a Music Video: Setup, Trailers and When to Run Ads",
+  h1="How to use a YouTube Premiere for a new music video (and when to start ads)",
+  desc="How to set up a YouTube Premiere for a music video release in YouTube Studio, what fans see before and during it, trailer rules, how ads work during a Premiere, and when to start paid promotion.",
+  answer="<b>Short answer:</b> upload the music video in YouTube Studio, choose <b>Schedule</b>, tick <b>Set as Premiere</b>, then use <b>Set up Premiere</b> to pick a countdown theme and length. YouTube’s own release guide suggests premiering the official video on the same day the song comes out. The Premiere gives fans a shared watch party; paid ads are best started once it ends and the video is a normal upload, so the people you pay to reach land on the full video rather than a waiting screen.",
+  published="2026-12-08", modified="2026-12-08", date_label="8 Dec 2026",
+  body=f'''<h2>What a Premiere actually is</h2>
+<p>A Premiere lets you schedule a new upload so that you and your fans watch it for the first time together, with live chat running alongside. According to YouTube Help (<a href="{PREMIERE}" rel="noopener">Premiere a new video</a>), a public watch page exists before the start time. People can share it, set a reminder, comment and chat, and Premieres can show up in search, on the Home page and in recommendations. Viewers who set a reminder are notified about 30 minutes before and again when it starts.</p>
+<p>When the scheduled time arrives, the countdown plays, then the video runs like a live broadcast: viewers can rewind but can’t skip ahead of what has already played. When it ends, the video stays on your channel as a regular upload, the chat replay remains available, and the views from the Premiere count toward the video.</p>
+<h2>How to set up a Premiere in YouTube Studio</h2>
+<ol>
+<li>In YouTube Studio, click <b>Create</b>, then <b>Upload videos</b>, and fill in the title, description, thumbnail and tags as normal.</li>
+<li>On the visibility step, choose <b>Schedule</b>, pick the date and time, and tick <b>Set as Premiere</b>. (For an instant Premiere, choose Public and <b>Set as instant Premiere</b>; it starts once processing finishes.)</li>
+<li>Click <b>Set up Premiere</b> to choose a countdown theme and countdown length, then click <b>Schedule</b>.</li>
+</ol>
+<p>On a phone, the YouTube app offers <b>Set as Premiere</b> on the Set visibility screen when you upload. Two limits matter for music: Shorts can’t be premiered, and YouTube doesn’t support Premieres for 360 or VR180 video or output above 1080p. If your video is mastered in 4K, check the upload settings before you plan a Premiere around it.</p>
+<h2>Countdown, trailer and Live Redirect</h2>
+<p>YouTube’s page on <a href="{PREMIERE_CUSTOM}" rel="noopener">customizing your Premiere</a> explains the extras. Two minutes before the start, viewers see a live countdown video in the theme you chose. Channels with more than 1,000 subscribers and no Community Guidelines strikes can add a <b>trailer</b> of 15 seconds to 3 minutes that plays on the watch page before the Premiere. Upload the trailer as a normal video first, then add it under Set up Premiere. A 30-second cut of the chorus works well here.</p>
+<p>YouTube’s <a href="{RELEASE}" rel="noopener">Release Strategy on YouTube</a> guide also suggests going live right before or right after the Premiere and using Live Redirect to move viewers from the stream into the Premiere (or the other way round). For an artist, a short live Q&amp;A before the countdown gives fans a reason to arrive early.</p>
+<h2>When to premiere a music video</h2>
+<p>The same release guide is direct about timing: premiere your official music video on the same day the song or album is released. If the video isn’t ready on release day, line the Premiere up with another high-impact moment instead, such as a tour announcement. Pick a start time that suits where most of your fans live. If your audience is spread across the US, UK and Canada, a slot in the US afternoon is early evening in London, though only your own Analytics can tell you where your listeners actually are.</p>
+<p>The guide also connects Premieres to Shorts: upload an “Out Now” Short on release day using the official audio, and link it to the music video. That Short is separate from the Premiere itself, since Shorts can’t be premiered.</p>
+<h2>Ads and the Premiere: what to know</h2>
+<p>Two different kinds of ads are involved, and they are easy to mix up.</p>
+<ul>
+<li><b>Ads shown on your Premiere (earning money).</b> If your channel is eligible for ad revenue, YouTube says pre-roll ads can run during the Premiere, but mid-roll and post-roll ads can’t. Afterwards, your usual upload ad settings apply.</li>
+<li><b>Ads promoting your Premiere (spending money).</b> These are video campaigns you run in Google Ads to reach new listeners.</li>
+</ul>
+<p>For the second kind, my advice is to launch the campaign when the Premiere ends. Someone who has never heard of you and clicks an ad is unlikely to wait through a countdown, but they will watch a finished video and can subscribe straight away. Use the Premiere to gather the fans you already have, then use paid promotion in release week to find new ones. Our guide to <a href="/blog/youtube-ad-formats-for-music-videos.html">YouTube ad formats for music videos</a> covers which format to choose, and <a href="/blog/how-to-promote-music-video-youtube.html">how to promote a music video on YouTube</a> has the full release-week checklist.</p>
+<p>Whatever you do, avoid services that sell views or chat activity for a Premiere. Bots and view exchanges break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>, and a chat full of strangers posting emojis doesn’t build a fanbase.</p>
+<h2>Want help after the Premiere?</h2>
+<p>My <a href="/services/music-video-promotion.html">music video promotion</a> runs Google Ads in-stream and in-feed campaigns aimed at people with music interests, with ad spend included, so it fits neatly into release week. If you would rather keep the campaign in your own account, I can <a href="/services/google-ads-for-youtube.html">set up Google Ads for your YouTube videos</a> instead.</p>''',
+  faq=[("Can I premiere a YouTube Short?", "No. YouTube Help says Shorts aren’t supported for Premieres. You can still post an “Out Now” Short on release day that links to the premiered music video."),
+       ("Do Premiere views count toward my video’s views?", "Yes. YouTube says views from the Premiere carry over to the video, which stays on your channel as a regular upload once the Premiere ends."),
+       ("Who can add a trailer to a Premiere?", "According to YouTube Help, channels with more than 1,000 subscribers and no Community Guidelines strikes can add a trailer of 15 seconds to 3 minutes. It plays on the watch page before the Premiere starts.")],
+  cta=("Premiering a new music video?", "After the Premiere, I can run Google Ads in-stream and in-feed campaigns aimed at music fans, with ad spend included.", "do-mega-youtube-video-promotion-to-music-lovers", "See packages on Fiverr")),
  dict(gig="music", path="/blog/youtube-ad-formats-for-music-videos.html", short="YouTube ad formats for music videos",
   title="Skippable, Bumper or Shorts Ads: Which YouTube Ad Format for a New Music Video?",
   h1="Skippable, bumper or Shorts ads: which YouTube ad format suits a new music video?",
