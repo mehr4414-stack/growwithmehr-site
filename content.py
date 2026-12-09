@@ -162,8 +162,55 @@ FORMATS = "https://support.google.com/google-ads/answer/2375464"
 PREMIERE = "https://support.google.com/youtube/answer/9080341"
 PREMIERE_CUSTOM = "https://support.google.com/youtube/answer/10356739"
 RELEASE = "https://support.google.com/youtube/answer/18736733"
+CUSTOMSEG = "https://support.google.com/google-ads/answer/9805516"
+SEGMENTS = "https://support.google.com/google-ads/answer/2497941"
+VIDTARGET = "https://support.google.com/google-ads/answer/2454017"
 
 ARTICLES = [
+ dict(gig="music", path="/blog/target-youtube-ads-fans-of-similar-artists.html", short="Target fans of similar artists",
+  title="How to Target YouTube Ads at Fans of Similar Artists (Custom Segments and Placements)",
+  h1="How to show your YouTube music ad to fans of artists like you",
+  desc="How independent artists can aim a Google Ads video campaign at fans of similar artists: custom segments built from artist names, search terms and websites, affinity and in-market segments, and channel placements, with what Google Help says about each.",
+  answer="<b>Short answer:</b> in a Google Ads video campaign, build a <b>custom segment</b> from the names of artists, songs and scenes your fans already follow, plus the music sites they visit, and add it to your ad group. Because the campaign runs on YouTube, Google says the “searched for any of these terms” option uses real Google and YouTube searches. Add a few <b>placements</b> (specific channels or videos in your genre) in a separate ad group, and compare the two by view rate and subscribers, not raw views.",
+  published="2026-12-09", modified="2026-12-09", date_label="9 Dec 2026",
+  body=f'''<h2>Why “fans of similar artists” beats “music lovers”</h2>
+<p>Most people who like music are not going to like your song. A broad interest such as “music lovers” reaches a huge, mixed audience, and you pay to show a drill track to someone who only listens to country. The people most likely to stay past the first five seconds are the ones already listening to artists close to your sound. Google Ads doesn’t offer a ready-made “fans of artist X” list, but it gives you two tools that get close: custom segments and placements.</p>
+<h2>Option 1: a custom segment built from your scene</h2>
+<p>Google’s help page <a href="{CUSTOMSEG}" rel="noopener">About custom segments</a> says custom segments let you reach your ideal audience “by entering relevant keywords, URLs, and apps”, and that they work in Video campaigns as well as Display, Gmail and Demand Gen. There are three kinds of input:</p>
+<ul>
+<li><b>Interests or behaviours (keywords).</b> Phrases that describe your listener. For a musician that usually means similar artists, their best-known songs, your sub-genre (“bedroom pop”, “UK garage”), and the scene around it.</li>
+<li><b>People who searched for these terms on Google.</b> Google says this option applies on Google properties such as Google.com and YouTube, which is exactly where a YouTube campaign runs. On other campaign types the same terms are used as interests instead.</li>
+<li><b>Websites and apps.</b> Enter the music blogs, playlist sites and apps your fans use. Google is clear that this reaches people who browse <i>similar</i> sites; it “doesn’t mean your ads will show on those URLs.”</li>
+</ul>
+<p>Google’s system then interprets all of these signals and builds the audience, and it reviews what you enter against its advertising policies. In practice I keep each custom segment tight: 10 to 20 terms that really belong together. A list that mixes three genres produces an audience that matches none of them.</p>
+<h3>How to set it up</h3>
+<ol>
+<li>In Google Ads, open your video campaign and go to the ad group’s audience settings.</li>
+<li>Choose to create a new custom segment and name it after the scene (for example “Alt-R&amp;B similar artists”).</li>
+<li>Add your artist names, song titles and genre phrases. If the campaign runs only on YouTube, use the “searched for any of these terms” option for the strongest signal.</li>
+<li>Optionally add a few music sites under “people who browse websites similar to”.</li>
+<li>Save, and keep your location settings as they are. Google’s <a href="{VIDTARGET}" rel="noopener">video targeting page</a> says location targeting works as an intersection, so a UK-only campaign still shows only in the UK.</li>
+</ol>
+<h2>Option 2: affinity and in-market segments</h2>
+<p>Google’s page <a href="{SEGMENTS}" rel="noopener">About audience segments</a> describes <b>affinity</b> segments as reaching people “based on what they’re passionate about and their habits and interests”, and <b>in-market</b> segments as people actively researching a product or service. For music, the relevant affinity categories are broad genre fans. They are useful as a comparison or for a very large release, but on a small budget a custom segment built from your own scene is usually more focused.</p>
+<h2>Option 3: placements on channels in your genre</h2>
+<p>Placements let you target specific YouTube channels and videos instead of people. Google’s video targeting page notes that combining several <i>content</i> methods (placements, topics, keywords) means your ads can show on <i>any</i> of the selected content, which widens reach rather than narrowing it. Keep placements in their own ad group so you can see what they do.</p>
+<p>Two cautions. First, Google says that if you target or exclude certain YouTube music artist channels, you have to check which videos are included, so review the list before launch. Second, a big artist’s official channel may have little room for your ad and plenty of competition. Smaller channels in your niche, such as genre playlists, live-session channels and reviewers, often make better placements.</p>
+<h2>How to judge which targeting works</h2>
+<ul>
+<li><b>View rate.</b> Of the people who saw the ad, how many watched it? A higher view rate means the audience fits the song.</li>
+<li><b>Average view duration on the video.</b> In YouTube Studio, check the advertising traffic row. Our guide to <a href="/blog/youtube-ad-views-in-analytics.html">how ad views show in YouTube Analytics</a> explains where to look.</li>
+<li><b>Subscribers and returning viewers.</b> These show whether the ad found fans, not just viewers.</li>
+</ul>
+<p>Give each ad group a fair run before judging, then move budget to the one that keeps people watching. Ad format matters too: see <a href="/blog/youtube-ad-formats-for-music-videos.html">which YouTube ad format suits a new music video</a>.</p>
+<h2>What to avoid</h2>
+<p>Never use another artist’s name in your ad text or title to pretend a connection, and don’t buy “fan” traffic from view sellers. Targeting an audience is normal advertising; artificial views break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>.</p>
+<h2>Want it done for you?</h2>
+<p>My <a href="/services/music-video-promotion.html">music video promotion</a> runs Google Ads in-stream and in-feed campaigns aimed at music fans, with ad spend included. If you prefer to keep the campaign in your own account with custom segments you control, I can <a href="/services/google-ads-for-youtube.html">set up Google Ads for your YouTube videos</a>.</p>''',
+  faq=[("Can I target fans of a specific artist on YouTube?", "Not by picking a ready-made fan list. You can get close by adding that artist’s name, songs and genre terms to a custom segment, and by targeting videos or channels in the same genre as placements. Google decides the final audience from those signals."),
+       ("Does a custom segment with website URLs show my ad on those websites?", "No. Google Help says the URL option reaches people who browse websites similar to the ones you enter, and that it doesn’t mean your ads will show on those URLs."),
+       ("Should I combine custom segments and placements in one ad group?", "It is easier to learn from them separately. Put audiences in one ad group and placements in another, then compare view rate, watch time and subscribers before shifting budget.")],
+  cta=("Want your song in front of fans of artists like you?", "I run Google Ads campaigns for music videos aimed at people with matching music interests, with ad spend included.", "do-mega-youtube-video-promotion-to-music-lovers", "See packages on Fiverr")),
  dict(gig="music", path="/blog/youtube-premiere-music-video-release.html", short="YouTube Premieres for a music release",
   title="YouTube Premiere for a Music Video: Setup, Trailers and When to Run Ads",
   h1="How to use a YouTube Premiere for a new music video (and when to start ads)",
