@@ -149,6 +149,8 @@ FAQ = [
 FAKE = "https://support.google.com/youtube/answer/3399767"
 INVALID = "https://support.google.com/youtube/answer/10285842"
 PROMOTE = "https://support.google.com/youtube/answer/12199105"
+SHORTS3 = "https://support.google.com/youtube/answer/15424877"
+RELATED = "https://support.google.com/youtube/answer/14075157"
 PLAYBOOK = "https://services.google.com/fh/files/misc/youtube_promote_creator_playbook_us.pdf"
 F = "https://www.fiverr.com/mehrali155/"
 AUDIENCE = "https://support.google.com/youtube/answer/9314416"
@@ -495,7 +497,7 @@ ARTICLES = [
   cta=("Promote your video the safe way", "Labelled Google Ads to viewers in your niche, ad spend included.", "do-top-youtube-channel-promotion", "See video promotion on Fiverr")),
 
  dict(path="/blog/youtube-promotion-cost.html", short="YouTube promotion cost",
-  title="How Much Does YouTube Video Promotion Cost in 2026?",
+  title="YouTube Video Promotion Cost and Pricing in 2026",
   h1="How much does YouTube video promotion cost in 2026?",
   desc="What YouTube video promotion really costs in 2026: YouTube Promote from $5, Google Ads setup, done-for-you packages, what changes the price and what to avoid.",
   answer="<b>Short answer:</b> you can start with a few dollars in YouTube’s own Promote tool, pay for a done-for-you package from about $10, or have a specialist build campaigns in your own Google Ads account. What you’re really paying for is ad budget plus the skill to reach the right viewers.",
@@ -574,7 +576,7 @@ ARTICLES = [
 <ul><li>A new release you want seen in its first week</li><li>A new channel with no audience to share with yet</li><li>A video that needs a specific country, like the US or UK</li><li>Testing which video or thumbnail resonates before investing more</li></ul>
 <h2>When organic should come first</h2>
 <ul><li>The packaging isn’t working yet (low click-through rate)</li><li>Viewers leave in the first seconds (weak retention)</li><li>You have an engaged community you haven’t told yet</li></ul>
-<p>Ads amplify what a video already does. If people don’t click or stay, fix that first.</p>
+<p>Ads amplify what a video already does. If people don’t click or stay, fix that first. For the free side, see <a href="/blog/organic-youtube-promotion-what-works.html">organic YouTube promotion: what actually works</a>.</p>
 <h2>How to combine them</h2>
 <ol><li>Publish, then share with your existing audience.</li><li>Check click-through rate and retention after a few days.</li><li>Put ad budget behind the videos that hold attention.</li><li>Cut Shorts from those videos to keep new viewers coming.</li></ol>
 <p>Only use real ads: YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans bought or artificial views. More: <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a></p>''',
@@ -587,20 +589,35 @@ ARTICLES = [
   h1="How to promote YouTube Shorts in 2026",
   desc="How to promote YouTube Shorts in 2026: hooks, loops, linking Shorts to long videos, consistent posting, real Shorts ads and the metrics that matter.",
   answer="<b>Short answer:</b> win the first second, make the Short satisfying to rewatch, link it to a related long video, post consistently, and add real Shorts ads when a Short is already holding viewers. Skip anything that sells views.",
-  published="2026-06-15", modified="2026-12-02", date_label="2 Dec 2026",
-  body=f'''<h2>1. Win the first second</h2>
-<p>In the Shorts feed, viewers decide almost instantly. Open on the most interesting frame, put the hook on screen in text, and cut any intro.</p>
+  published="2026-06-15", modified="2026-12-10", date_label="10 Dec 2026",
+  body=f'''<h2>What counts as a Short in 2026</h2>
+<p>A Short is a vertical or square video up to three minutes long. YouTube’s help page on <a href="{SHORTS3}" rel="noopener">three-minute Shorts</a> explains which uploads are treated as Shorts and which music you can use in longer ones. Shorts are shown in the Shorts feed, on your channel’s Shorts tab and in search results, so one good Short can keep finding viewers for months.</p>
+<h2>1. Win the first second</h2>
+<p>In the Shorts feed, viewers decide almost instantly. Open on the most interesting frame, put the hook on screen in text, and cut any intro, logo or “hey guys”. A useful test: mute the Short and watch only the first second. If it doesn’t make you curious, rework it.</p>
+<ul><li>Start mid-action or with the result, then show how you got there</li><li>Use a short on-screen line that states the promise of the Short</li><li>Keep text inside the safe area so the title and buttons don’t cover it</li></ul>
 <h2>2. Make it worth rewatching</h2>
-<p>Short, tight edits with a clear payoff, and endings that flow back into the start, keep people watching longer.</p>
-<h2>3. Link Shorts to your long videos</h2>
-<p>You can link a related video to a Short, which gives interested viewers a one-tap route to your full content. Use it on every Short that comes from a longer video.</p>
-<h2>4. Post consistently</h2>
-<p>Each Short is another chance to be shown. A steady rhythm you can sustain beats bursts followed by silence.</p>
-<h2>5. Watch the Shorts numbers</h2>
-<p>In YouTube Studio, check how many people chose to keep watching rather than swiping away, and where retention drops. Rework hooks on Shorts that lose people early.</p>
-<h2>6. Add real Shorts ads</h2>
-<p>YouTube’s <a href="{PROMOTE}" rel="noopener">Promote</a> tool and Google Ads can both run your Short as a labelled ad to the interests you choose. Put budget behind Shorts that already hold attention. Never buy views: YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans them. See also the <a href="/blog/youtube-shorts-promotion-guide.html">guide to how Shorts ads work</a>.</p>''',
-  faq=[("Can you advertise YouTube Shorts?", "Yes. Shorts can run as ads through YouTube’s Promote tool or Google Ads, shown to viewers with a Sponsored label."),
+<p>Short, tight edits with a clear payoff keep people watching. Cut every pause, change the shot every few seconds, and make sure the payoff lands before the end. Endings that flow naturally back into the opening frame encourage a second watch.</p>
+<h2>3. Write a title and description people search for</h2>
+<p>Shorts also appear in YouTube search. Use the words your audience would type in the title, such as the song name and artist, the product, or the question the Short answers. Add one or two relevant hashtags rather than a long list.</p>
+<h2>4. Link Shorts to your long videos</h2>
+<p>You can <a href="{RELATED}" rel="noopener">add a related video</a> to a Short in YouTube Studio. It shows as a link in the Shorts player and gives interested viewers a one-tap route to your full content. Use it on every Short that comes from a longer video or a music release.</p>
+<h2>5. Repurpose what already works</h2>
+<p>Your best long videos already contain Shorts. Cut the strongest moment of each one into a vertical clip with its own hook, and link it back to the full video. For music, try the hook of the song, a behind-the-scenes moment, or a performance clip.</p>
+<h2>6. Post consistently</h2>
+<p>Each Short is another chance to be shown. A steady rhythm you can sustain beats bursts followed by silence. Batch-record several Shorts at once so you’re never starting from zero.</p>
+<h2>7. Reply to comments and join conversations</h2>
+<p>Answering comments, including with a reply Short where it fits, gives viewers a reason to come back and shows new viewers the channel is active.</p>
+<h2>8. Watch the Shorts numbers</h2>
+<p>In YouTube Studio, check how many people chose to keep watching rather than swiping away, and where retention drops. Compare Shorts against each other and rework the hooks on ones that lose people early. Also watch subscribers gained and clicks on the related video.</p>
+<h2>9. Add real Shorts ads</h2>
+<p>YouTube’s <a href="{PROMOTE}" rel="noopener">Promote</a> tool and Google Ads can both run your Short as a labelled ad to the interests and countries you choose, such as the US, UK or Canada. Put budget behind Shorts that already hold attention organically, because ads amplify what a Short already does. See the <a href="/blog/youtube-shorts-promotion-guide.html">guide to how Shorts ads work</a> and <a href="/blog/youtube-promotion-cost.html">what YouTube promotion costs</a>.</p>
+<h2>What to avoid</h2>
+<p>Never buy views, use view exchanges or bots. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans them, and they can be removed. If a Short gets views but few subscribers, read <a href="/blog/shorts-views-but-no-subscribers.html">why Shorts views don’t turn into subscribers</a>.</p>
+<h2>A simple weekly Shorts routine</h2>
+<ul><li>Plan and batch-record a few Shorts with clear hooks</li><li>Publish on a steady schedule with search-friendly titles</li><li>Add a related video to each one</li><li>Check retention and swipe-away numbers after a few days</li><li>Put a small, real ad budget behind the Short that held viewers best</li></ul>''',
+  faq=[("What is the best way to promote YouTube Shorts?", "Combine a strong first-second hook, search-friendly titles, a related video link to your long content and a steady posting rhythm. Then add real Shorts ads behind the Shorts that already hold viewers."),
+       ("How long can a YouTube Short be in 2026?", "Up to three minutes, in a vertical or square format."),
+       ("Can you advertise YouTube Shorts?", "Yes. Shorts can run as ads through YouTube’s Promote tool or Google Ads, shown to viewers with a Sponsored label."),
        ("How often should I post Shorts?", "As often as you can keep quality up. Consistency matters more than any specific number.")],
   cta=("Promote your Short", "Shorts ads through Google Ads, ad spend included, from $10.", "do-youtube-shorts-video-promotion", "See Shorts promotion on Fiverr")),
 
