@@ -165,8 +165,47 @@ RELEASE = "https://support.google.com/youtube/answer/18736733"
 CUSTOMSEG = "https://support.google.com/google-ads/answer/9805516"
 SEGMENTS = "https://support.google.com/google-ads/answer/2497941"
 VIDTARGET = "https://support.google.com/google-ads/answer/2454017"
+ABTEST = "https://support.google.com/youtube/answer/13861714"
+THUMBS = "https://support.google.com/youtube/answer/72431"
+CREATIVE = "https://support.google.com/google-ads/answer/18061165"
 
 ARTICLES = [
+ dict(gig="youtube-ads", path="/blog/youtube-thumbnail-and-hook-before-ads.html", short="Thumbnail and hook before ads",
+  title="Fix Your Thumbnail and Hook Before Paying for YouTube Ads",
+  h1="How to choose a thumbnail and opening hook before you pay for YouTube ads",
+  desc="Before you promote a YouTube video with Google Ads, check the two things ads can’t fix: the thumbnail people see in feeds and the first seconds they see in in-stream ads. A practical checklist using YouTube’s Test & compare and Google’s creative guidance.",
+  answer="<b>Short answer:</b> ads buy attention, but your <b>thumbnail</b> decides whether people click an in-feed ad and your <b>first five seconds</b> decide whether they skip an in-stream ad. Before spending, make the thumbnail readable at small size and honest about the video, open with the payoff rather than a slow intro, and if your channel has access, run YouTube’s <b>Test &amp; compare</b> on up to 3 thumbnails or titles first.",
+  published="2026-12-10", modified="2026-12-10", date_label="10 Dec 2026",
+  body=f'''<h2>Why the creative matters more than the budget</h2>
+<p>A promotion campaign can put your video in front of the right people, but it can’t make them watch. On YouTube there are two moments where you win or lose a viewer. In an <b>in-feed</b> ad, your video appears among search results and recommendations, so the thumbnail and title are doing the selling. In a <b>skippable in-stream</b> ad, the video plays before or during another video and the viewer can skip it after a few seconds, so the opening is everything. Fixing these two things before you spend is the cheapest improvement you can make. Our guide to <a href="/blog/youtube-ad-formats-for-music-videos.html">YouTube ad formats</a> explains how the placements differ.</p>
+<h2>Thumbnail checklist</h2>
+<ul>
+<li><b>Readable at phone size.</b> Most people see your thumbnail small. One clear subject, high contrast and no more than a few words usually beats a busy collage.</li>
+<li><b>Honest.</b> The image should match what happens in the video. A thumbnail that promises something the video doesn’t deliver may win the click and lose the viewer seconds later, which wastes ad budget.</li>
+<li><b>Correct size.</b> YouTube’s help page <a href="{THUMBS}" rel="noopener">Add custom thumbnails</a> asks for a 16:9 image for regular videos in a format such as JPG or PNG, with a minimum width of 640 pixels. Upload a large, sharp file so it holds up on TV screens too.</li>
+<li><b>Allowed.</b> Custom thumbnails need a verified account, and YouTube says thumbnails must follow its Community Guidelines. A thumbnail that breaks them can be removed and lead to a strike, so skip anything shocking or misleading.</li>
+</ul>
+<h2>Test before you promote: YouTube’s Test &amp; compare</h2>
+<p>If your channel has advanced features, YouTube Studio on a computer lets you <a href="{ABTEST}" rel="noopener">A/B test titles and thumbnails</a>. According to YouTube Help you can test up to 3 thumbnails, 3 titles, or combinations of both. YouTube picks the winner by <b>watch time</b>, not click-through rate, which is the right goal: a thumbnail that brings people who stay is worth more than one that just gets clicks. Tests can take a few days or up to two weeks, and can end as “Performed Same” or “Inconclusive”.</p>
+<p>A few limits from the same page: the test isn’t available for Shorts, Premieres before they end, or videos that are made for kids, private, or set for mature audiences, and changing the title or thumbnail while it runs stops the test. If you’re launching a music video or another release where timing matters, run the test in the first days and switch on ads once you have a winner.</p>
+<h2>Hook checklist: the first five seconds</h2>
+<p>Google’s <a href="{CREATIVE}" rel="noopener">creative guidance for YouTube ads</a> puts “capture viewer attention in the first 5 seconds” first. It recommends high-energy visuals and a curiosity-driven start, and warns against static text over generic footage. It also suggests a clear voice-over, since most people watch YouTube with sound on, and stating the benefit early. For a creator video, that translates to:</p>
+<ol>
+<li><b>Start with the payoff.</b> Show the result, the best moment or the question your video answers in the first lines. Move the logo sting, channel intro and “hey guys” to later, or cut them.</li>
+<li><b>Say who it’s for.</b> “If you’re learning guitar chords…” tells the right viewer to stay and the wrong one to skip, which also keeps your paid views relevant.</li>
+<li><b>For music, open on the song.</b> Start with the hook or chorus rather than a long silent intro. If your official video has a long intro, consider promoting a cut that starts with the music.</li>
+<li><b>Match the thumbnail.</b> The first frames should deliver what the thumbnail promised, so in-feed clickers don’t leave straight away.</li>
+</ol>
+<h2>How to tell if the hook works once ads are running</h2>
+<p>After the campaign starts, look at view rate in Google Ads and at audience retention for the advertising traffic in YouTube Studio. A big drop in the first seconds points to the opening; a low click-through in feeds points to the thumbnail. Our guide on <a href="/blog/youtube-ad-views-in-analytics.html">how ad views show in YouTube Analytics</a> explains where to find each number. Change one thing at a time so you know what made the difference.</p>
+<h2>What not to do</h2>
+<p>Don’t try to “fix” weak creative by buying views from bots or exchanges. Those views don’t watch, they break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>, and they muddy the data you need to improve the video. Real ads with a strong thumbnail and hook are slower but give you numbers you can trust.</p>
+<h2>Want help with the ads part?</h2>
+<p>When your thumbnail and opening are ready, my <a href="/services/youtube-video-promotion.html">YouTube video promotion</a> runs Google Ads to viewers in your niche, with ad spend included. For vertical clips, see <a href="/services/youtube-shorts-promotion.html">YouTube Shorts promotion</a>. If you’re still deciding how much to spend, read <a href="/blog/youtube-promotion-cost.html">what YouTube promotion costs</a>.</p>''',
+  faq=[("Does the thumbnail matter for in-stream ads?", "Less than for in-feed ads. In a skippable in-stream ad the video starts playing, so the first seconds matter most. In in-feed placements people see a thumbnail and text first, so the thumbnail decides whether they click."),
+       ("How does YouTube choose the winner in Test & compare?", "YouTube Help says the winning title or thumbnail is the one with the highest watch time, not the highest click-through rate. If there is no clear winner, the first one you uploaded is shown."),
+       ("Can I A/B test a Shorts thumbnail?", "No. YouTube’s Test & compare feature isn’t available for Shorts, and also not for videos made for kids, private videos or Premieres until they end.")],
+  cta=("Ready to put your video in front of the right viewers?", "I run real Google Ads campaigns for your video, with ad spend included. Views show up in YouTube Studio as advertising.", "do-top-youtube-channel-promotion", "See packages on Fiverr")),
  dict(gig="music", path="/blog/target-youtube-ads-fans-of-similar-artists.html", short="Target fans of similar artists",
   title="How to Target YouTube Ads at Fans of Similar Artists (Custom Segments and Placements)",
   h1="How to show your YouTube music ad to fans of artists like you",
