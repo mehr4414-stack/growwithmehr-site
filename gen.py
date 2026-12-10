@@ -48,7 +48,24 @@ def lowest(k):
 
 
 # ---------- shell ----------
+def fit_title(t):
+    if len(t) > 62 and t.endswith(" | Grow With Mehr"):
+        t = t[: -len(" | Grow With Mehr")]
+    return t
+
+
+def fit_desc(d):
+    if len(d) <= 158:
+        return d
+    head_ = d[:156]
+    dot = head_.rfind(". ")
+    if dot >= 110:
+        return head_[: dot + 1]
+    return head_.rsplit(" ", 1)[0].rstrip(",;:–— ") + "…"
+
+
 def head(title, desc, path, schema, ogtype="website", extra=""):
+    title, desc = fit_title(title), fit_desc(desc)
     url = SITE + path
     sch = "\n".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in schema)
     robots = "noindex" if path == "/404.html" else "index,follow,max-image-preview:large"
@@ -475,6 +492,41 @@ def blog():
               + header("/blog/") + body + footer())
 
 
+INDEXNOW_KEY = "7f3c9a2e5b8d4f61a0c2e9b7d5f3a1c8"
+HTACCESS = """# Grow With Mehr - performance, security and canonical host
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# www -> non-www (one canonical host)
+RewriteCond %{HTTP_HOST} ^www\\.growwithmehr\\.com$ [NC]
+RewriteRule ^(.*)$ https://growwithmehr.com/$1 [R=301,L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/html "access plus 1 hour"
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/svg+xml "access plus 1 year"
+ExpiresByType image/webp "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+"""
+
+
 def misc():
     body = '''<main id="main"><section class="hero"><div class="wrap"><h1>Page not found.</h1><p class="lead">The link may be old. Try the services list or the home page.</p>
 <div class="btns"><a class="btn btn-go" href="/services.html">See services</a><a class="btn btn-ghost" href="/index.html">Home</a></div></div></section></main>'''
@@ -485,6 +537,8 @@ def misc():
         f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n" for u, p in urls) + "</urlset>\n"
     write("/sitemap.xml", sm)
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+    write("/.htaccess", HTACCESS)
+    write(f"/{INDEXNOW_KEY}.txt", INDEXNOW_KEY + "\n")
     llms = ("# Grow With Mehr\n\n> Mehr Ali (Fiverr Pro, Top Rated seller mehrali155) helps creators, artists and businesses in the US, UK and Canada "
             "grow on YouTube with real Google Ads promotion, and runs Google, Meta and TikTok ad campaigns and SEO / AI-search audits. "
             "Services are ordered through Fiverr.\n\n## Services\n" +
