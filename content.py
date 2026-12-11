@@ -171,7 +171,45 @@ ABTEST = "https://support.google.com/youtube/answer/13861714"
 THUMBS = "https://support.google.com/youtube/answer/72431"
 CREATIVE = "https://support.google.com/google-ads/answer/18061165"
 
+TITLETIPS = "https://support.google.com/youtube/answer/12340300"
+DESCTIPS = "https://support.google.com/youtube/answer/12948449"
+TAGSHELP = "https://support.google.com/youtube/answer/146402"
+TITLETRANS = "https://support.google.com/youtube/answer/6289575"
+
 ARTICLES = [
+ dict(gig="youtube-ads", path="/blog/youtube-video-title-for-search.html", short="Write a searchable video title",
+  title="How to Write a YouTube Title for Search Before You Promote the Video",
+  h1="How to write a YouTube video title people search for, before you pay to promote it",
+  desc="A practical guide to YouTube titles and descriptions before you run ads: searchable vs intriguing titles, front-loading the key words, what YouTube Help says about descriptions and tags, and how to check the words viewers really use.",
+  answer="<b>Short answer:</b> pick the one or two words people would actually type to find your video, put them near the <b>start of a short, accurate title</b>, and repeat them naturally in the <b>first lines of the description</b>. YouTube Help says viewers may only see part of a title and that tags play only a minimal role in discovery. Fix the title before you promote, because every paid viewer who later searches for you, or sees the video suggested, meets the same words.",
+  published="2026-12-11", modified="2026-12-11", date_label="11 Dec 2026",
+  body=f'''<h2>Why the title matters even when you pay for ads</h2>
+<p>A promotion campaign brings new people to your video, but the title keeps working long after the ads stop. It is what shows in search results, in Suggested videos next to other people’s content, and on the watch page itself. If paid viewers like the video and later look for it again, or for more like it, a clear title is how they find it. And in in-feed placements, your title and thumbnail are the ad. That’s why this guide pairs with our <a href="/blog/youtube-thumbnail-and-hook-before-ads.html">thumbnail and hook checklist</a>: get both right first, then spend.</p>
+<h2>Searchable or intriguing: choose who the title is for</h2>
+<p>YouTube’s own <a href="{TITLETIPS}" rel="noopener">thumbnail and title tips</a> describe two kinds of title. A <b>searchable</b> title says plainly what to expect and is aimed at people already looking for that topic, such as “How to play G, C and D chords on guitar for beginners”. An <b>intriguing</b> title sparks curiosity for people who weren’t searching, which suits Home and Suggested. YouTube suggests choosing based on who your audience is and where they’ll find the video.</p>
+<p>For promotion this choice is practical. Tutorials, reviews, podcasts on a clear topic and “how to” content usually do better with searchable titles, because the people you reach with ads can come back through search. A music video is different: fans search the artist and song name, so “Artist – Song (Official Music Video)” is the searchable title, and anything clever belongs in the thumbnail.</p>
+<h2>A five-step title check before you promote</h2>
+<ol>
+<li><b>Find the words people use.</b> Ask what you would type to find this video. YouTube Help recommends the Research tab in YouTube Analytics and Google Ads Keyword Planner for popular terms and synonyms, and the “how viewers find” report for the search terms viewers already use on your channel.</li>
+<li><b>Put the important words first.</b> YouTube Help notes that viewers may only see part of your title, so keep it short and put the key words near the beginning. Episode numbers, series names and channel branding go at the end.</li>
+<li><b>Be accurate.</b> YouTube asks for titles that accurately represent the video. A title that over-promises wins the click and loses the viewer, and with ads you pay for that click.</li>
+<li><b>Go easy on caps and emoji.</b> The same help page suggests limiting ALL CAPS and emoji and using them only to emphasise a feeling or something special.</li>
+<li><b>Read it next to the thumbnail.</b> The two are seen together. They should add to each other, not repeat the same words.</li>
+</ol>
+<h2>The description: where the keywords really go</h2>
+<p>YouTube’s <a href="{DESCTIPS}" rel="noopener">tips for video descriptions</a> say descriptions help both viewers and the system understand what the video is about, and recommend using your one or two main words in both the title and the description. The first few lines are what people see before “Show more”, so describe the video there instead of starting with links. Each video should get its own description; the limit is 5,000 characters. Chapters, credits and links to related playlists can go below.</p>
+<h2>Tags: a small job</h2>
+<p>According to YouTube’s help page on <a href="{TAGSHELP}" rel="noopener">adding tags</a>, the title, thumbnail and description are more important for discovery, and tags play only a minimal role. They are mainly useful if your topic or name is often misspelled. The same page warns that adding excessive tags to the description breaks YouTube’s spam and deceptive-practices policies, so don’t paste long keyword lists.</p>
+<h2>Promoting in the US, UK or Canada?</h2>
+<p>If you target English-speaking countries, write the title in the words people there use: “soccer” or “football”, “color” or “colour”, “apartment” or “flat”. If you also want viewers in another language, for example French-speaking Canada, YouTube lets you <a href="{TITLETRANS}" rel="noopener">translate your title and description</a> in YouTube Studio, so viewers can see them in their own language. Our guides to <a href="/blog/get-us-viewers-on-youtube.html">getting US viewers</a> and <a href="/blog/youtube-promotion-canada-artists-creators.html">promotion in Canada</a> cover the targeting side.</p>
+<h2>After the campaign starts</h2>
+<p>Keep the title stable while ads run so you can read the results. If you want to test alternatives, YouTube’s Test &amp; compare feature (covered in the thumbnail guide) is the safer way to do it. Then check how paid viewers behave in YouTube Studio, as explained in <a href="/blog/youtube-ad-views-in-analytics.html">how ad views show in YouTube Analytics</a>. Avoid anything that inflates numbers artificially: bought views break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>.</p>
+<h2>Ready to promote?</h2>
+<p>Once the title, thumbnail and description are ready, my <a href="/services/youtube-video-promotion.html">YouTube video promotion</a> runs real Google Ads to viewers interested in your niche, with ad spend included. For songs, see <a href="/services/music-video-promotion.html">music video promotion</a>, and for a US audience, <a href="/services/usa-youtube-promotion.html">USA YouTube promotion</a>.</p>''',
+  faq=[("Do YouTube tags still help a video rank?", "Only a little. YouTube Help says tags play a minimal role in discovery and are mainly useful when your content is often misspelled. The title, thumbnail and description matter more."),
+       ("How long should a YouTube title be?", "Short enough that the key words show. YouTube Help says viewers may only see part of a title, so put the most important words near the beginning and leave episode numbers or branding for the end."),
+       ("Should I change my title while running ads?", "Try not to. Changing it mid-campaign makes results hard to compare. Settle the title first, or use YouTube’s Test & compare feature if your channel has it.")],
+  cta=("Title ready? Put the video in front of the right viewers.", "I run real Google Ads campaigns for your video, with ad spend included. Views show up in YouTube Studio as advertising.", "do-top-youtube-channel-promotion", "See packages on Fiverr")),
  dict(gig="youtube-ads", path="/blog/youtube-thumbnail-and-hook-before-ads.html", short="Thumbnail and hook before ads",
   title="Fix Your Thumbnail and Hook Before Paying for YouTube Ads",
   h1="How to choose a thumbnail and opening hook before you pay for YouTube ads",
