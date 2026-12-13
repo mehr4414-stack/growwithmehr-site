@@ -176,7 +176,54 @@ DESCTIPS = "https://support.google.com/youtube/answer/12948449"
 TAGSHELP = "https://support.google.com/youtube/answer/146402"
 TITLETRANS = "https://support.google.com/youtube/answer/6289575"
 
+CHAPTERS = "https://support.google.com/youtube/answer/9884579"
+ENDSCREEN = "https://support.google.com/youtube/answer/6388789"
+CARDS = "https://support.google.com/youtube/answer/6140493"
+
 ARTICLES = [
+ dict(gig="youtube-ads", path="/blog/youtube-chapters-end-screens-after-ads.html", short="Chapters and end screens for paid viewers",
+  title="YouTube Chapters, End Screens and Cards: Keep Paid Viewers Watching",
+  h1="How to use chapters, end screens and cards so viewers from ads keep watching",
+  desc="Before you promote a YouTube video, set up chapters, an end screen and info cards so paid viewers find the part they want and move on to your next video. Steps and limits from YouTube Help.",
+  answer="<b>Short answer:</b> ads bring a viewer to one video; <b>chapters</b>, <b>info cards</b> and an <b>end screen</b> decide whether they stay for more. Add at least three timestamps starting at 00:00 to the description for chapters, place up to 5 cards at the moments a related video fits, and put a subscribe element plus one “next video” or playlist in the last 5–20 seconds. Do it before the campaign starts so every paid view gets the same path.",
+  published="2026-12-13", modified="2026-12-13", date_label="13 Dec 2026",
+  body=f'''<h2>Why this matters when you pay for views</h2>
+<p>A promotion campaign is good at one thing: putting a video in front of new people who are likely to care. What happens after that first video is up to your channel. If the viewer can’t find the part they came for, they leave. If the video ends on a black screen, they go back to whatever they were doing. Chapters, info cards and end screens are free tools in YouTube Studio that give each paid viewer a next step, so the money you spend reaches past a single view. They pair well with a strong <a href="/blog/youtube-thumbnail-and-hook-before-ads.html">thumbnail and opening hook</a> and a <a href="/blog/youtube-video-title-for-search.html">searchable title</a>.</p>
+<h2>Chapters: let people jump to what they came for</h2>
+<p>YouTube’s help page on <a href="{CHAPTERS}" rel="noopener">video chapters</a> describes them as sections of a video, each with its own preview, that let viewers rewatch or skip to different parts. To add your own, open the video in YouTube Studio and list timestamps and titles in the description. The rules are short:</p>
+<ul>
+<li>The first timestamp must be <b>00:00</b>.</li>
+<li>You need <b>at least three</b> timestamps, in ascending order.</li>
+<li>Each chapter must be <b>at least 10 seconds</b> long.</li>
+</ul>
+<p>Your own timestamps override YouTube’s automatic chapters, which are switched on by default for new uploads but aren’t available for every video. If you don’t have chapters yet, the help page says you may need access to advanced features, and that chapters aren’t available on channels with active strikes or on content that may be inappropriate for some viewers.</p>
+<p>Chapters suit longer videos best: tutorials, reviews, podcasts and interviews. Name each chapter with words people would search for (“Setting up the campaign”, “Results after 7 days”), not “Part 2”. For a podcast episode, a chapter per guest question makes a long video far easier to sample, which is why we recommend it in our guide to <a href="/blog/grow-video-podcast-on-youtube.html">growing a video podcast on YouTube</a>.</p>
+<h2>Info cards: point to the next video at the right moment</h2>
+<p>According to YouTube Help on <a href="{CARDS}" rel="noopener">info cards</a>, you can add <b>up to 5 cards</b> to one video, and each card can feature a video, a playlist, a channel or, for channels in the YouTube Partner Program, an external link. You choose when each card appears.</p>
+<p>Use cards where a viewer would naturally want more: “I explain this step in detail here”, a related song, or part two of a series. One well-timed card is better than five in the first minute. Two limits to keep in mind: cards aren’t available on videos set as made for kids, and the help page says the system may choose which teasers and cards to show based on performance, viewer behaviour and device.</p>
+<h2>End screens: turn the last seconds into the next view</h2>
+<p>YouTube’s page on <a href="{ENDSCREEN}" rel="noopener">adding end screens</a> sets out how they work:</p>
+<ul>
+<li>An end screen can cover the <b>last 5–20 seconds</b> of a video, and the video has to be <b>at least 25 seconds</b> long.</li>
+<li>A standard 16:9 video can show <b>up to four elements</b>: a video (your latest upload, “best for viewer” or a specific one), a playlist, a subscribe button, another channel, or a link if you’re in the Partner Program.</li>
+<li>End screens aren’t available on videos set as made for kids, in the YouTube Music app, on mobile web or on 360 videos, and viewers can hide them.</li>
+</ul>
+<p>Plan for the end screen while editing. Leave 5–20 seconds at the end with something worth watching (a short outro, the chorus fading out, a one-line pitch for the next episode) and keep important visuals out of the area the elements will cover. For a viewer who arrived from an ad, the most useful pair is usually <b>subscribe</b> plus <b>one specific next video or playlist</b> on the same topic, so they have one clear choice.</p>
+<h2>A quick setup by video type</h2>
+<ul>
+<li><b>Music video:</b> no chapters needed for a single song. End screen: subscribe plus a playlist of your other releases. If it’s part of a launch, see our guide to <a href="/blog/youtube-premiere-music-video-release.html">premiering a music video</a>.</li>
+<li><b>Tutorial or review:</b> chapters for each step; a card at the point you mention a related video; end screen with the next tutorial in the series.</li>
+<li><b>Podcast or interview:</b> chapters per topic; end screen with the latest episode and subscribe.</li>
+<li><b>Shorts:</b> these tools are made for regular videos, so for Shorts focus on the hook and a related long video instead.</li>
+</ul>
+<h2>Check whether it’s working</h2>
+<p>Once the campaign runs, open YouTube Analytics. The end screens help page points to end screen metrics in the expanded reports, and our guide on <a href="/blog/youtube-ad-views-in-analytics.html">how ad views show in YouTube Analytics</a> explains where advertising traffic appears. If paid viewers watch but rarely click the end screen, try a more closely related video in that slot before changing anything else. And skip shortcuts: views from bots or exchanges don’t click anything and break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>.</p>
+<h2>Ready to promote?</h2>
+<p>With chapters, cards and an end screen in place, my <a href="/services/youtube-video-promotion.html">YouTube video promotion</a> runs real Google Ads to viewers interested in your niche, with ad spend included. Promoting a series? See <a href="/services/promote-multiple-youtube-videos.html">promote multiple YouTube videos</a>, or <a href="/services/youtube-podcast-promotion.html">podcast promotion</a> for episodes.</p>''',
+  faq=[("How many chapters does a YouTube video need?", "At least three. YouTube Help says the first timestamp must be 00:00, timestamps must be in ascending order, and each chapter must be at least 10 seconds long."),
+       ("Why is my end screen option greyed out?", "YouTube Help says a video must be at least 25 seconds long to have an end screen, and end screens aren’t available on videos set as made for kids or on 360 videos."),
+       ("Can I add an external link in an end screen or card?", "Only if your channel is in the YouTube Partner Program, and the linked site must follow YouTube’s policies. Otherwise you can link to videos, playlists, channels and the subscribe button.")],
+  cta=("Set up for the next view? Now bring in the first one.", "I run real Google Ads campaigns for your video, with ad spend included. Views show up in YouTube Studio as advertising.", "do-top-youtube-channel-promotion", "See packages on Fiverr")),
  dict(gig="youtube-ads", path="/blog/youtube-video-title-for-search.html", short="Write a searchable video title",
   title="How to Write a YouTube Title for Search Before You Promote the Video",
   h1="How to write a YouTube video title people search for, before you pay to promote it",
