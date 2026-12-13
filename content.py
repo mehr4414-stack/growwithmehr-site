@@ -536,9 +536,9 @@ ARTICLES = [
        ("When should I upload for UK viewers?", "Check the “When your viewers are on YouTube” report in YouTube Analytics. If you live outside the UK, schedule uploads for UK afternoon or evening, remembering the UK switches between GMT and BST.")],
   cta=("Want UK-targeted YouTube ads?", "Message me before ordering and I’ll set up a custom offer for United Kingdom targeting through Google Ads.", "do-targeted-countries-youtube-promotion", "Message me on Fiverr")),
  dict(path="/blog/youtube-promote-vs-google-ads.html", short="YouTube Promote vs Google Ads",
-  title="YouTube Promote vs Google Ads: Which Should You Use in 2026?",
+  title="YouTube Ads vs Google Ads: Which Should You Use in 2026?",
   h1="YouTube Promote vs Google Ads: which should you use?",
-  desc="YouTube Promote or a Google Ads video campaign? What each one does, targeting and control, costs, what counts toward YPP, and when to pick which.",
+  desc="YouTube ads vs Google Ads: YouTube’s Promote button or a Google Ads video campaign? Targeting, control, cost, what counts toward YPP, and which to pick.",
   answer="<b>Short answer:</b> use YouTube Promote for a quick, simple boost of one video or Short with broad targeting. Use Google Ads when you need precise audiences, specific countries, detailed reporting or several campaigns at once. Both are real ads that YouTube allows; neither is the same as buying views.",
   published="2026-12-02", modified="2026-12-02", date_label="2 Dec 2026",
   body=f'''<h2>What YouTube Promote is</h2>

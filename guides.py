@@ -58,7 +58,7 @@ GUIDES = [
    cta=("Promote your release to music fans", "Google Ads targeted to music lovers, ad spend included, from $15.", "do-mega-youtube-video-promotion-to-music-lovers", "See music promotion on Fiverr")),
 
  A(gig="shorts", path="/blog/shorts-views-but-no-subscribers.html", short="Shorts views, no subscribers",
-   title="Why Your YouTube Shorts Get Views but No Subscribers (and How to Fix It)",
+   title="Shorts Get Views but No Subscribers? Why and How to Fix It",
    h1="Why your YouTube Shorts get views but no subscribers",
    desc="Shorts getting views but no subscribers? The real reasons: no clear channel promise, no path to more content, weak endings. Fixes you can apply today.",
    answer="<b>Short answer:</b> viewers subscribe when they expect more of the same. Give your Shorts a consistent series, a recognisable format, an ending that points to the next video, and a linked long video that shows what your channel is about.",
@@ -124,9 +124,9 @@ GUIDES = [
    cta=("Promote 2, 3 or 5 videos in one order", "A Google Ads campaign for each video, from $30.", "promote-multiple-youtube-videos-with-google-ads", "See multi-video promotion on Fiverr")),
 
  A(gig="niche-targeted", path="/blog/get-us-viewers-on-youtube.html", short="Get US viewers on YouTube",
-   title="How to Get US Viewers on YouTube (and Why They Cost More)",
+   title="How to Get a US Audience on YouTube: 8 Ways to Target the USA",
    h1="How to get US viewers on YouTube (and why they cost more)",
-   desc="Want more viewers from the United States? Make content US viewers search for, post at US times, and use country-targeted ads. Plus why US promotion costs more.",
+   desc="How to get and target a US audience on YouTube: content Americans search for, US upload times, USA-only ads, and why US promotion costs more.",
    answer="<b>Short answer:</b> make videos around topics and wording US viewers search for, publish when the US is awake, and use ads targeted to the United States only. Expect US-targeted ads to cost more, because advertisers compete harder for US viewers.",
    body='''<h2>Speak to a US viewer</h2>
 <p>Use the words US viewers type: US spelling, US examples, dollars, US brands and places where they fit. Check YouTube autocomplete for the phrasing people use.</p>
