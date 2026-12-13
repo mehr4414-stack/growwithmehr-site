@@ -95,6 +95,23 @@ GIGS = {
    price_note="Prices on Fiverr", pk=[("Full audit", 295, "Complete SEO, technical, backlink, competitor and AI search audit")]),
 }
 
+
+def price_glance():
+    """Price table for the cost guide, built from GIGS so it stays in sync with Fiverr."""
+    from gigs import PAGES
+    rows = [("youtube-ads", "Any video, niche viewers worldwide"), ("shorts", "YouTube Shorts"),
+            ("music", "Artists and labels"), ("podcast", "Podcast episodes"),
+            ("multi", "2, 3 or 5 videos at once"), ("niche-targeted", "Viewers in the USA only"),
+            ("google-ads", "Campaigns in your own Google Ads account")]
+    out = ['<table class="price-glance"><thead><tr><th>Service</th><th>Starting package</th><th>Middle package</th><th>Top package</th></tr></thead><tbody>']
+    for k, who in rows:
+        g = GIGS[k]
+        cells = "".join(f"<td><b>${pr}</b><br><span class=\"small\">{d}</span></td>" for _, pr, d in g["pk"])
+        out.append(f'<tr><td><a href="/services/{PAGES[k]["page"]}.html">{g["name"]}</a><br><span class="small">{who}</span></td>{cells}</tr>')
+    out.append("</tbody></table>")
+    return "\n".join(out)
+
+
 GROUPS = [
  ("YouTube promotion (ad spend included)", ["youtube-ads", "music", "shorts", "podcast", "multi", "niche-targeted", "organic"]),
  ("Google Ads on your own account", ["google-ads", "search-ads", "tracking", "consulting"]),
@@ -585,21 +602,18 @@ ARTICLES = [
   title="YouTube Video Promotion Cost and Pricing in 2026",
   h1="How much does YouTube video promotion cost in 2026?",
   desc="What YouTube video promotion really costs in 2026: YouTube Promote from $5, Google Ads setup, done-for-you packages, what changes the price and what to avoid.",
-  answer="<b>Short answer:</b> you can start with a few dollars in YouTube’s own Promote tool, pay for a done-for-you package from about $10, or have a specialist build campaigns in your own Google Ads account. What you’re really paying for is ad budget plus the skill to reach the right viewers.",
-  published="2026-12-02", modified="2026-12-02", date_label="2 Dec 2026",
-  body=f'''<h2>Option 1: do it yourself with YouTube Promote</h2>
+  answer="<b>Short answer:</b> you can start with a few dollars in YouTube’s own Promote tool, pay for a done-for-you package from $10 (ad spend included), or have a specialist build campaigns in your own Google Ads account. What you’re really paying for is ad budget plus the skill to reach the right viewers.",
+  published="2026-12-02", modified="2026-12-13", date_label="13 Dec 2026",
+  body=f'''<h2 id="prices">YouTube promotion prices at a glance</h2>
+<p>These are my current Fiverr prices for each YouTube promotion service, with what each package covers. The YouTube video, Shorts and music packages include the ad spend; with Google Ads setup you pay the ad spend to Google directly.</p>
+{price_glance()}
+<p class="small">Prices as listed on Fiverr on 13 December 2026. Some are year-end offer prices and can change; the Fiverr gig page always shows the current price. Views, subscribers and engagement depend on your video, so no package guarantees fixed numbers.</p>
+<h2>Option 1: do it yourself with YouTube Promote</h2>
 <p><a href="{PROMOTE}" rel="noopener">Promote</a> lives in YouTube Studio. You pick a video, a goal, broad targeting, a budget and an end date. Google’s <a href="{PLAYBOOK}" rel="noopener">Promote creator playbook</a> says results can start from as little as $5, though it recommends a bigger budget for meaningful results. It suits creators testing one video who are fine with broad targeting.</p>
 <h2>Option 2: Google Ads on your own account</h2>
 <p>Google Ads gives far more control: specific topics and placements, keywords, countries, formats and bids. Your ad spend is whatever you set. The cost is your time to learn it, or a specialist to set it up. My <a href="{F}set-up-google-ads-for-your-youtube-videos" rel="noopener">Google Ads setup for YouTube</a> costs $155 to $495 for setup and management, and you pay ad spend directly to Google.</p>
 <h2>Option 3: done-for-you packages</h2>
-<p>A specialist runs the ads with the ad spend included in a fixed price, so you only send a link. My current Fiverr prices:</p>
-<table><thead><tr><th>Package</th><th>Prices</th><th>Who it’s for</th></tr></thead><tbody>
-<tr><td><a href="{F}do-top-youtube-channel-promotion" rel="noopener">YouTube video promotion</a></td><td>$10, $30, $90 (year-end offer)</td><td>Any video, worldwide niche targeting</td></tr>
-<tr><td><a href="{F}do-youtube-shorts-video-promotion" rel="noopener">Shorts promotion</a></td><td>$10, $45, $85</td><td>Shorts creators</td></tr>
-<tr><td><a href="{F}do-mega-youtube-video-promotion-to-music-lovers" rel="noopener">Music video promotion</a></td><td>$15, $60, $145</td><td>Artists and labels</td></tr>
-<tr><td><a href="{F}do-targeted-countries-youtube-promotion" rel="noopener">USA-targeted promotion</a></td><td>$125, $245, $625</td><td>Anyone who needs US viewers only</td></tr>
-</tbody></table>
-<p class="small">Prices as listed on Fiverr on 2 December 2026.</p>
+<p>A specialist runs the ads with the ad spend included in a fixed price, so you only send a link. See the <a href="#prices">price table at the top of this page</a> for every package, from $10 for 1,000 niche viewers worldwide to $625 for 5,000 viewers in the USA.</p>
 <h2>What changes the price</h2>
 <ul>
 <li><b>Country.</b> US, UK and Canadian viewers cost more to reach than a worldwide audience.</li>
