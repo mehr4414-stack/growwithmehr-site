@@ -197,7 +197,62 @@ CHAPTERS = "https://support.google.com/youtube/answer/9884579"
 ENDSCREEN = "https://support.google.com/youtube/answer/6388789"
 CARDS = "https://support.google.com/youtube/answer/6140493"
 
+ADREQ = "https://support.google.com/adspolicy/answer/10249050"
+ADSTATUS = "https://support.google.com/google-ads/answer/1722129"
+ADFIX = "https://support.google.com/google-ads/answer/1704381"
+ADREVIEW = "https://support.google.com/google-ads/answer/1722120"
+
 ARTICLES = [
+ dict(gig="google-ads", path="/blog/youtube-video-ad-disapproved-or-limited.html", short="Video ad disapproved or limited?",
+  title="YouTube Video Ad Disapproved or Limited? What It Means and How to Fix It",
+  h1="YouTube video ad disapproved or “Eligible (limited)”? What the status means and how to fix it",
+  desc="What Google Ads statuses like Under review, Eligible (limited) and Disapproved mean for a YouTube video ad, the content rules that most often block video ads, and how to fix, resubmit or appeal. Based on Google Ads Help.",
+  answer="<b>Short answer:</b> open the <b>Ads</b> page in Google Ads, hover over the ad’s status or turn on the <b>Policy details</b> column to see which policy was flagged. Fix the video or the ad, then <b>save</b> it: saving sends it back for review automatically. If you believe the decision is wrong, or you’ve already fixed it, file an <b>appeal</b> in Policy manager. Also check the video is set to <b>Public or Unlisted</b>.",
+  published="2026-12-14", modified="2026-12-14", date_label="14 Dec 2026",
+  body=f'''<h2>Why a video ad gets stuck before it reaches anyone</h2>
+<p>Every YouTube ad you run through Google Ads is reviewed before it can serve. Google’s page <a href="{ADREVIEW}" rel="noopener">About the ad review process</a> says the review covers your headline, description, keywords, destination, and any images and video, and starts automatically when you create or edit an ad. Most ads are reviewed within one business day, though some take longer when they need a more complex review.</p>
+<p>That review is the reason a campaign can look “live” while nothing is happening. Before you spend time on targeting or budgets, it’s worth knowing what each status means and what to do about it.</p>
+<h2>What each ad status means</h2>
+<p>Google’s <a href="{ADSTATUS}" rel="noopener">Find your ad status</a> page lists the statuses you’ll see in the Status column. The ones that matter for a video ad:</p>
+<ul>
+<li><b>Under review:</b> the ad is still being checked and isn’t showing yet.</li>
+<li><b>Eligible:</b> the ad complies with policy and can show to all audiences.</li>
+<li><b>Eligible (limited):</b> the ad can run, but not in every situation, because of a policy restriction such as trademark use or gambling-related content.</li>
+<li><b>Eligible (limited all locations):</b> the policy restriction combined with your targeting means the ad can’t run in the locations you chose.</li>
+<li><b>Disapproved:</b> the content or destination breaks a Google Ads policy, so the ad gets no impressions.</li>
+<li><b>Not eligible:</b> not a policy problem. The campaign or ad group is paused, removed, ended, pending or incomplete.</li>
+</ul>
+<p>To see the reason, hover over the status, or add the <b>Policy details</b> column (Columns, then Attributes, then Policy details). That column explains why an ad isn’t Eligible and names the policy involved.</p>
+<h2>The content rules that most often hit video ads</h2>
+<p>YouTube ads have their own extra standard on top of the general Google Ads policies. The <a href="{ADREQ}" rel="noopener">YouTube and Discover feed ad requirements</a> group it into a few areas. For creators and musicians, these are the ones to check before you promote:</p>
+<ul>
+<li><b>Exaggerated or inaccurate claims.</b> Clickbait-style promises, misleading claims about price or results, false urgency, or exaggerated health claims. “This will change your life overnight” in the first seconds is the kind of line to rethink.</li>
+<li><b>Shocking or negative imagery.</b> Content designed to shock or scare, gore, and graphic footage of accidents or disasters. Content presented neutrally is allowed.</li>
+<li><b>Improper content.</b> Graphic violence or dangerous challenges, sexually suggestive content, recreational drugs (including nicotine and cannabis), and profanity or slurs. The page notes that bleeping or censoring is often not enough.</li>
+<li><b>Professional media.</b> Trailers for films, TV and games follow a modified standard but must clearly identify the source media.</li>
+</ul>
+<p>Music videos are where this comes up most. A video can be fine to publish on YouTube and still be limited or disapproved as an <i>ad</i> because of explicit lyrics, suggestive scenes or weapons. If that’s your situation, a clean edit, or a Short cut from the cleanest part, is often the practical route.</p>
+<h2>Check the video’s settings, too</h2>
+<p>The same requirements page says the video’s visibility must be set to <b>Public</b> or <b>Unlisted</b>. A private or deleted video can’t be used. It also notes that if you change the source video on YouTube, you need to create a new ad with the updated URL, so finish your edits before launching.</p>
+<h2>How to fix a disapproved ad</h2>
+<p>Google’s <a href="{ADFIX}" rel="noopener">Fix a disapproved ad or appeal a policy decision</a> page gives the steps:</p>
+<ol>
+<li>Go to <b>Ads</b> in the Campaigns menu and find the disapproved ad.</li>
+<li>Hover over the status and select <b>Read the policy</b> to see what was flagged.</li>
+<li>Hover over the ad, select <b>Edit</b>, and change it so it complies.</li>
+<li>Select <b>Save</b>. The ad is reviewed again automatically.</li>
+</ol>
+<p>If the problem is the landing page (for example a link in a call-to-action), fix that page or point the ad to one that meets the destination requirements, then save.</p>
+<h2>When to appeal instead</h2>
+<p>If you’ve fixed the issue or think the decision was a mistake, you can appeal from <b>Tools → Troubleshooting → Policy manager</b>, or by selecting the ads and choosing <b>Appeal policy decision</b>. You pick “Dispute decision” or “Made changes to comply with policy”. Google’s page says each ad has <b>3 appeals</b>, and you should wait at least 24 hours between appeals on the same ads. If an appeal fails or comes back as a duplicate, don’t keep resubmitting; make a minor edit to the ad text or final URL and save it instead.</p>
+<h2>How long should you wait?</h2>
+<p>Most reviews finish within one business day. The review process page says to check the ad’s status if it has been under review for more than 2 full business days, and to contact Google Ads support if it’s been more than a week. Keep in mind that every change restarts the review, so batch your edits rather than saving one tweak at a time.</p>
+<h2>Want someone to handle it?</h2>
+<p>Before you spend, run through our <a href="/blog/youtube-ads-campaign-checklist.html">YouTube ads campaign checklist</a>, and if you’re unsure whether to use YouTube’s own tool or a full campaign, read <a href="/blog/youtube-promote-vs-google-ads.html">YouTube Promote vs Google Ads</a>. If you’d rather hand it over, I can <a href="/services/google-ads-for-youtube.html">set up Google Ads for your YouTube videos</a> in your own account, or run <a href="/services/youtube-video-promotion.html">YouTube video promotion</a> for you with ad spend included. Either way, the video still has to meet Google’s ad policies; no one can push a disapproved video through.</p>''',
+  faq=[("Why does my YouTube ad say “Eligible (limited)”?", "Google Ads Help says the ad can run, but not in every situation, because of a policy restriction such as trademark use or gambling-related content. Hover over the status or open the Policy details column to see which policy applies."),
+       ("How long does Google take to review a YouTube ad?", "Google’s ad review page says most ads are reviewed within one business day. If it’s under review for more than 2 full business days, check the status; after more than a week, contact Google Ads support."),
+       ("Can I advertise an unlisted YouTube video?", "Yes. Google’s YouTube ad requirements say the video’s visibility must be set to Public or Unlisted. Private videos can’t be used for ads.")],
+  cta=("Want your video ad set up the right way?", "I set up and manage YouTube video campaigns in your own Google Ads account: targeting, bidding and optimisation. You pay your ad budget directly to Google.", "set-up-google-ads-for-your-youtube-videos", "See packages on Fiverr")),
  dict(gig="youtube-ads", path="/blog/youtube-chapters-end-screens-after-ads.html", short="Chapters and end screens for paid viewers",
   title="YouTube Chapters, End Screens and Cards: Keep Paid Viewers Watching",
   h1="How to use chapters, end screens and cards so viewers from ads keep watching",
