@@ -202,7 +202,46 @@ ADSTATUS = "https://support.google.com/google-ads/answer/1722129"
 ADFIX = "https://support.google.com/google-ads/answer/1704381"
 ADREVIEW = "https://support.google.com/google-ads/answer/1722120"
 
+LOCTARGET = "https://support.google.com/google-ads/answer/1722043"
+LANGTARGET = "https://support.google.com/google-ads/answer/1722078"
+
 ARTICLES = [
+ dict(gig="niche-targeted", path="/blog/youtube-ads-location-targeting-us-uk-canada.html", short="Location targeting for US, UK and Canada",
+  title="YouTube Ads for the US, UK or Canada: Location and Language Settings Explained",
+  h1="How to show YouTube ads only to viewers in the US, UK or Canada: location and language settings explained",
+  desc="How Google Ads location targeting works for YouTube ads aimed at the US, UK or Canada: Presence vs Presence or Interest, exclusions, language settings and the mistakes that send budget to the wrong country. Based on Google Ads Help.",
+  answer="<b>Short answer:</b> in your campaign’s <b>Locations</b> setting, choose the country (or states, provinces, regions or cities) you want. Where Google Ads shows <b>Location options</b>, the default is <b>Presence or Interest</b>, which can also reach people elsewhere who are interested in that place. If you only want viewers who are actually in the US, UK or Canada, choose <b>Presence</b>. Then match the language setting to the language of your video and check the location report after a few days.",
+  published="2026-12-16", modified="2026-12-16", date_label="16 Dec 2026",
+  body=f'''<h2>Why location settings matter so much for country-targeted ads</h2>
+<p>If you want a US, UK or Canadian audience, the location setting is the part of a campaign that decides who can see your ad at all. Get it slightly wrong and your budget can go to people in other countries, and your YouTube Analytics will still show most views coming from somewhere you didn’t intend. Google’s page on <a href="{LOCTARGET}" rel="noopener">targeting ads to geographic locations</a> explains that you can target whole countries, areas within a country, a radius around a place, or location groups.</p>
+<p>It also comes with an honest warning: location targeting is based on signals such as people’s settings, devices and behaviour, it is Google’s “best effort”, and 100% accuracy isn’t guaranteed. A small share of views from other countries is normal; a large share usually means a setting is off.</p>
+<h2>Presence vs Presence or Interest</h2>
+<p>Google’s <a href="{LOCATION}" rel="noopener">About advanced location options</a> page describes two ways to include a location:</p>
+<ul>
+<li><b>Presence or Interest</b> (the default and recommended option): reaches people who are likely to be in, or regularly in, your targeted location, <i>and</i> people who have shown interest in it. Interest can come from search terms, recent visits, or content they view about the place.</li>
+<li><b>Presence</b>: reaches only people who are likely to be located, or regularly located, in the locations you’ve targeted.</li>
+</ul>
+<p>Google gives an example: a bakery in Paris targeting Paris can, by default, also reach people elsewhere who have shown interest in Paris bakeries. For a creator or an artist who wants viewers <i>in</i> the US, UK or Canada, that wider reach is often not what you want. Google’s own page says to consider Presence when you only want people in specific locations and not people elsewhere who are interested in them. The trade-off is fewer impressions: Google notes that most campaigns see a decrease when they move away from the default.</p>
+<p>One detail to know: the page says these advanced options apply to the Search Network, the Display Network and Demand Gen. If you promote a video through a campaign type that shows a <b>Location options</b> section under Locations, you can choose there. If you don’t see it for your campaign type, the campaign uses its standard location targeting, so the country list you pick is your main control.</p>
+<h2>Exclusions</h2>
+<p>You can also exclude places. By default, an exclusion stops your ads from showing to people <b>likely to be located</b> in the excluded area. Google notes that people located outside those areas may still see your ads. Exclusions are useful when you target a large region but want to leave out part of it, for example targeting Canada for an English release while running Quebec as its own French campaign.</p>
+<h2>Countries, regions or cities?</h2>
+<ul>
+<li><b>Whole country</b> suits a release, a channel launch or a product sold nationwide. It gives the campaign the most room to find viewers.</li>
+<li><b>States, provinces or UK nations and regions</b> suit a tour, a regional scene or a business that only serves certain areas.</li>
+<li><b>Cities or a radius</b> suit a show, a venue or a local business. Google says it only allows locations that meet minimum privacy thresholds; for example, radius targeting under 1 km isn’t allowed.</li>
+</ul>
+<p>Targeting the US, UK and Canada together in one campaign is possible, but separate campaigns per country make the reports easier to read and let you set a budget for each market. US viewers usually cost more to reach than a worldwide audience, so a US-only campaign often needs a larger share of the budget; more on that in <a href="/blog/get-us-viewers-on-youtube.html">how to get US viewers on YouTube</a>.</p>
+<h2>Match the language to the video</h2>
+<p>Location and language are separate settings. Google’s <a href="{LANGTARGET}" rel="noopener">About language targeting</a> page says that on YouTube, ads can be shown based on the languages a person understands, using the language they set on the YouTube homepage plus signals such as browser language, location and browsing history. In practice: an English video should target English speakers, and a French video for Quebec should target French. The same page notes that from September 2026 the campaign language setting is being removed for Search campaigns, but language settings still apply to YouTube within Performance Max, so don’t assume the setting has disappeared everywhere.</p>
+<h2>Check where your views actually came from</h2>
+<p>After the campaign has run for a few days, check two places. In Google Ads, the locations report shows where ad interactions happened. In YouTube Studio, the Geography view in Analytics shows viewers by country. If a large share is outside your target countries, check whether the campaign is on Presence or Interest, whether you added the right locations, and whether the language setting matches. Our guide to <a href="/blog/youtube-ad-views-in-analytics.html">how YouTube ad views show in Analytics</a> explains which numbers come from ads.</p>
+<h2>Want country targeting done for you?</h2>
+<p>I run <a href="/services/usa-youtube-promotion.html">USA-targeted YouTube promotion</a> through Google Ads with ad spend included, and I can set up custom offers for the UK or Canada; see the <a href="/blog/youtube-promotion-uk-artists-creators.html">UK</a> and <a href="/blog/youtube-promotion-canada-artists-creators.html">Canada</a> guides first. If you’d rather keep the budget and settings in your own account, I can <a href="/services/google-ads-for-youtube.html">set up Google Ads for your YouTube videos</a> with the location and language options configured for your market. Real ads only: no bots, view exchanges or guaranteed numbers.</p>''',
+  faq=[("What is the difference between Presence and Presence or Interest in Google Ads?", "Google Ads Help says Presence or Interest, the default, reaches people in or regularly in your targeted locations plus people who have shown interest in them. Presence reaches only people who are likely to be located, or regularly located, in the targeted locations."),
+       ("Why do my US-targeted YouTube ads show views from other countries?", "Google says location targeting is a best effort based on signals like settings, devices and behaviour, so 100% accuracy isn’t guaranteed. If many views come from elsewhere, check whether the campaign uses Presence or Interest, which can also reach people outside the country who are interested in it."),
+       ("Should I target the US, UK and Canada in one campaign or separately?", "Either works, but separate campaigns let you set a budget for each country and see clearly how each audience responds, which matters because costs differ between countries.")],
+  cta=("Want your video shown to viewers in the US?", "Google Ads shown only to viewers in the USA, ad spend included, from $125. Message me for a UK or Canada custom offer.", "do-targeted-countries-youtube-promotion", "See USA promotion on Fiverr")),
  dict(gig="google-ads", path="/blog/youtube-video-ad-disapproved-or-limited.html", short="Video ad disapproved or limited?",
   title="YouTube Video Ad Disapproved or Limited? What It Means and How to Fix It",
   h1="YouTube video ad disapproved or “Eligible (limited)”? What the status means and how to fix it",
