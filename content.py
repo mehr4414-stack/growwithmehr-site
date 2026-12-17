@@ -205,7 +205,54 @@ ADREVIEW = "https://support.google.com/google-ads/answer/1722120"
 LOCTARGET = "https://support.google.com/google-ads/answer/1722043"
 LANGTARGET = "https://support.google.com/google-ads/answer/1722078"
 
+OVERDELIVERY = "https://support.google.com/google-ads/answer/1704443"
+TOTALBUDGET = "https://support.google.com/google-ads/answer/10486938"
+BUDGETCHANGE = "https://support.google.com/google-ads/answer/10487143"
+VIDEOCAMP = "https://support.google.com/google-ads/answer/2375497"
+VIDEOTIPS = "https://support.google.com/google-ads/answer/3013684"
+
 ARTICLES = [
+ dict(gig="google-ads", path="/blog/youtube-ads-budget-release-week.html", short="Budget and schedule for a release week",
+  title="YouTube Ads Budget for a Release Week: Daily vs Campaign Total Budget",
+  h1="How to set a YouTube ads budget and schedule for a release week: daily vs campaign total budget",
+  desc="Daily or campaign total budget for a YouTube video campaign around a release? How each one spends, the 2x daily and 30.4x monthly limits, start and end dates, ad schedules and the edits to avoid. Based on Google Ads Help.",
+  answer="<b>Short answer:</b> for a fixed release window, a <b>campaign total budget</b> with a start and end date is the simplest choice: Google tries to spend it evenly over the dates and never charges more than the total. Pick it when you create the campaign, because the budget type can’t be changed later. If you want to adjust spend day by day, use an <b>average daily budget</b>, knowing that a single day can spend up to twice that amount.",
+  published="2026-12-17", modified="2026-12-17", date_label="17 Dec 2026",
+  body=f'''<h2>Why the budget setting matters for a release</h2>
+<p>A single, an album focus track or a big video usually has a clear window: the days before release, release day and the week or two after. How your budget is set decides how evenly the money is spread across that window, and whether you can change course once you see how people respond. Google Ads gives video campaigns two budget types, and they behave quite differently.</p>
+<p>Google’s guide to <a href="{VIDEOCAMP}" rel="noopener">creating a Video campaign</a> says you can choose a <b>campaign total budget</b> for the whole campaign, or a <b>daily budget</b>, the average amount you want to spend each day. A start and end date is required if you use a campaign total budget.</p>
+<h2>How an average daily budget spends</h2>
+<p>An average daily budget is not a hard cap per day. Google’s page <a href="{OVERDELIVERY}" rel="noopener">About overdelivery and your average daily budget</a> says a campaign might spend up to twice its average daily budget on a given day, and that by the end of the month you will have spent no more than 30.4 times the average daily budget. Google adds that it may serve more than these limits but you don’t pay for the extra.</p>
+<p>For a release this has two consequences:</p>
+<ul>
+<li><b>Busy days can take more.</b> If release day draws more viewers, the campaign can spend more that day and less on quieter days.</li>
+<li><b>Changes act fast.</b> According to <a href="{BUDGETCHANGE}" rel="noopener">How budget changes take effect</a>, a new average daily budget is applied immediately. On the day you change it, the daily limit is based on the highest budget you set that day, so raising and then lowering the budget the same morning can still allow up to twice the higher figure.</li>
+</ul>
+<h2>How a campaign total budget spends</h2>
+<p>With a total budget you enter one amount and the dates. Google’s Video campaign guide says it will try to spend the total evenly over the campaign, and you are billed up to the amount you entered. The page <a href="{TOTALBUDGET}" rel="noopener">About campaign total budgets</a> adds a few rules worth knowing before release week:</p>
+<ul>
+<li>There is no daily spending limit, and you will never be charged more than the total budget.</li>
+<li>The minimum period is 3 days. Google lists YouTube campaigns among those that can use total budgets and says that for Demand Gen and YouTube the dates can run up to a year.</li>
+<li>You can’t change the budget type after a campaign is created, and existing campaigns can’t switch from an average daily budget to a total budget. Decide before you launch.</li>
+<li>If you change the total or the end date, the remaining budget is spread again over the remaining days. Google recommends keeping edits to a minimum because frequent changes can disrupt optimisation and cause uneven spend.</li>
+</ul>
+<h2>Which one fits your release?</h2>
+<ul>
+<li><b>Fixed amount, fixed dates:</b> a campaign total budget. You know the most you can be charged, and spend is paced across the window without you watching it every day.</li>
+<li><b>You want to react day by day:</b> an average daily budget. You can raise it when a video is holding viewers and lower it when it isn’t, as long as you remember the 2x daily allowance.</li>
+<li><b>Several videos from the same release:</b> one campaign per video, or one ad group per video, makes it easy to see which one deserves more budget. Our guide to <a href="/blog/promote-album-or-video-series-youtube.html">promoting an album or video series</a> covers how to order and compare them.</li>
+</ul>
+<h2>Start and end dates, and ad schedules</h2>
+<p>Set the start date for the day the video is public, or the day of the <a href="/blog/youtube-premiere-music-video-release.html">YouTube Premiere</a> if you are using one, and make sure the video is Public or Unlisted before then so the ad can be reviewed. The end date closes the window; for a total budget it also sets how the money is paced.</p>
+<p>Ad schedules are optional. In Google’s Video campaign guide they sit under <b>Additional settings</b>, alongside devices and frequency capping. Google’s <a href="{VIDEOTIPS}" rel="noopener">tips for optimising a Video campaign</a> say the schedule setting lets you choose certain hours or days of the week for your ads and control how long the campaign runs. If you schedule only a few hours a day, the same budget has fewer hours to spend in, so check delivery after the first day.</p>
+<h2>Give it time before judging</h2>
+<p>Google’s tips page suggests scheduling an in-stream ad to run for one month, and notes that rising cost per view after a couple of weeks live could be a sign of creative fatigue. It also says trends in view rate matter more than a single snapshot. For a release, that means judging the campaign on several days of data rather than on release day alone, and refreshing the ad cut if costs climb later. To read the results correctly, see <a href="/blog/youtube-ad-views-in-analytics.html">how YouTube ad views show in Analytics</a> and the <a href="/blog/youtube-ads-campaign-checklist.html">YouTube ad campaign checklist</a>.</p>
+<h2>Want it set up for you?</h2>
+<p>I can <a href="/services/google-ads-for-youtube.html">set up Google Ads for your YouTube videos</a> in your own account, with the budget type, dates, targeting and schedule chosen for your release; you pay your ad budget directly to Google. If you would rather send a link and have the ad spend included, my <a href="/services/music-video-promotion.html">music video promotion</a> runs Google Ads aimed at music fans. Real ads only: no bots, view exchanges or guaranteed numbers.</p>''',
+  faq=[("Can a YouTube ad campaign spend more than its daily budget?", "Yes, on a single day. Google Ads Help says a campaign with an average daily budget might spend up to twice that amount on a given day, but by the end of the month you won’t be charged more than 30.4 times the average daily budget."),
+       ("Can I switch a video campaign from a daily budget to a campaign total budget?", "No. Google Ads Help says the budget type can’t be changed after a campaign is created, so choose a campaign total budget when you build the campaign if you want one."),
+       ("What is the shortest campaign total budget I can set?", "Google Ads Help says the minimum time period for a campaign total budget is 3 days, and a start and end date are required.")],
+  cta=("Want your release campaign set up properly?", "I set up and manage YouTube video campaigns in your own Google Ads account, from $155. You pay your ad budget directly to Google.", "set-up-google-ads-for-your-youtube-videos", "See Google Ads setup on Fiverr")),
  dict(gig="niche-targeted", path="/blog/youtube-ads-location-targeting-us-uk-canada.html", short="Location targeting for US, UK and Canada",
   title="YouTube Ads for the US, UK or Canada: Location and Language Settings Explained",
   h1="How to show YouTube ads only to viewers in the US, UK or Canada: location and language settings explained",
