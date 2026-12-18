@@ -211,7 +211,57 @@ BUDGETCHANGE = "https://support.google.com/google-ads/answer/10487143"
 VIDEOCAMP = "https://support.google.com/google-ads/answer/2375497"
 VIDEOTIPS = "https://support.google.com/google-ads/answer/3013684"
 
+YTSEGMENTS = "https://support.google.com/google-ads/answer/7181409"
+DATASEGMENTS = "https://support.google.com/google-ads/answer/10569356"
+FREQCAP = "https://support.google.com/google-ads/answer/6034106"
+
 ARTICLES = [
+ dict(gig="google-ads", path="/blog/retarget-youtube-viewers-google-ads.html", short="Retarget people who watched your videos",
+  title="How to Retarget People Who Watched Your YouTube Videos (YouTube Data Segments)",
+  h1="How to show YouTube ads to people who already watched your videos: YouTube data segments explained",
+  desc="Show your next YouTube ad to people who already watched your videos or visited your channel. How YouTube data segments work in Google Ads, the 100-viewer minimum, the 540-day limit, setup steps and frequency caps. Based on Google Ads Help.",
+  answer="<b>Short answer:</b> link your YouTube channel to Google Ads with data collection turned on, then create a <b>YouTube users</b> segment in Audience manager. Choose the channel or video, the viewer action and how many days people stay in the segment (up to 540). Once at least 100 viewers have interacted, you can add the segment to a video campaign, for example to show a new release to people who watched your last one.",
+  published="2026-12-18", modified="2026-12-18", date_label="18 Dec 2026",
+  body=f'''<h2>Why retarget your own viewers?</h2>
+<p>People who already watched one of your videos, or visited your channel, have shown some interest in what you make. When you release the next single, episode or tutorial, they are often a sensible first audience to show it to, alongside new viewers who have never seen you before. Google Ads lets you do this with <b>YouTube data segments</b>, part of what Google calls “your data segments”.</p>
+<p>Google’s overview <a href="{DATASEGMENTS}" rel="noopener">About your data segments</a> describes the YouTube option as showing ads to people who have interacted with your videos or YouTube channel as they use YouTube and browse Display Network videos, websites and apps.</p>
+<h2>Before you start: what has to be in place</h2>
+<p>Google’s page <a href="{YTSEGMENTS}" rel="noopener">Use your data segments to advertise on YouTube</a> lists a few requirements. Check them first, because most “my segment is empty” problems come from one of these:</p>
+<ul>
+<li><b>Link the channel.</b> Your YouTube channel or videos must be linked to your Google Ads account, and data collection must be enabled while linking.</li>
+<li><b>Personalised ads.</b> Google says targeting viewers who interacted with your channel or video won’t work if personalised ads are turned off in your YouTube account settings.</li>
+<li><b>Not “Made for Kids”.</b> The channel and video content must not be marked as Made for Kids, and videos with sensitive content aren’t eligible.</li>
+<li><b>Policy.</b> The videos used to build segments must comply with Google’s personalised advertising policy.</li>
+<li><b>Size and status.</b> The list status should be Open, with a minimum of 100 active users on it.</li>
+</ul>
+<h2>How to create a YouTube data segment</h2>
+<p>Following Google’s steps on the same help page:</p>
+<ol>
+<li>In Google Ads, open the <b>Tools</b> menu, then <b>Shared library</b> and <b>Audience manager</b>.</li>
+<li>Select the plus button, then <b>YouTube users</b>.</li>
+<li>Name the segment clearly, for example “Watched last single, 90 days”.</li>
+<li>Choose the linked YouTube channel or video.</li>
+<li>Pick the viewer action from the <b>Action</b> drop-down and enter the membership duration in days. Google says the maximum is 540 days, and that people stay in the segment for no longer than the duration you set.</li>
+<li>Under <b>Pre-fill options</b>, choose whether to start with people who matched the action in the past 30 days or with an empty list. Pre-filling means a segment for a video that already has viewers can be usable much sooner.</li>
+<li>Select <b>Continue</b>. Google notes that once the segment has interactions from at least 100 viewers, you can use it in campaigns from the “Your data segments” tab.</li>
+</ol>
+<h2>How to use it for a release</h2>
+<ul>
+<li><b>Keep it in its own campaign or ad group.</b> A separate ad group for “past viewers” lets you compare its cost and view rate with your new-audience targeting, instead of mixing the two.</li>
+<li><b>Keep targeting broad.</b> Google warns that when you combine several targeting methods, all of them apply, which may significantly restrict impressions. A small segment plus narrow topics and a narrow age range can end up reaching almost nobody.</li>
+<li><b>Match the duration to your release rhythm.</b> If you release every month or two, a shorter window keeps the segment to recent viewers; for a slower schedule, a longer window keeps more people in it.</li>
+<li><b>Pair it with the right country settings.</b> If you only want viewers in the US, UK or Canada, the campaign’s location settings still apply. See our guide to <a href="/blog/youtube-ads-location-targeting-us-uk-canada.html">location and language settings</a>.</li>
+</ul>
+<h2>Don’t show the same ad too often</h2>
+<p>A retargeting audience is smaller than a new-viewer audience, so the same people can see your ad repeatedly. Google’s page <a href="{FREQCAP}" rel="noopener">Use frequency capping</a> says Video campaigns can cap impressions, views, or both, per day, week or month, set at campaign level under <b>Additional settings</b>. Google also notes that if the same videos run in other Video campaigns, those impressions and views count towards the cap, and that the cap applies to in-stream and bumper ads. For budget pacing over a release window, see <a href="/blog/youtube-ads-budget-release-week.html">daily vs campaign total budget</a>.</p>
+<h2>What this can’t do</h2>
+<p>A data segment changes who sees the ad, not whether they like the video. If past viewers skip it, the fix is usually the opening seconds and thumbnail, covered in <a href="/blog/youtube-thumbnail-and-hook-before-ads.html">fix your thumbnail and hook before paying for ads</a>. Results show up in YouTube Analytics like any other ad traffic; see <a href="/blog/youtube-ad-views-in-analytics.html">how ad views show in Analytics</a>.</p>
+<h2>Want it set up for you?</h2>
+<p>I can <a href="/services/google-ads-for-youtube.html">set up Google Ads for your YouTube videos</a> in your own account, including linking the channel, building past-viewer segments and setting sensible frequency caps; you pay your ad budget directly to Google. If you would rather just send a link with ad spend included, see <a href="/services/youtube-video-promotion.html">YouTube video promotion</a>. Real ads only: no bots, view exchanges or guaranteed numbers.</p>''',
+  faq=[("How many viewers does a YouTube data segment need before I can use it?", "Google Ads Help says you can use the segment in campaigns once it has interactions from at least 100 viewers, and the list should be Open with a minimum of 100 active users."),
+       ("How long can people stay in a YouTube data segment?", "You set the membership duration in days when you create the segment. Google Ads Help says the maximum is 540 days."),
+       ("Why is my YouTube viewer segment not filling?", "Common causes listed by Google Ads Help: the channel isn't linked with data collection enabled, personalised ads are turned off in the YouTube account settings, or the channel or videos are marked as Made for Kids or contain sensitive content.")],
+  cta=("Want your past viewers to see your next video?", "I set up YouTube video campaigns in your own Google Ads account, including viewer segments and frequency caps, from $155. You pay your ad budget directly to Google.", "set-up-google-ads-for-your-youtube-videos", "See Google Ads setup on Fiverr")),
  dict(gig="google-ads", path="/blog/youtube-ads-budget-release-week.html", short="Budget and schedule for a release week",
   title="YouTube Ads Budget for a Release Week: Daily vs Campaign Total Budget",
   h1="How to set a YouTube ads budget and schedule for a release week: daily vs campaign total budget",
