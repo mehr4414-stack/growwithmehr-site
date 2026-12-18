@@ -2,6 +2,14 @@
 """One practical guide per Fiverr gig (Dec 2026). Facts only; external links limited to verified official pages."""
 from content import FAKE, PROMOTE, F
 
+IDXREPORT = "https://support.google.com/webmasters/answer/7440203"
+CWV = "https://developers.google.com/search/docs/appearance/core-web-vitals"
+SNIPPET = "https://developers.google.com/search/docs/appearance/snippet"
+HELPFUL = "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+AIOPT = "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+GENCTRL = "https://developers.google.com/search/docs/fundamentals/gen-ai-controls"
+OAIBOTS = "https://developers.openai.com/api/docs/bots"
+
 D = dict(published="2026-12-02", modified="2026-12-02", date_label="2 Dec 2026")
 
 
@@ -332,34 +340,71 @@ GUIDES = [
         ("What should my Facebook cover photo show?", "What you do or your current offer, with key text away from the edges.")],
    cta=("Get a professional page set up", "Complete, optimised Facebook business page, from $55.", "create-a-professional-facebook-business-page", "See page setup on Fiverr")),
 
- A(gig="seo-audit", path="/blog/what-seo-audit-should-cover.html", short="What an SEO audit covers",
-   title="What a Website SEO Audit Should Cover in 2026 (Including AI Search)",
-   h1="What a website SEO audit should cover in 2026",
-   desc="A complete SEO audit checklist: indexing, technical health, Core Web Vitals, on-page, internal links, structured data, content gaps, backlinks and AI search readiness.",
-   answer="<b>Short answer:</b> a useful audit checks whether Google can crawl and index your pages, how fast and stable they are, whether each page targets a clear search, how pages link together, structured data, content gaps against competitors, backlinks, and whether your content is easy for AI search to quote. Then it ranks fixes by impact.",
-   body='''<h2>1. Indexing</h2>
-<p>Which pages are indexed, which aren’t and why, using Google Search Console’s page indexing report. Check robots.txt, noindex tags, canonicals and the sitemap.</p>
+ dict(gig="seo-audit", path="/blog/what-seo-audit-should-cover.html", short="Website audit checklist 2026",
+   title="Website Audit Checklist 2026: SEO and AI Search",
+   h1="Website audit checklist for 2026: what an SEO audit should cover, including AI search",
+   desc="A 2026 website audit checklist: indexing, Core Web Vitals (2.5 s / 200 ms / 0.1), titles, internal links, structured data, content quality, links and AI search (AI Overviews, ChatGPT search). Based on Google documentation.",
+   answer="<b>Short answer:</b> a 2026 website audit checks, in order: can search engines crawl and index the pages that matter; are the pages fast and stable (Core Web Vitals); does each page target one clear search with a title that earns the click; do pages link to each other sensibly; is the content original, accurate and clearly authored; and can AI search features (Google AI Overviews, ChatGPT search) reach and quote it. Google says optimising for its AI features is still SEO, so the same fundamentals apply. A good audit ends with fixes ranked by impact.",
+   published="2026-12-02", modified="2026-12-18", date_label="18 Dec 2026",
+   body=f'''<h2>How to use this checklist</h2>
+<p>Work through the sections in order. There is no point polishing titles on pages Google hasn’t indexed, and no point chasing links to a slow page. For each item, write down what you found, why it matters and how much effort the fix takes. That list, sorted by impact, is your audit.</p>
+<h2>1. Indexing: are the right pages in Google?</h2>
+<p>Open the <a href="{IDXREPORT}" rel="noopener">Page indexing report</a> in Search Console and check the reasons pages are not indexed. Google’s own advice is that “not indexed” is not necessarily bad: examine the reason first.</p>
+<ul>
+<li><b>Alternate page with proper canonical tag</b> means the page points to a canonical version that is indexed. Google says there is nothing to do.</li>
+<li><b>Discovered – currently not indexed</b> means Google found the URL but hasn’t crawled it yet.</li>
+<li><b>Crawled – currently not indexed</b> is, in Google’s words, a common message that doesn’t necessarily need attention. For pages that matter, inspect them with the URL Inspection tool.</li>
+<li><b>Real errors</b> to fix: important pages blocked by robots.txt, carrying a stray <code>noindex</code>, canonicalised to the wrong URL, returning 404 or redirecting in chains, or missing from the XML sitemap.</li>
+</ul>
+<p>A real example: when this site relaunched in December 2026 with about 50 URLs, Search Console listed 19 of them as “Discovered – currently not indexed” two weeks later. Nothing was broken; new sites with few links get crawled gradually. The useful response was to keep the sitemap clean, link new pages from older indexed ones and request indexing for the most important URLs, not to rewrite pages that Google had never read.</p>
 <h2>2. Technical health</h2>
-<p>Broken links, redirect chains, duplicate pages, HTTPS and mobile usability.</p>
+<ul>
+<li>One version of the site: HTTPS only, and either www or non-www, with the other redirecting in a single 301.</li>
+<li>No internal links to 404 pages or redirects. Crawl the site and fix links at the source.</li>
+<li>Mobile layout that works without zooming or sideways scrolling.</li>
+<li>Duplicate pages consolidated (same content on several URLs, printer versions, tracking parameters).</li>
+</ul>
 <h2>3. Core Web Vitals</h2>
-<p>Loading (LCP), responsiveness (INP) and visual stability (CLS) on real devices.</p>
-<h2>4. On-page</h2>
-<p>Does each important page have one clear topic, a descriptive title and meta description, logical headings and content that answers the search?</p>
+<p>Google’s <a href="{CWV}" rel="noopener">Core Web Vitals page</a> gives the targets: Largest Contentful Paint within <b>2.5 seconds</b>, Interaction to Next Paint under <b>200 milliseconds</b> and Cumulative Layout Shift under <b>0.1</b>. Google highly recommends good Core Web Vitals and says they align with what its core ranking systems reward, but they are one part of page experience, not a switch that decides rankings. Check field data in Search Console first; lab tests in PageSpeed Insights help find the cause.</p>
+<h2>4. Titles, descriptions and headings</h2>
+<ul>
+<li>Each important page targets one search intent and has a unique title that starts with the words people actually search. Search Console’s Performance report shows those words.</li>
+<li>Pages with many impressions and few clicks are the quickest wins: the page is being shown, but the title or snippet isn’t earning the click.</li>
+<li>Meta descriptions summarise the page. Google’s <a href="{SNIPPET}" rel="noopener">snippet guidelines</a> say it builds snippets mainly from the page content and uses the meta description when it describes the page better, and warns against long strings of keywords.</li>
+<li>One H1, then headings that follow the structure of the page.</li>
+</ul>
 <h2>5. Internal links</h2>
-<p>Important pages should be linked from related pages with descriptive anchor text, not buried.</p>
+<p>Important pages should be reachable in a few clicks from the home page and linked from related pages with descriptive anchor text. Look for orphan pages (no internal links), money pages buried deep in the site and “related posts” blocks that link to everything instead of what is genuinely related.</p>
 <h2>6. Structured data</h2>
-<p>Valid schema for your business, products or services, articles and FAQs where appropriate.</p>
-<h2>7. Content and keyword gaps</h2>
-<p>What competitors rank for that you don’t, and which pages you should create or improve.</p>
-<h2>8. Backlinks and authority</h2>
-<p>Who links to you, whether any links look risky, and realistic ways to earn better ones.</p>
+<p>Check that schema is valid and, just as important, matches what is visible on the page: Article with author and dates for guides, BreadcrumbList for navigation, Organization or Person for who runs the site, Product or Service where relevant. Structured data helps eligibility for rich results; it doesn’t make thin content rank.</p>
+<h2>7. Content quality and trust</h2>
+<p>Google’s guidance on <a href="{HELPFUL}" rel="noopener">helpful, reliable, people-first content</a> is the best audit rubric here. It asks whether content shows first-hand expertise, whether pages carry a byline where readers would expect one, and whether bylines lead to more information about the author. It calls trust the most important part of E-E-A-T. In an audit, flag:</p>
+<ul>
+<li>Pages that only restate what other sites say, with no original experience, data or examples.</li>
+<li>Missing or vague authorship, and an About page that doesn’t say who is behind the site.</li>
+<li>Outdated facts, prices or screenshots.</li>
+<li>Several near-identical pages competing for the same search.</li>
+</ul>
+<h2>8. Links and mentions</h2>
+<p>Review who links to the site and whether any links look bought or spammy. For a small business, the realistic wins are genuine profiles (business listings, professional profiles, the platforms where you actually sell), partners and clients who can mention you, and content good enough that people cite it. Avoid link schemes; they are a risk, not a shortcut.</p>
 <h2>9. AI search readiness</h2>
-<p>Clear entities (who you are, what you do), direct answers near the top of pages and consistent facts across the web make your content easier for AI search features to understand and cite.</p>
-<h2>10. A prioritised plan</h2>
-<p>An audit is only useful if it tells you what to fix first. Expect fixes ranked by impact and effort.</p>''',
-   faq=[("How often should I audit my website?", "A full audit once or twice a year, plus quick checks after big site changes."),
-        ("Does an audit include fixing the issues?", "Usually not; an audit diagnoses and prioritises. Implementation is a separate job.")],
-   cta=("Get a full audit with a clear plan", "SEO, technical, backlink, competitor and AI search audit, $295.", "audit-your-website-for-seo-ai-search-visibility-and-growth-gaps", "See the SEO audit on Fiverr")),
+<p>Google’s guide to <a href="{AIOPT}" rel="noopener">optimising for generative AI features</a> says that optimising for AI search is still SEO. For a page to be shown as a supporting link in AI Overviews or AI Mode it must be indexed and eligible to appear with a snippet, and Google says you don’t need special AI text files, markup or Markdown for Google Search. What it does recommend: a unique point of view, non-commodity content, accurate and up-to-date information and a clear structure.</p>
+<ul>
+<li><b>Google:</b> check that important pages aren’t using <code>nosnippet</code> or a very small <code>max-snippet</code> by accident; Google’s <a href="{GENCTRL}" rel="noopener">generative AI controls</a> page explains that these also limit use in AI Overviews and AI Mode. Blocking <code>Google-Extended</code> doesn’t affect inclusion or ranking in Search.</li>
+<li><b>ChatGPT search:</b> OpenAI’s <a href="{OAIBOTS}" rel="noopener">crawler documentation</a> says sites that opt out of <code>OAI-SearchBot</code> won’t be shown in ChatGPT search answers, and that <code>GPTBot</code> is the separate crawler for model training. Check robots.txt, and any firewall or hosting “bot protection”, isn’t blocking the search crawler you want.</li>
+<li><b>Bing:</b> verify the site in Bing Webmaster Tools and submit the sitemap, since other search and AI products draw on Bing’s index too.</li>
+<li><b>Clear facts:</b> who you are, what you offer, where and at what price, stated plainly and consistently on your site and your public profiles. Direct answers near the top of a page are easy for people and AI systems to quote.</li>
+</ul>
+<h2>10. The prioritised plan</h2>
+<p>Finish with a short list, not a 200-row export: what to fix first (usually indexing and errors on important pages), what to improve next (titles on high-impression pages, thin or duplicate content) and what to build over time (original content and genuine mentions). Re-check Search Console a few weeks after each batch of fixes.</p>
+<h2>Want it done for you?</h2>
+<p>My <a href="/services/seo-audit.html">SEO and AI search visibility audit</a> covers all ten areas above, with Search Console analysis if you give access, and ends with a prioritised action plan. It is analysis and recommendations; implementation is separate.</p>''',
+   faq=[("What is the most important part of a website audit in 2026?", "Indexing. If Google hasn't indexed a page, nothing else on it matters for search. Start with the Page indexing report in Search Console, then move to speed, titles and content."),
+        ("Do I need llms.txt or special markup to appear in AI Overviews?", "Not for Google. Google's guide to generative AI features says you don't need new machine-readable files, AI text files or special markup to appear in Google Search; pages need to be indexed and eligible for a snippet."),
+        ("How often should I audit my website?", "A full audit once or twice a year, plus quick checks after big changes such as a redesign, a move to a new domain or a large batch of new pages."),
+        ("Does an audit include fixing the issues?", "Usually not. An audit diagnoses and prioritises; implementation is a separate job.")],
+   cta=("Get a full audit with a clear plan", "SEO, technical, content, backlink and AI search audit with a prioritised action plan, $295.", "audit-your-website-for-seo-ai-search-visibility-and-growth-gaps", "See the SEO audit on Fiverr")),
+
 ]
 
 # Apply expanded versions (deeper guides), keeping published date and updating modified date

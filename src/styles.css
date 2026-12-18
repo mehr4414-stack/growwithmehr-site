@@ -265,3 +265,8 @@ section{padding:84px 0}
   .float{padding:9px 11px}.float b{font-size:.98rem}
   .hero .btns .btn{width:100%}
 }
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:10px 22px;margin:18px 0 30px}
+.facts dt{font-weight:700;color:var(--ink,#fff)}
+.facts dd{margin:0;color:inherit}
+@media (max-width:640px){.facts{grid-template-columns:1fr}.facts dd{margin-bottom:8px}}
+.box.author{margin-top:28px}

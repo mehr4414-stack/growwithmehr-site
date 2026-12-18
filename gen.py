@@ -5,6 +5,36 @@ from content import ARTICLES, REVIEWS, FAQ, GIGS
 from gigs import PAGES, ORDER, CATS
 from guides import GUIDES
 ARTICLES = GUIDES + ARTICLES
+
+# Shorter <title> tags (Google truncates long titles); keyword first. H1s stay as written.
+SEO_TITLES = {
+ "/blog/retarget-youtube-viewers-google-ads.html": "Retarget YouTube Viewers With Google Ads (Data Segments)",
+ "/blog/youtube-ads-budget-release-week.html": "YouTube Ads Budget for a Release Week: Daily vs Total",
+ "/blog/youtube-ads-location-targeting-us-uk-canada.html": "YouTube Ads Location Targeting: US, UK and Canada",
+ "/blog/youtube-video-ad-disapproved-or-limited.html": "YouTube Video Ad Disapproved or Limited? How to Fix It",
+ "/blog/youtube-chapters-end-screens-after-ads.html": "YouTube Chapters, End Screens and Cards After Ads",
+ "/blog/youtube-video-title-for-search.html": "How to Write a YouTube Title for Search (2026)",
+ "/blog/target-youtube-ads-fans-of-similar-artists.html": "Target YouTube Ads at Fans of Similar Artists",
+ "/blog/youtube-premiere-music-video-release.html": "YouTube Premiere for a Music Video: Setup and Ads",
+ "/blog/youtube-ad-formats-for-music-videos.html": "Skippable, Bumper or Shorts Ads for a Music Video?",
+ "/blog/youtube-ad-views-in-analytics.html": "How YouTube Ad Views Show in YouTube Analytics",
+ "/blog/youtube-promotion-canada-artists-creators.html": "YouTube Promotion in Canada: Reach Canadian Viewers",
+ "/blog/youtube-promotion-uk-artists-creators.html": "YouTube Promotion in the UK: How to Reach UK Viewers",
+ "/blog/is-youtube-promotion-safe.html": "Is YouTube Promotion Safe? Real Ads vs Fake Views",
+ "/blog/youtube-ads-vs-organic-promotion.html": "YouTube Ads vs Organic Promotion: Which Grows Faster?",
+ "/blog/first-1000-youtube-subscribers.html": "How to Get Your First 1,000 YouTube Subscribers",
+ "/blog/how-to-promote-music-video-youtube.html": "How to Promote a Music Video on YouTube in 2026",
+ "/blog/get-us-viewers-on-youtube.html": "How to Get a US Audience on YouTube: 8 Ways",
+ "/blog/youtube-ads-campaign-checklist.html": "How to Set Up a YouTube Ad Campaign: Checklist",
+ "/blog/check-google-ads-conversion-tracking.html": "Is Your Google Ads Conversion Tracking Working?",
+ "/blog/facebook-instagram-ads-not-converting.html": "Facebook and Instagram Ads Not Converting? 9 Checks",
+ "/blog/tiktok-ads-for-small-business.html": "TikTok Ads for Small Businesses: How to Start",
+ "/blog/facebook-business-page-checklist.html": "Facebook Business Page Setup Checklist",
+}
+
+AUTHOR_BOX = """<aside class="box author" aria-label="About the author"><h2 style="font-size:1.15rem">About the author</h2>
+<p><b><a href="/about.html">Mehr Ali</a></b> is a Google-certified digital marketer who has run YouTube, Google Ads, Meta and TikTok campaigns for creators, artists and businesses through Fiverr since 2018. Fiverr Pro and Top Rated, 4.9★ from 4,860 client reviews. Guides on this site link to the official Google and YouTube help pages they are based on.</p>
+<p class="small muted">Profiles: <a href="https://www.fiverr.com/mehrali155" rel="noopener">Fiverr</a> · <a href="https://www.youtube.com/@mehrali155" rel="noopener">YouTube</a> · <a href="https://medium.com/@mehr4414" rel="noopener">Medium</a> · <a href="https://www.crunchbase.com/organization/grow-with-mehr" rel="noopener">Crunchbase</a></p></aside>"""
 OLD_GIG = {"/blog/youtube-promote-vs-google-ads.html": ["google-ads", "youtube-ads"], "/blog/is-youtube-promotion-safe.html": ["youtube-ads", "niche-targeted"],
            "/blog/youtube-promotion-cost.html": ["youtube-ads", "niche-targeted", "music"], "/blog/how-to-promote-youtube-video.html": ["youtube-ads"],
            "/blog/youtube-ads-vs-organic-promotion.html": ["organic", "youtube-ads"], "/blog/how-to-promote-youtube-shorts-2026/": ["shorts"],
@@ -21,7 +51,7 @@ FV = "https://www.fiverr.com/mehrali155"
 TODAY = "2026-12-02"
 GA = "G-DQG5YNVCXX"
 OG = SITE + "/images/og-growwithmehr.png"
-V = "20261203a"
+V = "20261218a"
 e = html.escape
 SAMEAS = [FV, "https://medium.com/@mehr4414", "https://dev.to/mehrali155", "https://www.behance.net/mehrali12",
           "https://about.me/mehrali", "https://linktr.ee/mehrali155", "https://www.crunchbase.com/organization/grow-with-mehr",
@@ -126,7 +156,7 @@ def footer():
     return f'''<footer class="foot"><div class="wrap">
   <div class="foot-grid">
     <div><a class="brand" href="/index.html">{LOGO}Grow With Mehr</a>
-      <p style="margin-top:14px">Real YouTube ads, Google Ads, Meta and TikTok ads and SEO by Mehr Ali. Fiverr Pro, Top Rated, 4.9★ from 4,845 reviews.</p>
+      <p style="margin-top:14px">Real YouTube ads, Google Ads, Meta and TikTok ads and SEO by Mehr Ali. Fiverr Pro, Top Rated, 4.9★ from 4,860 reviews.</p>
       <ul><li><a href="/about.html">About</a></li><li><a href="/results.html">Reviews</a></li><li><a href="/blog/">Guides</a></li><li><a href="/faq.html">FAQ</a></li></ul></div>
     <div><h3>YouTube promotion</h3><ul>{yt}</ul></div>
     <div><h3>Ads and SEO</h3><ul>{other}</ul></div>
@@ -178,7 +208,7 @@ ILL = '<span class="ill">Illustrative</span>'
 
 
 def visual(v, k=None):
-    rating = '<div class="float f2"><span class="stars">★★★★★</span><b>4.9 rating</b><span class="k">4,845 Fiverr reviews</span></div>'
+    rating = '<div class="float f2"><span class="stars">★★★★★</span><b>4.9 rating</b><span class="k">4,860 Fiverr reviews</span></div>'
     if v in ("player", "music"):
         wave = ""
         if v == "music":
@@ -285,7 +315,7 @@ def home():
     <h1 style="margin-top:20px">Get your video seen by the <span class="grad">right viewers</span>.</h1>
     <p class="lead">Real YouTube ads for music, Shorts, podcasts and brands. Targeted to the US, UK, Canada or worldwide. No bots. No fake views.</p>
     <div class="btns"><a class="btn btn-go" href="{fv('youtube-ads')}" data-gig="{GIGS['youtube-ads']['slug']}" rel="noopener">Promote my video from $10</a><a class="btn btn-ghost" href="#services">See all 15 services</a></div>
-    <div class="trust"><div><b>4.9★</b><span>average rating</span></div><div><b>4,845</b><span>Fiverr reviews</span></div><div><b>Pro</b><span>Fiverr Pro seller</span></div><div><b>Top Rated</b><span>seller level</span></div></div>
+    <div class="trust"><div><b>4.9★</b><span>average rating</span></div><div><b>4,860</b><span>Fiverr reviews</span></div><div><b>Pro</b><span>Fiverr Pro seller</span></div><div><b>Top Rated</b><span>seller level</span></div></div>
     <p class="src">From my <a href="{FV}" rel="noopener">Fiverr profile</a>, Dec 2026.</p>
   </div>
   {visual("player")}
@@ -324,7 +354,7 @@ def home():
 </main>
 '''
     write("/index.html", head("YouTube Promotion with Real Google Ads | Grow With Mehr",
-                              "Promote your YouTube video, Shorts, music or podcast with real Google Ads in the US, UK, Canada or worldwide. Fiverr Pro, 4.9★, 4,845 reviews. From $10.",
+                              "Promote your YouTube video, Shorts, music or podcast with real Google Ads in the US, UK, Canada or worldwide. Fiverr Pro, 4.9★, 4,860 reviews. From $10.",
                               "/", schema) + header("") + body + footer())
 
 
@@ -394,7 +424,7 @@ def gig_page(k):
 </div></section>
 
 <section class="alt"><div class="wrap">
-  <div class="sec-head"><h2>From my Fiverr reviews</h2><p class="muted">Real reviews, word for word. <a style="color:#FF8592" href="{FV}" rel="noopener">See all 4,845</a>.</p></div>
+  <div class="sec-head"><h2>From my Fiverr reviews</h2><p class="muted">Real reviews, word for word. <a style="color:#FF8592" href="{FV}" rel="noopener">See all 4,860</a>.</p></div>
   <div class="revs">{revs}</div>
 </div></section>
 
@@ -428,30 +458,66 @@ def services_hub():
 def results():
     revs = "".join(review_card(r) for r in REVIEWS)
     body = f'''<main id="main"><section class="hero" style="padding-bottom:20px"><div class="wrap">
-  <h1>Client reviews</h1><p class="lead">Real Fiverr reviews, copied word for word. 4.9 average from 4,845 reviews.</p>
+  <h1>Client reviews</h1><p class="lead">Real Fiverr reviews, copied word for word. 4.9 average from 4,860 reviews.</p>
   <div class="btns"><a class="btn btn-go" href="{FV}" rel="noopener">Read all reviews on Fiverr</a></div>
   <p class="src">Numbers mentioned by clients are their own reports. Results vary and are never guaranteed.</p></div></section>
 <section style="padding-top:20px"><div class="wrap"><div class="revs">{revs}</div></div></section>
 {cta_block("Want results like these?", "Pick a service and start on Fiverr.", "/services.html", "Browse services")}</main>'''
-    write("/results.html", head("Client Reviews | Grow With Mehr", "Real Fiverr reviews from musicians, creators and brands. 4.9★ average from 4,845 reviews.",
+    write("/results.html", head("Client Reviews | Grow With Mehr", "Real Fiverr reviews from musicians, creators and brands. 4.9★ average from 4,860 reviews.",
                                 "/results.html", [dict({"@context": "https://schema.org"}, **PERSON)]) + header("/results.html") + body + footer())
 
 
 def about():
+    svc = "".join(f'<li><a href="{gp(k)}">{e(g["name"])}</a>: {e(g["one"])}</li>' for k, g in GIGS.items())
+    guides_ = [a for a in ARTICLES if a["path"] in ("/blog/how-to-promote-youtube-video.html", "/blog/youtube-promotion-cost.html",
+              "/blog/is-youtube-promotion-safe.html", "/blog/how-to-promote-music-video-youtube.html",
+              "/blog/get-us-viewers-on-youtube.html", "/blog/what-seo-audit-should-cover.html")]
+    gl = "".join(f'<li><a href="{a["path"]}">{e(a["h1"])}</a></li>' for a in guides_)
+    prof = "".join(f'<li><a href="{u}" rel="noopener me">{e(u.split("//")[1].rstrip("/"))}</a></li>' for u in SAMEAS)
     body = f'''<main id="main"><section class="hero"><div class="wrap hero-grid">
-  <div><h1>Hi, I’m <span class="grad">Mehr</span>.</h1>
-  <p class="lead">Google certified digital marketer. Helping creators, artists and businesses get seen through Fiverr since 2018.</p>
-  <p class="muted">Most of my work is YouTube promotion with real ads. I also run Google Search, Meta and TikTok campaigns, set up conversion tracking and audit websites for SEO. Fiverr Pro, Top Rated, 4.9★ from 4,845 reviews, with most clients in the US, UK and Canada.</p>
-  <div class="btns"><a class="btn btn-go" href="{FV}" rel="noopener">Work with me on Fiverr</a></div></div>
+  <div><h1>Hi, I’m <span class="grad">Mehr Ali</span>.</h1>
+  <p class="lead">Google-certified digital marketer. Helping creators, artists and businesses get seen through Fiverr since 2018.</p>
+  <p class="muted">Most of my work is YouTube promotion with real ads. I also run Google Search, Meta and TikTok campaigns, set up conversion tracking and audit websites for SEO and AI search. Fiverr Pro, Top Rated, 4.9★ from 4,860 reviews, with most clients in the US, UK and Canada.</p>
+  <div class="btns"><a class="btn btn-go" href="{FV}" rel="noopener">Work with me on Fiverr</a><a class="btn btn-ghost" href="/results.html">Read client reviews</a></div></div>
   <div class="card"><h2 style="font-size:1.4rem">How I work</h2><ul class="ticks">
     <li>Real ads only. No bots, exchanges or click farms.</li><li>No fake promises or guaranteed numbers.</li>
     <li>Your video is checked against ad policies first.</li><li>Replies usually within about an hour.</li><li>Clear summary at the end of every campaign.</li></ul>
-    <p class="small muted" style="margin-top:16px">English and Urdu (fluent) · Spanish and Portuguese (conversational)</p></div>
-</div></section></main>'''
+    <p class="small muted" style="margin-top:16px">English and Urdu (fluent) · Spanish and Portuguese (conversational) · German and French (basic)</p></div>
+</div></section>
+<section><div class="wrap article" style="padding-top:0">
+  <h2>Key facts</h2>
+  <dl class="facts">
+    <dt>Name</dt><dd>Mehr Ali (Fiverr: <a href="{FV}" rel="noopener">mehrali155</a>)</dd>
+    <dt>What I do</dt><dd>YouTube video, Shorts, music and podcast promotion with Google Ads; Google Search ads; conversion tracking; Facebook, Instagram and TikTok ads; SEO and AI search audits; one-to-one Google Ads coaching</dd>
+    <dt>Working since</dt><dd>2018, through Fiverr</dd>
+    <dt>Fiverr status</dt><dd>Fiverr Pro and Top Rated seller, 4.9 average from 4,860 reviews</dd>
+    <dt>Clients</dt><dd>Creators, independent artists, podcasters, startups and businesses, mostly in the US, UK and Canada</dd>
+    <dt>Prices</dt><dd>From $10 on Fiverr; every package and price is on the <a href="/services.html">services page</a></dd>
+  </dl>
+  <h2>How a YouTube promotion campaign works</h2>
+  <ol>
+    <li>You send the video link and tell me who it is for (genre, topic, language, countries).</li>
+    <li>I check the video is eligible for ads and research matching audience interests, topics and placements.</li>
+    <li>I set up and run the Google Ads campaign, then monitor and adjust it while it runs.</li>
+    <li>You see the results in your own YouTube Analytics, and I send a summary at the end.</li>
+  </ol>
+  <p>For the promotion packages the ad spend is included in the price. For the Google Ads setup, Search ads and TikTok services, the campaign runs in your own account and you pay the ad budget to the platform directly. Views, subscribers and sales depend on the content and how viewers respond, so I never guarantee fixed numbers.</p>
+  <h2>What I won’t do</h2>
+  <p>No bots, view exchanges, click farms or fake engagement, which break <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">YouTube’s fake engagement policy</a>. No drugs, gambling or explicit content. If a video can’t be advertised under Google’s policies, I tell you before you pay for anything.</p>
+  <h2>Services</h2>
+  <ul>{svc}</ul>
+  <h2>Guides I’ve written</h2>
+  <p>The <a href="/blog/">guides on this site</a> explain how YouTube and Google Ads features work, with links to the official help pages they are based on. Good places to start:</p>
+  <ul>{gl}</ul>
+  <h2>Find me elsewhere</h2>
+  <ul>{prof}</ul>
+</div></section>
+{cta_block("Have a video to promote?", "Send the link on Fiverr and I’ll suggest the right package.", FV, "Message me on Fiverr")}</main>'''
+    prof_schema = {"@context": "https://schema.org", "@type": "ProfilePage", "url": SITE + "/about.html",
+                   "dateModified": "2026-12-18", "mainEntity": PERSON}
     write("/about.html", head("About Mehr Ali | YouTube Promotion and Paid Ads Specialist",
-                              "Mehr Ali has helped creators, artists and businesses grow through Fiverr since 2018. Fiverr Pro, Top Rated, 4.9★ from 4,845 reviews. Real ads, no bots.",
-                              "/about.html", [dict({"@context": "https://schema.org"}, **PERSON)]) + header("/about.html") + body + footer())
-
+                              "Mehr Ali, Google-certified digital marketer: YouTube promotion with real Google Ads, plus Google, Meta and TikTok ads and SEO audits. Fiverr Pro, Top Rated, 4.9★ from 4,860 reviews since 2018.",
+                              "/about.html", [prof_schema]) + header("/about.html") + body + footer())
 
 def faq_page():
     body = f'''<main id="main"><section class="hero" style="padding-bottom:20px"><div class="wrap"><h1>FAQ</h1><p class="lead">Straight answers about safety, cost and results.</p></div></section>
@@ -480,14 +546,21 @@ def blog():
             schema.append(faq_schema(a["faq"]))
             fq = "<h2>FAQ</h2>" + "".join(f"<h3>{e(q)}</h3><p>{e(t)}</p>" for q, t in a["faq"])
         cta = a["cta"]
-        rel = "".join(f'<li><a href="{b["path"]}">{e(b["h1"])}</a></li>' for b in ARTICLES if b is not a)
+        others = [b for b in ARTICLES if b is not a]
+        others = [b for b in others if b.get("gig") == a.get("gig")] + [b for b in others if b.get("gig") != a.get("gig") and b.get("gig") in ("youtube-ads", "music", "shorts", "niche-targeted", "google-ads") ] + [b for b in others if b.get("gig") != a.get("gig")]
+        seen, pick = set(), []
+        for b in others:
+            if b["path"] not in seen:
+                seen.add(b["path"]); pick.append(b)
+        rel = "".join(f'<li><a href="{b["path"]}">{e(b["h1"])}</a></li>' for b in pick[:6]) + '<li><a href="/blog/">All guides</a></li>'
         body = f'''<main id="main"><article class="article">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/index.html">Home</a> / <a href="/blog/">Guides</a> / {e(a["short"])}</nav>
   <h1>{e(a["h1"])}</h1><p class="byline">By <a href="/about.html">Mehr Ali</a>, Fiverr Pro YouTube promotion specialist · Updated {a["date_label"]}</p>
   <div class="answer"><p>{a["answer"]}</p></div>{a["body"]}{fq}
   <div class="box"><h2>{e(cta[0])}</h2><p class="muted">{e(cta[1])}</p><div class="btns"><a class="btn btn-go" href="{FV}/{cta[2]}" data-gig="{cta[2]}" rel="noopener">{e(cta[3])}</a><a class="btn btn-ghost" href="/services.html">All services</a></div></div>
+  {AUTHOR_BOX}
 </article><nav class="related" aria-label="More guides"><h2 style="font-size:1.2rem">More guides</h2><ul>{rel}</ul></nav></main>'''
-        write(a["path"], head(a["title"], a["desc"], a["path"], schema, "article",
+        write(a["path"], head(SEO_TITLES.get(a["path"], a["title"]), a["desc"], a["path"], schema, "article",
                               f'<meta property="article:published_time" content="{a["published"]}">\n<meta property="article:modified_time" content="{a["modified"]}">\n')
               + header("/blog/") + body + footer())
 
