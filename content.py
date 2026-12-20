@@ -215,7 +215,68 @@ YTSEGMENTS = "https://support.google.com/google-ads/answer/7181409"
 DATASEGMENTS = "https://support.google.com/google-ads/answer/10569356"
 FREQCAP = "https://support.google.com/google-ads/answer/6034106"
 
+LINKYT = "https://support.google.com/google-ads/answer/3063482"
+
 ARTICLES = [
+ dict(gig="google-ads", path="/blog/link-youtube-channel-to-google-ads.html", short="Link your YouTube channel to Google Ads",
+  title="How to Link a YouTube Channel to Google Ads (Step by Step)",
+  h1="How to link your YouTube channel to Google Ads, and what the link actually does",
+  desc="Link a YouTube channel to Google Ads from YouTube Studio or from Google Ads Data manager: the steps, the admin access you need, the permissions to grant, how to unlink and how to fix common linking errors. Based on Google Ads Help.",
+  answer="<b>Short answer:</b> in <b>YouTube Studio</b>, go to Settings, Channel, Advanced settings and select <b>Link account</b>. Enter a name for the link and your 10-digit Google Ads customer ID, choose the permissions, then save. The link is active once the Google Ads account approves it. You can also start from Google Ads under Tools, <b>Data manager</b>, YouTube. Either way, your Google Ads login needs administrative access.",
+  published="2026-12-20", modified="2026-12-20", date_label="20 Dec 2026",
+  body=f'''<h2>Why link your channel before running YouTube ads?</h2>
+<p>You can advertise a public YouTube video without linking anything. But a link between your channel and your Google Ads account unlocks the features that make paid promotion easier to judge and to repeat. Google’s help page <a href="{LINKYT}" rel="noopener">Link YouTube channels or videos and Google Ads accounts</a> says the channel owner can make these available to the linked Google Ads account:</p>
+<ul>
+<li><b>View counts:</b> organic (non-paid) metrics for your videos, so you can see what happened beyond the paid views.</li>
+<li><b>Data segments:</b> lists built from viewers’ past interactions with your channel, previously called remarketing lists. This is what lets you show your next release to people who watched your last one.</li>
+</ul>
+<p>For linked videos, Google also lists <b>engagement</b>: earned actions metrics from video ads, and using channel engagements such as subscriptions as conversion actions in Google Ads.</p>
+<p>Linking is not a control handover. Google says linking doesn’t give the channel owner control over the Google Ads account, and doesn’t let the advertiser add, delete or modify videos on the channel.</p>
+<h2>Before you start</h2>
+<ul>
+<li><b>Admin access in Google Ads.</b> Google says the Google Ads account needs administrative access, otherwise you won’t be able to link. You can check your level, or who has admin access, on the Account access page.</li>
+<li><b>Your customer ID.</b> The 10-digit number shown at the top of Google Ads. You’ll need it if you link from YouTube Studio.</li>
+<li><b>Same login helps.</b> If the channel and the Google Ads account use the same email, Google Ads can identify you as the channel owner and link straight away. If they use different emails, someone has to approve a request.</li>
+<li><b>Personalised ads.</b> Google notes that if personalised ads are turned off on a channel, earned action reports and data segments won’t be available for its videos.</li>
+</ul>
+<h2>Option 1: link from YouTube Studio (Google’s recommended way)</h2>
+<ol>
+<li>In YouTube Studio, open <b>Settings</b>.</li>
+<li>Select <b>Channel</b>, then the <b>Advanced settings</b> tab.</li>
+<li>Select <b>Link account</b>.</li>
+<li>Enter a name for the link, the Google Ads customer ID, and choose which permissions to grant.</li>
+<li>Select <b>Done</b>, then <b>Save</b>.</li>
+</ol>
+<p>The channel is linked once the owner of the Google Ads account approves the request. In Google Ads that request appears under Tools, Data manager, YouTube, <b>Manage and link</b>, on the “Received” tab, where you select View request and then Approve.</p>
+<h2>Option 2: link from Google Ads</h2>
+<ol>
+<li>Open the <b>Tools</b> menu and go to <b>Data manager</b>.</li>
+<li>On the “Connected products” tab, select <b>+ Connect product</b>, then <b>YouTube</b>.</li>
+<li>Select <b>Add channel</b> (or the plus button if you already have one), then <b>Link channel</b>.</li>
+<li>Search for the channel or paste its URL and select Next.</li>
+<li>If you are recognised as the owner, add a link name, choose what data to share, review the summary and select <b>Link</b>. If not, enter the channel owner’s email address and send the request; the link starts once they approve it.</li>
+</ol>
+<p>Google adds that if a request from Google Ads is pending, the channel owner can accept it from the email notification or from the notification icon in YouTube Studio.</p>
+<h2>If the link doesn’t work</h2>
+<p>Google’s troubleshooting list on the same page covers the usual causes:</p>
+<ul>
+<li><b>No admin access</b> on the Google Ads side.</li>
+<li><b>A pending request</b> nobody has accepted yet.</li>
+<li><b>“Channel already linked” or “something went wrong”</b>: clear cache and cookies, try a private window, another browser or another network.</li>
+<li><b>“Remove existing video links or link requests for this YouTube channel”</b>: usually a previously linked video that is now Private. Temporarily set it to Unlisted, unlink or withdraw it in Data manager, link the channel, then set the video back to Private.</li>
+<li><b>Campaign not seeing the channel yet</b>: Google suggests allowing up to 24 hours for the systems to synchronise.</li>
+</ul>
+<h2>Limits, unlinking and the “linked accounts only” setting</h2>
+<p>Google says one Google Ads account can link up to 10,000 YouTube channels, and one channel can link up to 300 Google Ads accounts, so linking an advertiser or helper account doesn’t block anyone else. To unlink, use Studio (Settings, Channel, Advanced settings, Unlink, Save) or Google Ads Data manager (Manage and link, Unlink).</p>
+<p>Channels in the YouTube Partner Program also have a setting in Studio, under Settings, Channel, Advanced settings, that only allows linked Google Ads accounts to use the channel’s videos as ads. Google warns that when this is turned on, ads running from unlinked accounts stop. If you turn it on, link every account that runs ads for you first.</p>
+<h2>What to do once you’re linked</h2>
+<p>With view counts and segments available, build a past-viewer audience for your next upload (see <a href="/blog/retarget-youtube-viewers-google-ads.html">how to retarget people who watched your videos</a>) and read paid and organic traffic side by side in <a href="/blog/youtube-ad-views-in-analytics.html">YouTube Analytics</a>. If you are still deciding between YouTube’s own Promote tool and a full campaign, read <a href="/blog/youtube-promote-vs-google-ads.html">YouTube Promote vs Google Ads</a>.</p>
+<h2>Want it set up for you?</h2>
+<p>I can <a href="/services/google-ads-for-youtube.html">set up Google Ads for your YouTube videos</a> in your own account, including the channel link, targeting and budget; you pay your ad budget directly to Google. To just send a link with ad spend included, see <a href="/services/youtube-video-promotion.html">YouTube video promotion</a>. Real ads only: no bots, view exchanges or guaranteed numbers.</p>''',
+  faq=[("Do I have to link my YouTube channel to run YouTube ads?", "No, you can advertise a public video without a link. Linking adds features: organic view counts for your videos, data segments built from your channel’s viewers, and, for linked videos, earned actions metrics, according to Google Ads Help."),
+       ("Why can’t I link my YouTube channel to Google Ads?", "The most common reason in Google Ads Help is missing administrative access on the Google Ads account. Other causes are a pending request nobody has accepted, browser cache issues, or an old link to a video that is now Private."),
+       ("Can the person managing my ads delete my videos after linking?", "No. Google Ads Help says linking doesn’t let the advertiser add, delete or modify videos on the linked channel, and doesn’t give the channel owner control over the Google Ads account. You can unlink at any time.")],
+  cta=("Want your channel linked and your first campaign built?", "I set up YouTube video campaigns in your own Google Ads account, including the channel link and targeting, from $155. You pay your ad budget directly to Google.", "set-up-google-ads-for-your-youtube-videos", "See Google Ads setup on Fiverr")),
  dict(gig="google-ads", path="/blog/retarget-youtube-viewers-google-ads.html", short="Retarget people who watched your videos",
   title="How to Retarget People Who Watched Your YouTube Videos (YouTube Data Segments)",
   h1="How to show YouTube ads to people who already watched your videos: YouTube data segments explained",
