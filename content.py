@@ -1023,26 +1023,47 @@ ARTICLES = [
        ("How often should I post Shorts?", "As often as you can keep quality up. Consistency matters more than any specific number.")],
   cta=("Promote your Short", "Shorts ads through Google Ads, ad spend included, from $10.", "do-youtube-shorts-video-promotion", "See Shorts promotion on Fiverr")),
 
- dict(path="/blog/youtube-shorts-promotion-guide.html", short="How Shorts ads work",
-  title="YouTube Shorts Promotion Guide: How Paid Shorts Ads Work",
-  h1="YouTube Shorts promotion: how paid Shorts ads work",
-  desc="How paid YouTube Shorts promotion works: where Shorts ads appear, targeting, what to expect, how to judge results and which Shorts are worth promoting.",
-  answer="<b>Short answer:</b> a promoted Short appears in the Shorts feed as a labelled ad to people matching the targeting you choose. You pay for the ad being shown; viewers decide whether to watch, like or subscribe. It works best on Shorts that already hold attention.",
-  published="2026-06-12", modified="2026-12-02", date_label="2 Dec 2026",
-  body=f'''<h2>Where promoted Shorts appear</h2>
-<p>Promoted Shorts run in the vertical Shorts feed among normal Shorts, marked as sponsored. Viewers can watch, like, subscribe or swipe on, just like any other Short.</p>
-<h2>Two ways to run them</h2>
-<ul><li><b><a href="{PROMOTE}" rel="noopener">YouTube Promote</a></b>, inside YouTube Studio: simple, with a goal, budget, end date and broad targeting.</li>
-<li><b>Google Ads</b>: more control over audiences, countries, bids and formats, either yourself or through a specialist.</li></ul>
-<h2>Targeting that works for Shorts</h2>
-<ul><li>Interests and topics that match the Short’s content</li><li>Countries where your audience lives, such as the US, UK or Canada</li><li>Language, so captions and speech match the viewer</li></ul>
-<h2>Which Shorts to promote</h2>
-<p>Pick Shorts with a strong hook and good organic retention. Ads amplify what a Short already does; a Short people swipe past organically will mostly be swiped past as an ad too.</p>
-<h2>How to judge results</h2>
-<ul><li>Views and watch time from advertising traffic in Analytics</li><li>New subscribers during the campaign</li><li>Whether viewers click through to your related long video</li></ul>
+ dict(path="/blog/youtube-shorts-promotion-guide.html", short="Shorts: organic vs paid growth",
+  title="YouTube Shorts Promotion: Organic vs Paid Growth",
+  h1="YouTube Shorts promotion: organic growth first, paid ads when they help",
+  desc="How to grow YouTube Shorts organically, when paid Shorts ads are worth adding, and how to compare the two in YouTube Analytics. Related videos, three-minute Shorts, copyright limits, A/B tests and what to avoid. Based on YouTube Help.",
+  answer="<b>Short answer:</b> start organically. Post Shorts regularly, hook viewers in the first seconds, link each Short to a related long video and learn from Analytics which ones people keep watching. Add paid promotion only to Shorts that already hold viewers, to reach more of the right audience (for example in the US, UK or Canada). Ads amplify a good Short; they can’t rescue one people swipe past.",
+  published="2026-06-12", modified="2026-12-22", date_label="22 Dec 2026",
+  body=f'''<h2>Organic vs paid Shorts growth: the difference</h2>
+<p><b>Organic</b> growth means YouTube shows your Short in the Shorts feed, search, your channel page and other viewers’ recommendations because people watch it. It costs nothing but time, and it compounds: every Short that holds attention gives YouTube more reason to show your next one.</p>
+<p><b>Paid</b> promotion means you pay for your Short to appear in the Shorts feed as a labelled ad, to people matching the targeting you choose, through <a href="{PROMOTE}" rel="noopener">YouTube Promote</a> in Studio or through Google Ads. It buys reach quickly and lets you pick countries and interests. It doesn’t buy interest: viewers still decide whether to watch, subscribe or swipe on.</p>
+<p>The two work best together. Organic results tell you which Shorts are worth paying to push; paid reach puts those Shorts in front of new people who may then find the rest of your channel organically.</p>
+<h2>Organic Shorts growth: what you control</h2>
+<ul>
+<li><b>The first seconds.</b> Viewers decide almost instantly in a swipe feed. Open on the most interesting moment, not an intro or a logo.</li>
+<li><b>Length that fits the idea.</b> YouTube Help says vertical or square videos up to <a href="{SHORTS3}" rel="noopener">three minutes</a> uploaded since 15 October 2024 count as Shorts. Longer is allowed, not required; keep a Short only as long as it stays interesting.</li>
+<li><b>Music rights.</b> The same help page says a Short over one minute with an active copyright claim is blocked globally, so it won’t be playable or recommended. For longer Shorts, use music you have rights to.</li>
+<li><b>A path to more of your content.</b> In Studio you can <a href="{RELATED}" rel="noopener">add a related video</a> to a Short. YouTube shows it as a clickable link under your channel handle, so a viewer who liked the Short can go straight to the full video, song or episode.</li>
+<li><b>Consistency.</b> One Short tells you little. A steady run of Shorts on the same theme shows you, and YouTube, what your channel is about.</li>
+<li><b>Titles and thumbnails for long videos.</b> Shorts often send people to your long videos, so make those easy to click. YouTube’s <a href="{ABTEST}" rel="noopener">Test &amp; Compare</a> lets you A/B test titles and thumbnails on long-form videos.</li>
+</ul>
+<p>For more organic tactics, read <a href="/blog/how-to-promote-youtube-shorts-2026/">how to promote YouTube Shorts in 2026</a>, and if your Shorts get views but no subscribers, see <a href="/blog/shorts-views-but-no-subscribers.html">Shorts views but no subscribers</a>.</p>
+<h2>When paid Shorts promotion is worth adding</h2>
+<ul>
+<li><b>The Short already performs.</b> If people watch it through and comment organically, paid reach will usually find more people like them.</li>
+<li><b>You need a specific audience.</b> Organic reach goes wherever YouTube finds viewers. Paid targeting lets you choose countries such as the US, UK or Canada, a language, and interests that match your niche.</li>
+<li><b>Timing matters.</b> A release, a launch or an event has a window. Ads can put a Short in front of people during that window instead of waiting for it to spread.</li>
+</ul>
+<p>Skip paid promotion when the Short isn’t holding organic viewers yet. Fix the hook or try a different idea first; it costs less than paying for people to swipe past.</p>
+<h2>How to compare organic and paid results</h2>
+<p>In YouTube Analytics, traffic sources separate paid from organic: ad views appear as YouTube advertising, while organic Shorts views come mostly from the Shorts feed. See <a href="/blog/youtube-ad-views-in-analytics.html">how ad views show in YouTube Analytics</a>. Compare:</p>
+<ul>
+<li>How long viewers from each source keep watching</li>
+<li>Subscribers gained during and after the campaign</li>
+<li>Whether organic Shorts views keep rising after the ads stop</li>
+<li>How many viewers move on to your related long video</li>
+</ul>
 <h2>What to avoid</h2>
-<p>Any package that guarantees an exact number of Shorts views for a tiny price. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans artificial views, and they can be removed. For organic tactics, read <a href="/blog/how-to-promote-youtube-shorts-2026/">how to promote Shorts in 2026</a>.</p>''',
-  faq=[("Do promoted Shorts look different from normal Shorts?", "They appear in the same feed but carry a sponsored label so viewers know it’s an ad."),
-       ("Is paid Shorts promotion worth it?", "It’s most worth it for Shorts that already hold viewers organically, because ads amplify existing performance.")],
-  cta=("Have a Short worth pushing?", "I run Shorts ads through Google Ads, ad spend included.", "do-youtube-shorts-video-promotion", "See Shorts promotion on Fiverr")),
+<p>Any “organic” package that guarantees an exact number of Shorts views, likes or subscribers for a tiny price. Real organic growth can’t be guaranteed, and YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans artificial views, which can be removed. The same goes for view exchanges and sub-for-sub groups. Real promotion, organic or paid, puts your Short in front of real people and lets them decide. For a wider comparison of the two approaches, read <a href="/blog/youtube-ads-vs-organic-promotion.html">YouTube ads vs organic promotion</a>.</p>
+<h2>Want help with either?</h2>
+<p>For paid reach with ad spend included, see <a href="/services/youtube-shorts-promotion.html">YouTube Shorts promotion</a>. For discovery through niche playlists, suggested videos and web placements, see <a href="/services/organic-youtube-promotion.html">organic YouTube promotion</a>. Neither guarantees fixed numbers, and neither uses bots or exchanges.</p>''',
+  faq=[("Is it better to grow YouTube Shorts organically or with paid ads?", "Start organically to learn which Shorts hold viewers, then add paid promotion to the ones that do. Organic growth is free and compounds; paid ads add reach and let you choose countries and interests, but can’t make people watch a Short they don’t find interesting."),
+       ("How long can a YouTube Short be?", "YouTube Help says square or vertical videos up to three minutes uploaded on or after 15 October 2024 are categorised as Shorts. Shorts over one minute with an active copyright claim are blocked globally."),
+       ("Do promoted Shorts look different from normal Shorts?", "They appear in the same Shorts feed but carry a sponsored label so viewers know it’s an ad. Viewers can still watch, like, subscribe or swipe on.")],
+  cta=("Have a Short that already holds viewers?", "I promote Shorts to real viewers in your niche through Google Ads, ad spend included, from $10. No bots, exchanges or guaranteed numbers.", "do-youtube-shorts-video-promotion", "See Shorts promotion on Fiverr")),
 ]
