@@ -216,8 +216,59 @@ DATASEGMENTS = "https://support.google.com/google-ads/answer/10569356"
 FREQCAP = "https://support.google.com/google-ads/answer/6034106"
 
 LINKYT = "https://support.google.com/google-ads/answer/3063482"
+YTENGAGE = "https://support.google.com/google-ads/answer/12301500"
+FOLLOWON = "https://support.google.com/google-ads/answer/16041562"
 
 ARTICLES = [
+ dict(gig="google-ads", path="/blog/youtube-subscribers-as-google-ads-conversions.html", short="Subscribers as Google Ads conversions",
+  title="Count YouTube Subscribers as Google Ads Conversions",
+  h1="How to count YouTube subscribers and follow-on views as Google Ads conversions",
+  desc="Google Ads can track YouTube channel subscriptions and follow-on views as conversions and optimise a Demand Gen campaign for them. What you need, the setup steps, primary vs secondary actions and how to read the results. Based on Google Ads Help.",
+  answer="<b>Short answer:</b> link your YouTube channel to Google Ads first. Google Ads then shows two conversion actions under the <b>Engagement</b> goal: <b>YouTube channel subscriptions</b> and <b>YouTube follow-on views</b>. To optimise for them, create a <b>Demand Gen</b> campaign and choose <b>YouTube engagements</b> as the campaign goal. Google suggests Maximize conversions for the first 14 days, and switching to Target CPA only once you have enough conversions (it gives 50 as an example).",
+  published="2026-12-22", modified="2026-12-22", date_label="22 Dec 2026",
+  body=f'''<h2>Why measure subscribers instead of views?</h2>
+<p>Most YouTube promotion is judged by views. Views tell you the ad was watched, not whether anyone cared enough to come back. For a musician, podcaster or creator, the more useful question is often: did this ad bring me people who subscribed, or who went on to watch more of my videos?</p>
+<p>Google Ads can now answer that directly. Its help page <a href="{YTENGAGE}" rel="noopener">About YouTube Engagements goals in Demand Gen</a> says that when a Google Ads account is linked to a YouTube channel, the account shows conversion actions for <b>YouTube channel subscriptions</b> and <b>YouTube follow-on views</b>, and that you can use them to measure results or as the goal a campaign optimises for.</p>
+<h2>What each conversion means</h2>
+<ul>
+<li><b>YouTube channel subscriptions:</b> Google counts a conversion when someone clicked or viewed your ad and then subscribed to any YouTube channel linked to your Google Ads account, within the attribution period.</li>
+<li><b>YouTube follow-on views:</b> counted when a viewer watches more videos on a linked channel after seeing your ad, whether that is the same video again or another one. Google’s page <a href="{FOLLOWON}" rel="noopener">About YouTube follow-on views</a> adds that every view counts, so one person watching several videos can produce several conversions. It lists a 30-day click-through window and a 3-day engaged-view window.</li>
+</ul>
+<p>Google also notes that subscription data is only available from 14 September 2022, or from the date your channel was linked, whichever is later. Linking today does not fill in your history.</p>
+<h2>Before you start</h2>
+<ul>
+<li><b>Link the channel.</b> Both actions need the YouTube channel linked to the Google Ads account. If you haven’t done this, follow <a href="/blog/link-youtube-channel-to-google-ads.html">how to link your YouTube channel to Google Ads</a>.</li>
+<li><b>Have an Engagement goal.</b> The follow-on views page says you need “Engagement” saved as a conversion goal and set as an account-default goal (Goals, Conversions, Summary, Edit goal).</li>
+<li><b>Access level.</b> Google says you need manager access to the account to change these conversion settings.</li>
+</ul>
+<h2>How to set up a campaign that optimises for subscribers</h2>
+<p>Following Google’s steps:</p>
+<ol>
+<li>In Google Ads, go to <b>Campaigns</b> and select the plus button, then <b>New campaign</b>.</li>
+<li>Choose <b>Create a campaign without guidance</b>.</li>
+<li>Select <b>Demand Gen</b> as the campaign type and continue.</li>
+<li>Under “Campaign goal”, select <b>YouTube engagements</b>.</li>
+<li>Finish the campaign as usual: budget, audience, ads.</li>
+</ol>
+<p>Google says that with this goal the campaign serves only on YouTube inventory. It doesn’t serve on Google video partners or to signed-out YouTube viewers, because signed-in viewers are the ones who can subscribe. The ads also get format changes, for example the call-to-action button is replaced with a subscribe button.</p>
+<h2>Primary or secondary: subscribers, follow-on views, or both</h2>
+<p>Each conversion action can be <b>primary</b> (used for bidding and reporting) or <b>secondary</b> (reporting only). According to Google, subscriptions default to primary and follow-on views default to secondary, so out of the box a campaign optimises for subscribers. You can make both primary, or swap them, in the Engagement goal settings.</p>
+<p>One warning from the same page is worth acting on: Performance Max campaigns also serve on YouTube and optimise for all account-default primary goals, including subscriptions, unless the campaign is set to campaign-specific goals. If you run Performance Max for sales or leads, check its goal settings after you add the Engagement goal.</p>
+<h2>Google’s best practices, in plain terms</h2>
+<ul>
+<li><b>Bidding:</b> start with Maximize conversions for the first 14 days. Move to Target CPA only once you have enough conversions; Google gives 50 as an example.</li>
+<li><b>Audience:</b> use audience segments that match your channel’s content. Fans of similar artists or topics are a good start; see <a href="/blog/target-youtube-ads-fans-of-similar-artists.html">how to target fans of similar artists</a>.</li>
+<li><b>Creative:</b> use videos made to attract new viewers, in a mix of lengths and formats: short, long and vertical.</li>
+<li><b>Landing page:</b> use your channel URL or a playlist URL as the final URL, so people land where subscribing and watching more is easy.</li>
+</ul>
+<h2>How to read the results</h2>
+<p>Look at <b>Conversions</b> and <b>Cost per conversion</b>. If subscriptions are secondary, they appear in the “All conversions” column instead. Compare that cost with what you were paying per view before: a cheap view that never leads to a subscriber is not really cheaper. For the YouTube Studio side, see <a href="/blog/youtube-ad-views-in-analytics.html">how ad views show in YouTube Analytics</a>. This goal is about channel growth; it doesn’t replace a views campaign when the aim is simply reach for one release.</p>
+<h2>Want it set up for you?</h2>
+<p>I can <a href="/services/google-ads-for-youtube.html">set up Google Ads for your YouTube videos</a> in your own account, including the channel link, conversion goals and targeting; you pay your ad budget directly to Google. To just send a link with ad spend included, see <a href="/services/youtube-video-promotion.html">YouTube video promotion</a>. Real ads only: no bots, view exchanges or guaranteed subscriber numbers.</p>''',
+  faq=[("Can Google Ads track YouTube subscribers as conversions?", "Yes. Once your YouTube channel is linked to your Google Ads account, Google Ads Help says the account shows a YouTube channel subscriptions conversion action, and a Demand Gen campaign can optimise for it with the YouTube engagements goal."),
+       ("What are YouTube follow-on views in Google Ads?", "A conversion action that counts views of a linked channel’s videos after someone saw your ad. Google Ads Help says every view counts, with a 30-day click-through and 3-day engaged-view conversion window."),
+       ("Why don’t I see subscriber conversions for older campaigns?", "Google Ads Help says subscription conversion data is only available from 14 September 2022 or from the date your channel was linked to the Ads account, whichever is later.")],
+  cta=("Want a campaign that aims for subscribers, not just views?", "I set up YouTube campaigns in your own Google Ads account, including the channel link and conversion goals, from $155. You pay your ad budget directly to Google.", "set-up-google-ads-for-your-youtube-videos", "See Google Ads setup on Fiverr")),
  dict(gig="google-ads", path="/blog/link-youtube-channel-to-google-ads.html", short="Link your YouTube channel to Google Ads",
   title="How to Link a YouTube Channel to Google Ads (Step by Step)",
   h1="How to link your YouTube channel to Google Ads, and what the link actually does",
