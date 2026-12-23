@@ -911,17 +911,29 @@ ARTICLES = [
   cta=("Promote your video the safe way", "Labelled Google Ads to real viewers in your niche, ad spend included, from $10. No bots, exchanges or guaranteed numbers.", "do-top-youtube-channel-promotion", "See video promotion on Fiverr")),
 
  dict(path="/blog/youtube-promotion-cost.html", short="YouTube promotion cost",
-  title="YouTube Video Promotion Cost and Pricing in 2026",
-  h1="How much does YouTube video promotion cost in 2026?",
-  desc="What YouTube video promotion really costs in 2026: YouTube Promote from $5, Google Ads setup, done-for-you packages, what changes the price and what to avoid.",
+  title="How Much Does It Cost to Promote a YouTube Video?",
+  h1="How much does it cost to promote a YouTube video in 2026?",
+  desc="YouTube video promotion pricing for 2026: what YouTube Promote charges and how its budget works, Google Ads setup, done-for-you packages from $10, and what to avoid.",
   answer="<b>Short answer:</b> you can start with a few dollars in YouTube’s own Promote tool, pay for a done-for-you package from $10 (ad spend included), or have a specialist build campaigns in your own Google Ads account. What you’re really paying for is ad budget plus the skill to reach the right viewers.",
-  published="2026-12-02", modified="2026-12-13", date_label="13 Dec 2026",
+  published="2026-12-02", modified="2026-12-23", date_label="23 Dec 2026",
   body=f'''<h2 id="prices">YouTube promotion prices at a glance</h2>
 <p>These are my current Fiverr prices for each YouTube promotion service, with what each package covers. The YouTube video, Shorts and music packages include the ad spend; with Google Ads setup you pay the ad spend to Google directly.</p>
 {price_glance()}
-<p class="small">Prices as listed on Fiverr on 13 December 2026. Some are year-end offer prices and can change; the Fiverr gig page always shows the current price. Views, subscribers and engagement depend on your video, so no package guarantees fixed numbers.</p>
+<p class="small">Prices as listed on Fiverr on 23 December 2026. Some are year-end offer prices and can change; the Fiverr gig page always shows the current price. Views, subscribers and engagement depend on your video, so no package guarantees fixed numbers.</p>
 <h2>Option 1: do it yourself with YouTube Promote</h2>
 <p><a href="{PROMOTE}" rel="noopener">Promote</a> lives in YouTube Studio. You pick a video, a goal, broad targeting, a budget and an end date. Google’s <a href="{PLAYBOOK}" rel="noopener">Promote creator playbook</a> says results can start from as little as $5, though it recommends a bigger budget for meaningful results. It suits creators testing one video who are fine with broad targeting.</p>
+<h2 id="youtube-charge">How much does YouTube charge to promote a video?</h2>
+<p>YouTube doesn’t sell promotion at a fixed price per video. According to YouTube’s help page on <a href="https://support.google.com/youtube/answer/16869935" rel="noopener">creating and managing promotions</a>, you set a <b>budget and an end date</b>, and the promotion runs as a YouTube Ads campaign billed through a Google Ads account linked in YouTube Studio (you can link an existing one or create a new one the first time). The <b>Cost</b> figure in Studio shows what you’ve spent so far and won’t exceed the budget you set. So the honest answer to “how much does it cost” is: whatever budget you choose, from a few dollars upward.</p>
+<p>A few rules from the same page are worth knowing before you spend anything:</p>
+<ul>
+<li>The video must be <b>public or unlisted</b>, at least <b>10 seconds</b> long and meet Google’s ad policies.</li>
+<li>You choose the goal, then the language, country, age, gender and interests of the viewers you want. Picking the US, UK or Canada is a targeting choice, not a separate product.</li>
+<li>When you set the budget, Promote shows <b>estimates</b> for engagements, views and impressions, so you can compare a few budgets before launching.</li>
+<li>You can pause, edit or end a promotion early from the Promotions tab, and rerun a past one with the same settings.</li>
+<li>Subscribers and watch time earned through Promote <b>don’t count toward YouTube Partner Program eligibility</b>, and YouTube says promotion performance doesn’t affect organic recommendations.</li>
+</ul>
+<h2>How to work out what each view or subscriber really cost</h2>
+<p>Whatever route you choose, judge it by your own numbers rather than by promises. In YouTube Studio, divide the promotion’s <b>Cost</b> by its <b>Views</b> to get your cost per view, and by <b>Subscribers</b> to get your cost per subscriber. Promote counts a subscriber when someone subscribes after watching at least 10 seconds or clicking the promotion within the past 3 days. Run a small test first, note those two numbers, then decide whether a bigger budget is worth it for that video. If the cost per view is high, the fix is usually the thumbnail and first seconds, not more money: see <a href="/blog/youtube-thumbnail-and-hook-before-ads.html">fix your thumbnail and hook before paying for ads</a>.</p>
 <h2>Option 2: Google Ads on your own account</h2>
 <p>Google Ads gives far more control: specific topics and placements, keywords, countries, formats and bids. Your ad spend is whatever you set. The cost is your time to learn it, or a specialist to set it up. My <a href="{F}set-up-google-ads-for-your-youtube-videos" rel="noopener">Google Ads setup for YouTube</a> costs $155 to $495 for setup and management, and you pay ad spend directly to Google.</p>
 <h2>Option 3: done-for-you packages</h2>
@@ -936,8 +948,8 @@ ARTICLES = [
 <h2>What not to pay for</h2>
 <p>Very cheap packages promising thousands of guaranteed views or subscribers usually aren’t ads at all. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans artificial views, so those numbers can be removed and put your channel at risk. Read <a href="/blog/is-youtube-promotion-safe.html">how to tell real ads from fake views</a> before you buy.</p>''',
   faq=[("What is the minimum budget to promote a YouTube video?", "Google’s Promote creator playbook says results can start from as little as $5, but it recommends a larger budget for meaningful results."),
-       ("Is YouTube Promote or Google Ads better?", "Promote is simpler and fine for testing. Google Ads gives far more control over audiences, placements and countries, which matters when you need specific viewers such as a US audience."),
-       ("Why does US-targeted promotion cost more?", "Advertisers compete harder for US viewers, so each impression or view usually costs more than in a worldwide campaign.")],
+       ("How much does YouTube charge to promote a video?", "There is no fixed price. In YouTube Promote you set your own budget and end date, the campaign is billed through a linked Google Ads account, and spend never goes above the budget you set. Promote shows estimated views and engagements for the budget before you launch."),
+       ("Do subscribers from paid promotion count toward monetization?", "Not when they come from YouTube Promote: YouTube’s help page says subscribers and watch time earned through Promote don’t count toward YouTube Partner Program eligibility. They are still real viewers who chose to subscribe.")],
   cta=("Start from $10", "Done-for-you YouTube promotion with the ad budget included.", "do-top-youtube-channel-promotion", "See packages on Fiverr")),
 
  dict(path="/blog/how-to-promote-youtube-video.html", short="How to promote a YouTube video",
