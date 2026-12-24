@@ -132,10 +132,10 @@ GUIDES = [
    cta=("Promote 2, 3 or 5 videos in one order", "A Google Ads campaign for each video, from $30.", "promote-multiple-youtube-videos-with-google-ads", "See multi-video promotion on Fiverr")),
 
  A(gig="niche-targeted", path="/blog/get-us-viewers-on-youtube.html", short="Get US viewers on YouTube",
-   title="How to Get a US Audience on YouTube: 8 Ways to Target the USA",
-   h1="How to get US viewers on YouTube (and why they cost more)",
-   desc="How to get and target a US audience on YouTube: content Americans search for, US upload times, USA-only ads, and why US promotion costs more.",
-   answer="<b>Short answer:</b> make videos around topics and wording US viewers search for, publish when the US is awake, and use ads targeted to the United States only. Expect US-targeted ads to cost more, because advertisers compete harder for US viewers.",
+   title="How to Target a US Audience on YouTube (8 Ways)",
+   h1="How to get a US audience on YouTube, even from outside the US",
+   desc="How to target and attract a US audience on YouTube from any country: check Top geographies, use US wording, post when Americans watch, run US-only ads.",
+   answer="<b>Short answer:</b> check your US share in YouTube Analytics (Audience, then Top geographies), make videos around topics and American English wording US viewers search for, add accurate English captions, publish when the US is online, and use ads set to the United States only. You can do all of this from any country; expect US-targeted ads to cost more than worldwide ones.",
    body='''<h2>Speak to a US viewer</h2>
 <p>Use the words US viewers type: US spelling, US examples, dollars, US brands and places where they fit. Check YouTube autocomplete for the phrasing people use.</p>
 <h2>Publish when the US is awake</h2>
@@ -412,5 +412,5 @@ from expand1 import EXPANDED as _EX1
 for _g in GUIDES:
     if _g["path"] in _EX1:
         _g.update(_EX1[_g["path"]])
-        _g["modified"] = "2026-12-03"
-        _g["date_label"] = "3 Dec 2026"
+        _g["modified"] = _EX1[_g["path"]].get("modified", "2026-12-03")
+        _g["date_label"] = _EX1[_g["path"]].get("date_label", "3 Dec 2026")

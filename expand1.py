@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Expanded bodies for gig guides (Dec 3 2026). Imported by guides.py to override shorter versions."""
-from content import FAKE, PROMOTE
+from content import FAKE, PROMOTE, AUDIENCE, TRANSLATE, LOCTARGET
 
 EXPANDED = {
 "/blog/how-to-promote-music-video-youtube.html": dict(
@@ -73,26 +73,28 @@ EXPANDED = {
       ("Should I make Shorts or long videos?", "Both work well together: Shorts bring new viewers in, long videos give them a reason to subscribe.")]),
 
 "/blog/get-us-viewers-on-youtube.html": dict(
- body='''<p>Many creators and brands want US viewers: that’s where a lot of their fans or customers are. Here’s how to make your channel more relevant to US audiences and how to reach them directly.</p>
-<h2>1. Check where your viewers are now</h2>
-<p>In YouTube Analytics, look at your audience by geography. If the US share is low, your topics, language, references or upload times may be aimed elsewhere without you noticing.</p>
-<h2>2. Make content US viewers search for</h2>
-<ul><li>Use YouTube autocomplete with US phrasing (for example “zip code”, “401k”, “Black Friday deals”, “SAT” if relevant to your niche).</li><li>Use US spelling, dollars and US examples where they fit your topic.</li><li>Reference US brands, places, holidays and seasons your audience cares about.</li></ul>
-<h2>3. Speak clearly for an international ear</h2>
-<p>Add accurate captions in English, keep audio clean, and avoid slang that only works locally. Captions also help viewers who watch with the sound off.</p>
-<h2>4. Publish when the US is awake</h2>
-<p>Open the “When your viewers are on YouTube” card in Analytics. If you’re in Europe or Asia, the best times for US viewers are often your late afternoon or night. Schedule uploads and Premieres accordingly.</p>
-<h2>5. Promote with country targeting</h2>
-<p>Both YouTube Promote and Google Ads let you choose locations. Setting a campaign to the United States only means every ad view comes from a US viewer, and you can also target US interests and topics.</p>
-<h2>6. Why US promotion costs more</h2>
-<p>More advertisers compete for US audiences, so each impression or view usually costs more than in a worldwide campaign. That’s why US-only packages are priced higher than worldwide ones. Many creators start worldwide to test a video, then put US budget behind the winners.</p>
-<h2>7. Collaborate with US creators</h2>
-<p>A guest spot or collaboration with a US creator in your niche introduces you to an audience that already trusts them.</p>
-<h2>8. Avoid “US views” that aren’t real</h2>
-<p>Cheap services promising thousands of US views are rarely real ads. Read <a href="/blog/is-youtube-promotion-safe.html">how to tell real promotion from fake views</a>, and check that campaign views show up as advertising traffic from the United States in your Analytics.</p>
+ modified="2026-12-24", date_label="24 Dec 2026",
+ body=f'''<p>You don’t need to live in the United States to build a US audience on YouTube. Viewers in the US find videos the same way everyone else does: through search, the home feed, suggested videos and Shorts. What changes is the wording they search with, the hours they are online and, if you advertise, the location you choose. This guide covers how to target, attract and reach US viewers from anywhere, including from India, Pakistan, the Philippines, Nigeria or Europe.</p>
+<h2>1. Measure your US share first</h2>
+<p>In YouTube Studio, open <b>Analytics</b> and then the <b>Audience</b> tab. YouTube’s help page on <a href="{AUDIENCE}" rel="noopener">understanding your audience</a> lists the reports you need: <b>Top geographies</b> shows which countries give your channel the most watch time, and <b>When your viewers are on YouTube</b> shows when your viewers were online over the last 28 days. Write down your current US share of watch time. That number is your baseline, and it tells you whether the changes below are working.</p>
+<h2>2. Pick topics Americans are already searching for</h2>
+<p>Start typing your topic into YouTube search and read the autocomplete suggestions: they are phrases real people search. Add US-specific angles where they genuinely fit your niche: US holidays and seasons (Thanksgiving, Black Friday, back to school, the Super Bowl), US products and stores, prices in dollars, US measurements and US school or tax terms. A finance channel can cover a 401(k) or a Roth IRA; a cooking channel can give cups and Fahrenheit next to grams and Celsius. Don’t force US references into a video that isn’t about them, because viewers notice.</p>
+<h2>3. Write titles and descriptions in American English</h2>
+<p>Use US spelling (“color”, “favorite”) and US words (“apartment”, “soccer”, “fall”) in the title and the first lines of the description, because that is how US viewers type their searches. Say the main phrase out loud early in the video too. For a step-by-step method, see <a href="/blog/youtube-video-title-for-search.html">how to write a YouTube title for search</a>.</p>
+<h2>4. Add accurate English captions</h2>
+<p>YouTube’s page on its <a href="{TRANSLATE}" rel="noopener">translation tools</a> says that, on average, over two-thirds of a creator’s audience watch time comes from outside their home area, and that same-language captions help non-native speakers and viewers in loud environments. If you have a strong accent or speak quickly, check and correct the automatic captions so US viewers can follow every line. Clear audio matters more than an American accent.</p>
+<h2>5. Publish when US viewers are online</h2>
+<p>The US spans several time zones, from Eastern to Pacific. Use the <b>When your viewers are on YouTube</b> report rather than guesswork: once some US viewers are watching, it shows the hours your own audience is active. If you are in South Asia or Europe, that often means scheduling uploads and Premieres for your evening or night. YouTube Studio lets you schedule a video in advance, so you don’t have to be awake at upload time.</p>
+<h2>6. Learn from what your US viewers already watch</h2>
+<p>The Audience tab also has <b>Channels your audience watches</b> and <b>What your audience watches</b>. YouTube suggests using them for topic ideas, titles, thumbnail ideas and collaboration opportunities. If many of your viewers also watch a particular US creator, study how that creator titles and packages videos, and consider reaching out for a collaboration. A guest spot on a US channel puts you in front of viewers who already trust that host.</p>
+<h2>7. Use US-only targeting when you advertise</h2>
+<p>Organic changes take time. If you want US viewers now, ads let you choose the country. YouTube’s own <a href="https://support.google.com/youtube/answer/16869935" rel="noopener">Promote tool</a> lets you define the language, country, age, gender or interests of the viewers you want to reach. Google Ads goes further: its <a href="{LOCTARGET}" rel="noopener">location targeting</a> can show ads in a whole country, an area within a country or a radius around a place. Google says this is based on signals such as users’ settings, devices and behavior, and is a best effort, so 100% accuracy isn’t guaranteed. Your own location doesn’t matter: a creator in India can run a campaign shown only to viewers in the United States. Our guide to <a href="/blog/youtube-ads-location-targeting-us-uk-canada.html">US, UK and Canada location settings</a> explains the options in detail.</p>
+<h2>8. Expect US viewers to cost more, and check they are real</h2>
+<p>More advertisers compete for US audiences, so each view in a US-only campaign usually costs more than in a worldwide one. That is why US-only promotion packages are priced higher. Many creators test a video worldwide first, then put US budget behind the videos that keep people watching. Be wary of anyone selling thousands of cheap “US views”: real ads carry a Sponsored label and are watched by people who chose to watch, while bought views break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>. After any campaign, check that the views show as advertising traffic from the United States in your Analytics; see <a href="/blog/youtube-ad-views-in-analytics.html">how ad views show in YouTube Analytics</a>.</p>
 <h2>UK or Canada instead?</h2>
-<p>The same steps work for any country: research local phrasing, publish at local times and set ad locations to that country. Related: <a href="/blog/youtube-promotion-cost.html">what YouTube promotion costs</a>.</p>''',
- faq=[("Why do creators want US viewers?", "Many creators’ fans or customers are in the US, and advertisers value US audiences highly."),
-      ("Can I target the UK or Canada instead?", "Yes. Ad tools let you choose any country; on Fiverr you can message for a custom offer."),
-      ("How do I check where my viewers are?", "YouTube Analytics shows your audience by geography and when your viewers are on YouTube.")]),
+<p>The same steps work for any English-speaking market: research local wording, publish at local times and set ad locations to that country. See <a href="/blog/youtube-promotion-uk-artists-creators.html">YouTube promotion in the UK</a>, <a href="/blog/youtube-promotion-canada-artists-creators.html">YouTube promotion in Canada</a> and <a href="/blog/youtube-promotion-cost.html">what YouTube promotion costs</a>. If you’d rather have it done for you, see <a href="/services/usa-youtube-promotion.html">USA YouTube promotion</a>.</p>''',
+ faq=[("Can I get a US audience on YouTube if I live in India or another country?", "Yes. Viewers find videos through search, suggestions and Shorts wherever the creator lives. Use US wording, publish when US viewers are online, add good English captions and, if you advertise, set the ad location to the United States."),
+      ("How do I see how many of my viewers are from the US?", "In YouTube Studio, go to Analytics, then the Audience tab, and open the Top geographies report. It shows which countries give your channel the most watch time."),
+      ("Do US wording and US upload times guarantee US viewers?", "No. They make your videos easier for US viewers to find and watch, but how far a video travels still depends on how viewers respond to it."),
+      ("Is it safe to buy US views?", "Bought views break YouTube’s fake engagement policy and can be removed. Real ads targeted to the United States are allowed and show as advertising traffic in your Analytics.")]),
 }

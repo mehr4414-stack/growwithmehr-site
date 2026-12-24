@@ -25,7 +25,7 @@ SEO_TITLES = {
  "/blog/youtube-ads-vs-organic-promotion.html": "YouTube Ads vs Organic Promotion: Which Grows Faster?",
  "/blog/first-1000-youtube-subscribers.html": "How to Get Your First 1,000 YouTube Subscribers",
  "/blog/how-to-promote-music-video-youtube.html": "How to Promote a Music Video on YouTube in 2026",
- "/blog/get-us-viewers-on-youtube.html": "How to Get a US Audience on YouTube: 8 Ways",
+ "/blog/get-us-viewers-on-youtube.html": "How to Target a US Audience on YouTube (8 Ways)",
  "/blog/youtube-ads-campaign-checklist.html": "How to Set Up a YouTube Ad Campaign: Checklist",
  "/blog/check-google-ads-conversion-tracking.html": "Is Your Google Ads Conversion Tracking Working?",
  "/blog/facebook-instagram-ads-not-converting.html": "Facebook and Instagram Ads Not Converting? 9 Checks",
