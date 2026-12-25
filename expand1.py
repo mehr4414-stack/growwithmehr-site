@@ -37,7 +37,7 @@ EXPANDED = {
 <li><b>Geography:</b> if you want US, UK or Canadian fans, check where viewers actually are and target ads there.</li>
 </ul>
 <h2>Older songs deserve promotion too</h2>
-<p>A track doesn’t expire after release week. Promote older videos when you play a show, when a song fits a season, or to warm up an audience before your next release. Related: <a href="/blog/promote-album-or-video-series-youtube.html">promoting an album or series</a> and <a href="/blog/youtube-promotion-cost.html">what promotion costs</a>.</p>''',
+<p>A track doesn’t expire after release week. Promote older videos when you play a show, when a song fits a season, or to warm up an audience before your next release. Related: <a href="/blog/promote-album-or-video-series-youtube.html">promoting an album or series</a> and <a href="/blog/youtube-promotion-cost.html">what promotion costs</a>. If you’d like it handled for you, see <a href="/services/music-video-promotion.html">YouTube music promotion</a> with ad spend included.</p>''',
  faq=[("When should I promote a music video?", "Release week is ideal because new viewers arrive while the song is fresh, but older videos can be promoted any time, for example before a show or your next release."),
       ("Can explicit music videos be promoted with ads?", "It depends on Google’s ad policies; explicit content can limit where ads show or stop them running."),
       ("Is buying views for a music video safe?", "No. Artificial views break YouTube’s fake engagement policy and can be removed from your count."),

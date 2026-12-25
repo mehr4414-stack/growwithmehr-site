@@ -393,6 +393,7 @@ def gig_page(k):
     if gl:
         guides_html = '<section><div class="wrap"><div class="sec-head"><h2>Guides</h2></div><ul class="posts">' + "".join(
             f'<li><time datetime="{a["modified"]}">{a["date_label"]}</time><h2><a href="{a["path"]}">{e(a["h1"])}</a></h2><p>{e(a["desc"])}</p></li>' for a in gl[:4]) + '</ul></div></section>'
+    about_html = f'<section class="about-gig"><div class="wrap prose" style="max-width:820px">{p["about"]}</div></section>\n' if p.get("about") else ""
     price_note = g["price_note"]
     single = " single" if len(pk) == 1 else ""
     url = SITE + gp(k)
@@ -409,7 +410,7 @@ def gig_page(k):
     <div><h1>{e(p["h1"])}</h1><p class="lead">{e(p["hook"])}</p>
       <ul class="ticks">{"".join(f"<li>{e(t)}</li>" for t in p["ticks"])}</ul>
       <div class="btns"><a class="btn btn-go" href="{fv(k)}" data-gig="{g['slug']}" rel="noopener">Order from ${lowest(k)} on Fiverr</a><a class="btn btn-ghost" href="#packages">Compare packages</a></div>
-      <p class="src">{e(price_note)}. Prices checked 2 Dec 2026; Fiverr always shows the latest.</p></div>
+      <p class="src">{e(price_note)}. Prices checked 24 Dec 2026; Fiverr always shows the latest.</p></div>
     {visual(p["vis"], k)}
   </div>
 </div></section>
@@ -419,7 +420,7 @@ def gig_page(k):
   <div class="pkgs">{cards}</div>
 </div></section>
 
-<section><div class="wrap">
+{about_html}<section><div class="wrap">
   <div class="sec-head"><h2>How it works</h2><div class="who-for" aria-label="Who it’s for"><span class="muted small" style="align-self:center">Great for:</span>{who}</div></div>
   <ol class="steps">{st}</ol>
 </div></section>

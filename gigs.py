@@ -3,6 +3,16 @@
 
 CATS = [("yt", "YouTube promotion"), ("gads", "Google Ads"), ("social", "Social ads"), ("seo", "SEO")]
 
+MUSIC_ABOUT = """<h2>What YouTube music promotion includes</h2>
+<p>YouTube music promotion, as I run it, means your official music video is shown as a labelled ad through Google Ads to people who already listen to music like yours. You send the link; I build the campaign, choose the music interests and genre audiences, set the placements and run it. The ad budget is included in the package price, and you can watch the results arrive in YouTube Analytics as advertising traffic.</p>
+<h2>Who sees your music video</h2>
+<p>Campaigns are built around your genre and the listeners it fits: rap and hip-hop, pop, Afrobeats, gospel, rock, indie and more. Where it helps, the audience can be narrowed to fans of similar artists; see <a href="/blog/target-youtube-ads-fans-of-similar-artists.html">how to target YouTube ads at fans of similar artists</a>. These packages target music lovers worldwide. If you want viewers only in the United States, see <a href="/services/usa-youtube-promotion.html">USA YouTube promotion</a>.</p>
+<h2>When to promote a song</h2>
+<p>Release week is a strong moment, because new listeners arrive while the song is fresh and your other channels are talking about it. Many artists combine a <a href="/blog/youtube-premiere-music-video-release.html">YouTube Premiere</a> with ads that start on release day. Older tracks can be promoted too, for example before a show or to warm up an audience for your next single. For a full release plan, read <a href="/blog/how-to-promote-music-video-youtube.html">how to promote a music video on YouTube</a>.</p>
+<h2>What it is not</h2>
+<p>This is not a views package. Real ads are watched by people who choose to watch, so the numbers depend on your song, video and thumbnail, and nobody can honestly guarantee streams or subscribers. Bought views break YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a>; read <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> to see the difference.</p>"""
+
+
 PAGES = {
  "youtube-ads": dict(page="youtube-video-promotion", cat="yt", vis="player", c=("#3A2A8C", "#B0263A"),
    title="YouTube Video Promotion with Real Google Ads | From $10",
@@ -16,9 +26,10 @@ PAGES = {
         ("Can I promote a video that isn’t mine?", "No. You need to own the video or have permission, and it must meet YouTube and Google Ads policies.")],
    rel=["music", "shorts", "niche-targeted"]),
  "music": dict(page="music-video-promotion", cat="yt", vis="music", c=("#5B1F8C", "#E0304A"),
-   title="Music Video Promotion on YouTube with Google Ads | From $15",
+   title="YouTube Music Promotion for Artists | From $15",
    h1="YouTube music video promotion for artists",
-   desc="Promote your music video to real music fans with Google Ads. For artists and labels, ad spend included, no fake views. From $15 on Fiverr.",
+   desc="YouTube music promotion for artists and labels: your music video shown as a real ad to fans of your genre. Ad spend included, no fake views. From $15.",
+   about=MUSIC_ABOUT,
    hook="Your release, shown as an ad to people who listen to music like yours.",
    ticks=["Targeting built on music interests and genres", "In-stream and in-feed YouTube ad placements", "Ad budget included", "Works for new releases and older tracks"],
    who=["Rap & hip-hop", "Pop", "Afrobeats", "Gospel", "Rock", "Indie"],
