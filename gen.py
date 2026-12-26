@@ -411,7 +411,7 @@ def gig_page(k):
     <div><h1>{e(p["h1"])}</h1><p class="lead">{e(p["hook"])}</p>
       <ul class="ticks">{"".join(f"<li>{e(t)}</li>" for t in p["ticks"])}</ul>
       <div class="btns"><a class="btn btn-go" href="{fv(k)}" data-gig="{g['slug']}" rel="noopener">Order from ${lowest(k)} on Fiverr</a><a class="btn btn-ghost" href="#packages">Compare packages</a></div>
-      <p class="src">{e(price_note)}. Prices checked 24 Dec 2026; Fiverr always shows the latest.</p></div>
+      <p class="src">{e(price_note)}. Prices checked 26 Dec 2026; Fiverr always shows the latest.</p></div>
     {visual(p["vis"], k)}
   </div>
 </div></section>

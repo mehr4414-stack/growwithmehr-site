@@ -13,6 +13,16 @@ MUSIC_ABOUT = """<h2>What YouTube music promotion includes</h2>
 <p>This is not a views package. Real ads are watched by people who choose to watch, so the numbers depend on your song, video and thumbnail, and nobody can honestly guarantee streams or subscribers. Bought views break YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a>; read <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> to see the difference.</p>"""
 
 
+USA_ABOUT = """<h2>What USA YouTube promotion includes</h2>
+<p>USA YouTube promotion means your video is shown as a labelled ad through Google Ads, with the campaign’s location set to the United States, so the people who see it are viewers Google places in the US. You send the link; I check the video against ad policies, build the campaign around your topic and audience interests, set the placements and run it. The ad budget is included in the package price, and the views show up in YouTube Analytics as advertising traffic, where the Audience tab’s Top geographies lets you see your US share.</p>
+<h2>Who it suits</h2>
+<p>It suits US artists and creators who want a home audience, brands and local businesses selling in the US, and channels outside the US that want American viewers for their content. If your video speaks to a US audience (American English, US topics, US references) it has the best chance of holding those viewers. For the free, organic side of the same goal, read <a href="/blog/get-us-viewers-on-youtube.html">how to get a US audience on YouTube</a>.</p>
+<h2>Why US promotion costs more</h2>
+<p>Advertisers compete harder for viewers in the United States, so reaching US viewers costs more than reaching a worldwide audience. That is why the USA packages start higher than the worldwide ones. For a full breakdown, see <a href="/blog/youtube-promotion-cost.html">how much it costs to promote a YouTube video</a>. Google also notes that location targeting uses signals such as a person’s location and settings and can’t be 100% accurate, so a small share of views may come from elsewhere; <a href="/blog/youtube-ads-location-targeting-us-uk-canada.html">location targeting for the US, UK and Canada</a> explains the settings, and Google’s own help page covers <a href="https://support.google.com/google-ads/answer/1722043" rel="noopener">how location targeting works</a>.</p>
+<h2>What it is not</h2>
+<p>This is not a views or subscribers package, and it is not organic traffic. Real ads are watched by people who choose to watch, so results depend on your video, title and thumbnail, and nobody can honestly guarantee US views, subscribers or watch hours. Bought views break YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a>. Drugs, gambling and explicit content aren’t accepted. Want the UK or Canada instead? Message me on Fiverr before ordering for a custom offer.</p>"""
+
+
 PAGES = {
  "youtube-ads": dict(page="youtube-video-promotion", cat="yt", vis="player", c=("#3A2A8C", "#B0263A"),
    title="YouTube Video Promotion with Real Google Ads | From $10",
@@ -71,9 +81,10 @@ PAGES = {
         ("Is this organic promotion?", "No, it’s paid advertising through Google Ads, which is why it’s fast and targetable.")],
    rel=["youtube-ads", "music", "podcast"]),
  "niche-targeted": dict(page="usa-youtube-promotion", cat="yt", vis="target", c=("#1F3A8C", "#B0263A"),
-   title="USA YouTube Promotion: Ads Shown to US Viewers Only",
-   h1="USA-targeted YouTube promotion",
-   desc="Promote your YouTube video to viewers in the United States only, with Google Ads. Ad spend included, no bots. From $125 on Fiverr.",
+   title="USA YouTube Promotion: Reach US Viewers | From $125",
+   h1="USA YouTube promotion: your video shown to US viewers",
+   desc="USA YouTube promotion with Google Ads: your video runs as a labelled ad to viewers in the United States only. Ad spend included, no bots or fake views. From $125.",
+   about=USA_ABOUT,
    hook="Your video, shown only to viewers in the United States.",
    ticks=["Country targeting set to the USA", "Google Ads in-stream and in-feed placements", "Ad budget included", "No fixed or fake numbers"],
    who=["US artists", "US brands", "Local businesses", "Creators targeting US CPM"],
