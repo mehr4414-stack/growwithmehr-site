@@ -97,4 +97,39 @@ EXPANDED = {
       ("How do I see how many of my viewers are from the US?", "In YouTube Studio, go to Analytics, then the Audience tab, and open the Top geographies report. It shows which countries give your channel the most watch time."),
       ("Do US wording and US upload times guarantee US viewers?", "No. They make your videos easier for US viewers to find and watch, but how far a video travels still depends on how viewers respond to it."),
       ("Is it safe to buy US views?", "Bought views break YouTube’s fake engagement policy and can be removed. Real ads targeted to the United States are allowed and show as advertising traffic in your Analytics.")]),
+"/blog/shorts-views-but-no-subscribers.html": dict(
+ modified="2026-12-26", date_label="26 Dec 2026",
+ title="YouTube Shorts Views but No Subscribers? 7 Fixes",
+ desc="Getting views on YouTube Shorts but not subscribers? Find which Shorts win subscribers in Analytics, then fix your series, endings, related video and channel page.",
+ answer="<b>Short answer:</b> Shorts are watched fast in a feed, so viewers only subscribe when they can tell more of the same is coming. Find the Shorts that already gain subscribers in YouTube Analytics, turn them into a recognisable series, end each one with a reason to follow, link a related long video, and make your channel page match the promise.",
+ body=f'''<p>It is one of the most common YouTube complaints: a Short reaches thousands of people, and the subscriber count barely moves. That is normal, not a sign that something is broken. Viewers in the Shorts feed are swiping through many short videos in a row. Most enjoy yours and move on. Subscribing is a decision about the future: “I want more of this.” The fixes below make that decision easy, starting with the data YouTube already gives you.</p>
+<h2>Step 1: find out which Shorts actually win subscribers</h2>
+<p>Before changing anything, look at the numbers. In YouTube Studio, open <b>Analytics</b>, then the <b>Content</b> tab. YouTube’s guide to <a href="https://support.google.com/youtube/answer/12220281" rel="noopener">content reach and engagement</a> explains that the <b>Subscribers</b> report shows how many subscribers you gained from each content type: videos, Shorts, live streams and posts. Then switch to the Shorts view. YouTube’s <a href="https://support.google.com/youtube/answer/12942217" rel="noopener">Shorts analytics tips</a> list the metrics that matter here:</p>
+<ul>
+<li><b>Shown in feed</b>: how many times your Shorts appeared in the Shorts feed.</li>
+<li><b>How many chose to view</b>: the share of times viewers watched your Short instead of swiping away.</li>
+<li><b>Subscribers</b>: the change in subscribers compared with your typical performance, which shows which kinds of Shorts lead people to subscribe or unsubscribe.</li>
+</ul>
+<p>Sort your Shorts by subscribers gained, not by views. You will usually find that a few formats bring nearly all your new subscribers, while your most-viewed Short brought almost none. YouTube also advises comparing Shorts with your typical performance rather than with one viral hit. The <a href="https://support.google.com/youtube/answer/9717879" rel="noopener">Subscription source</a> report (Analytics, any card, See more, then Subscription source) shows where people were when they pressed Subscribe, such as your channel page or a watch page.</p>
+<h2>Fix 1: replace random topics with 2–3 series</h2>
+<p>If every Short is about something different, a viewer who liked one has no idea what the next will be. Pick two or three recurring series built on the formats that already win subscribers, and keep the same name, opening line and visual style. “Day 12 of learning guitar” or “one Canva trick a day” tells a viewer exactly what following gets them.</p>
+<h2>Fix 2: end with a reason to follow, not a plea</h2>
+<p>Many Shorts simply stop. Use the last two seconds to say what comes next: “Part 2 tomorrow”, “I test one of these every week”. A concrete promise works better than “please subscribe”, because it answers the viewer’s real question: what do I get?</p>
+<h2>Fix 3: link every Short to a related long video</h2>
+<p>YouTube lets you add a <a href="https://support.google.com/youtube/answer/14075157" rel="noopener">related video</a> to a Short, which appears as a link viewers can tap. Point each Short to the long video that goes deeper on the same topic. A viewer who watches a second, longer piece of your content is far more likely to subscribe than one who only saw 30 seconds.</p>
+<h2>Fix 4: make the channel page match the promise</h2>
+<p>When someone taps your name, they decide in a couple of seconds. Your channel name, banner and the first row of videos should make your topic obvious. Put your best-converting series in a playlist near the top of the channel page, so new visitors see a run of similar videos rather than a random mix.</p>
+<h2>Fix 5: aim the hook at the right viewers</h2>
+<p>A broad, “anyone might like this” hook can travel widely to people who will never care about your niche. Views go up, subscribers don’t. Name the audience or the problem in the first second and in the on-screen text: “If you edit on a phone…”, “Bedroom producers, try this.” You may reach fewer people, but more of the right ones.</p>
+<h2>Fix 6: post consistently enough to be worth following</h2>
+<p>Subscribing only makes sense if new videos will keep arriving. You don’t need to post daily, but a steady, realistic schedule for each series gives returning viewers something to come back to.</p>
+<h2>Fix 7: if you advertise, target your niche, never buy subscribers</h2>
+<p>Paid promotion can put a Short in front of people interested in your topic, which helps when your organic reach is going to the wrong crowd. YouTube’s <a href="{PROMOTE}" rel="noopener">Promote tool</a> and Google Ads both label these as ads. Bought subscribers or views are a different thing: they break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>, can be removed, and the accounts never watch your next video anyway. For a side-by-side comparison, read the <a href="/blog/youtube-shorts-promotion-guide.html">YouTube Shorts promotion guide: organic vs paid</a>.</p>
+<h2>Check again after two weeks</h2>
+<p>Post several Shorts in your chosen series, then go back to the Content tab. Compare subscribers gained per Short with your old average. Keep the series that converts, drop the one that doesn’t, and repeat. For more organic ideas, see <a href="/blog/how-to-promote-youtube-shorts-2026/">how to promote YouTube Shorts in 2026</a> and <a href="/blog/first-1000-youtube-subscribers.html">how to get your first 1,000 subscribers</a>.</p>''',
+ faq=[("Why am I getting views but not subscribers on YouTube Shorts?", "Shorts are watched quickly in a feed, and most viewers enjoy one video and swipe on. They subscribe when they can tell more of the same is coming: a clear series, an ending that says what is next, a related long video and a channel page that matches."),
+      ("How do I see which Shorts bring subscribers?", "In YouTube Studio, open Analytics, then the Content tab. The Subscribers report shows subscribers gained by content type, and the Shorts view shows how each Short did on subscribers compared with your typical performance."),
+      ("Should I stop making Shorts if they don't bring subscribers?", "No. Make them part of a consistent series, aim the hook at your niche and link each one to a related long video, then keep the formats that convert."),
+      ("Can I buy subscribers to fix the problem?", "No. Bought subscribers break YouTube's fake engagement policy and can be removed. Real ads targeted to your niche are allowed and show as advertising in your analytics.")],
+),
 }
