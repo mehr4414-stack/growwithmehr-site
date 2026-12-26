@@ -153,34 +153,37 @@ GUIDES = [
    cta=("Get your video seen in the US", "Google Ads shown only to US viewers, ad spend included, from $125.", "do-targeted-countries-youtube-promotion", "See USA promotion on Fiverr")),
 
  A(gig="organic", path="/blog/organic-youtube-promotion-what-works.html", short="Organic YouTube promotion",
-   title="Organic YouTube Promotion: What Actually Works Without Ads",
-   h1="Organic YouTube promotion: what actually works without ads",
-   desc="Free ways to promote a YouTube video that actually work: search titles, playlists, end screens, Shorts, collaborations, communities and your own website.",
-   answer="<b>Short answer:</b> help YouTube search understand the video, keep viewers moving between your videos, cut Shorts, collaborate, share in communities that welcome it, and embed videos on your own site and newsletter. It’s slower than ads but keeps working.",
-   body='''<p>Organic YouTube promotion means getting real viewers to choose your video without paying for ads: through YouTube search, suggested videos, Shorts, collaborations and places your audience already spends time. It is slower than ads, but the work keeps paying off for as long as the video is live.</p>
-<h2>Search-friendly titles and descriptions</h2>
-<p>Use the words people actually search in the title and the first lines of the description, and add chapters to longer videos. For music, include the artist and song name exactly as fans would type them. Search keeps bringing viewers long after launch.</p>
-<h2>Thumbnails and the first 30 seconds</h2>
-<p>Organic reach depends on people clicking and then staying. A clear thumbnail with one focal point, and an opening that delivers what the title promised, matter more than any outside trick. See <a href="/blog/youtube-thumbnail-and-hook-before-ads.html">the thumbnail and hook checklist</a>.</p>
-<h2>Playlists, end screens and cards</h2>
-<p>Group related videos and point every video to the next one. Session time grows, and so does the chance of a subscribe.</p>
-<h2>Shorts as trailers</h2>
-<p>A Short with the best moment, linked to the full video, reaches people outside your subscribers. Read <a href="/blog/how-to-promote-youtube-shorts-2026/">how to promote YouTube Shorts</a> for the details.</p>
-<h2>Collaborations</h2>
-<p>Appear in other creators’ videos or invite them into yours. Their audience already trusts them, so the introduction does the selling.</p>
-<h2>Communities and your own channels</h2>
-<p>Share in forums, Discord servers and groups where your topic is welcome, with something useful, not just a link. Embed videos in your own blog posts and newsletter, and pin your newest video on your other social profiles.</p>
-<h2>Niche playlists and curators</h2>
-<p>For music and topic channels, getting a video into genuine, actively listened-to playlists and roundups puts it in front of people who already like that style. Choose curators whose audience is real and relevant, and never pay for guaranteed numbers.</p>
-<h2>Timing your release</h2>
-<p>Tell your existing audience before a release, use a Premiere or a scheduled upload, and be around to answer comments in the first hours. Early engagement from people who chose to watch is a good start.</p>
-<h2>What to avoid</h2>
-<p>View exchanges, sub-for-sub groups, autoplaying hidden players and bots. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans views from people who didn’t choose to watch, and those views can be removed.</p>
+   title="Organic YouTube Promotion: What Really Works (2026)",
+   h1="Organic YouTube promotion: what really works without ads",
+   desc="Organic YouTube promotion explained: how to get real viewers without ads, how to spot fake “organic” services, and how to check the results in YouTube Analytics.",
+   answer="<b>Short answer:</b> organic YouTube promotion means real people choosing your video without a paid ad. What works: search-friendly titles, a strong thumbnail and opening, playlists and end screens, Shorts that point to the full video, collaborations, and sharing where your audience already is. Real organic promotion shows up in YouTube Analytics as named traffic sources; bots and view exchanges break YouTube’s rules.",
+   body='''<p>Organic YouTube promotion means getting real viewers to choose your video without paying for ads: through YouTube search, the home feed, suggested videos, Shorts, playlists, collaborations and the places your audience already spends time. It is slower than ads, but the work keeps paying off for as long as the video is live. This guide covers what works, how to tell real organic promotion from fake, and how to check the results yourself.</p>
+<h2>How viewers find a video without ads</h2>
+<p>Open any video in YouTube Studio, select <b>Insights</b> and then the <b>Reach</b> tab. YouTube’s help page on <a href="{REACH}" rel="noopener">understanding your video reach</a> lists what you will see there: how viewers found the video (traffic source types), the external sites and apps that sent viewers, the videos that suggested yours, the playlists that featured it, the YouTube search terms people used, and how thumbnail impressions turned into views and watch time. Every organic method below feeds one of these sources, so this tab is how you see what is working.</p>
+<h2>1. Search-friendly titles and descriptions</h2>
+<p>Use the words people actually search in the title and the first lines of the description, and add chapters to longer videos. For music, include the artist and song name exactly as fans would type them. Then check the <b>YouTube search terms</b> report after a week or two: it shows the exact terms that brought viewers, which tells you how to title the next video. Our guide to <a href="/blog/youtube-video-title-for-search.html">writing a YouTube title for search</a> goes step by step.</p>
+<h2>2. Thumbnails and the first 30 seconds</h2>
+<p>Organic reach depends on people clicking and then staying. The <b>Impressions and how they led to watch time</b> report shows both halves: how often your thumbnail was shown, how often it was clicked, and how much watching followed. A clear thumbnail with one focal point, and an opening that delivers what the title promised, matter more than any outside trick. See <a href="/blog/youtube-thumbnail-and-hook-before-ads.html">the thumbnail and hook checklist</a>.</p>
+<h2>3. Playlists, end screens and cards</h2>
+<p>Group related videos into playlists and point every video to the next one with an end screen. A viewer who finishes one video and starts another is worth more than a new click, because it shows the channel can hold attention. The <b>Playlists featuring this video</b> report shows which playlists send viewers. For setup details, see <a href="/blog/youtube-chapters-end-screens-after-ads.html">chapters, end screens and cards</a>.</p>
+<h2>4. Shorts as trailers</h2>
+<p>A Short with the best moment, linked to the full video, reaches people outside your subscribers. Make the Short work on its own, then give viewers a reason to watch the long version. Read the <a href="/blog/youtube-shorts-promotion-guide.html">YouTube Shorts promotion guide</a> for the organic and paid options side by side, and <a href="/blog/shorts-views-but-no-subscribers.html">Shorts views but no subscribers</a> if Shorts get views but the channel isn’t growing.</p>
+<h2>5. Collaborations</h2>
+<p>Appear in other creators’ videos or invite them into yours. Their audience already trusts them, so the introduction does the selling. In YouTube Analytics, the <b>Audience</b> tab’s “Channels your audience watches” report is a good place to find creators whose viewers overlap with yours.</p>
+<h2>6. Communities, embeds and your own channels</h2>
+<p>Share in forums, Discord servers and groups where your topic is welcome, with something useful, not just a link. Embed videos in your own blog posts and newsletter, and pin your newest video on your other social profiles. These visits show up under <b>External sites or app</b>, so you can see which places actually send viewers who stay.</p>
+<h2>7. Niche playlists and curators</h2>
+<p>For music and topic channels, getting a video into genuine, actively watched playlists and roundups puts it in front of people who already like that style. Choose curators whose audience is real and relevant, and never pay for guaranteed numbers.</p>
+<h2>8. Timing your release</h2>
+<p>Tell your existing audience before a release, use a Premiere or a scheduled upload, and be around to answer comments in the first hours. Early engagement from people who chose to watch is a good start. See <a href="/blog/youtube-premiere-music-video-release.html">how to use a YouTube Premiere</a>.</p>
+<h2>Real organic promotion vs fake “organic” services</h2>
+<p>Many services call themselves “organic” but send views from bots, view exchanges, sub-for-sub groups or hidden autoplaying players. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans views from people who didn’t choose to watch, and it says plainly that if you hire someone to promote your channel, their decisions may affect your channel: methods that break the policy can lead to content removal or a channel takedown, whether you used them or someone you hired did. Before you pay anyone, ask which methods they use and whether you will be able to see the traffic in your own Reach reports. Be wary of guaranteed numbers, very low prices for large view counts, and views that arrive with almost no watch time. For a full checklist, read <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a></p>
 <h2>When to add ads</h2>
-<p>If you need results this week, real ads are faster. Many channels do both: organic work for long-term discovery and a small ad budget on the videos that already hold viewers. See <a href="/blog/youtube-ads-vs-organic-promotion.html">YouTube ads vs organic promotion</a>.</p>'''.replace("{FAKE}", FAKE),
-   faq=[("What is organic YouTube promotion?", "Getting real viewers to choose your video without paying for ads, through search, suggested videos, Shorts, collaborations, communities and your own website."),
-        ("Can a YouTube video grow without ads?", "Yes, through search, suggested videos, Shorts and collaborations, but it’s usually slower."),
-        ("Are view exchanges allowed?", "No. YouTube’s fake engagement policy bans views from people who didn’t choose to watch.")],
+<p>If you need results this week, real ads are faster. Many channels do both: organic work for long-term discovery and a small ad budget on the videos that already hold viewers. See <a href="/blog/youtube-ads-vs-organic-promotion.html">YouTube ads vs organic promotion</a>, or <a href="/services/organic-youtube-promotion.html">organic YouTube promotion</a> if you want help with discovery.</p>'''.replace("{FAKE}", FAKE).replace("{REACH}", "https://support.google.com/youtube/answer/9314355"),
+   faq=[("What is organic YouTube promotion?", "Getting real viewers to choose your video without paying for ads, through search, suggested videos, Shorts, playlists, collaborations, communities and your own website."),
+        ("How can I tell if organic promotion is real?", "In YouTube Studio, open the video’s Insights and the Reach tab. Real promotion shows up as named traffic sources (search terms, suggested videos, playlists, external sites) with real watch time. Views with almost no watch time from sources you can’t identify are a warning sign."),
+        ("Can a YouTube video grow without ads?", "Yes, through search, suggested videos, Shorts and collaborations, but it’s usually slower than ads."),
+        ("Are view exchanges allowed?", "No. YouTube’s fake engagement policy bans views from people who didn’t choose to watch, and it applies even if someone you hired used those methods.")],
    cta=("Want help with discovery?", "Promotion through niche-related playlists and placements, no fixed numbers.", "promote-your-youtube-video-in-usa-and-canada", "See organic promotion on Fiverr")),
 
  A(gig="google-ads", path="/blog/youtube-ads-campaign-checklist.html", short="YouTube ad campaign checklist",
@@ -414,3 +417,9 @@ for _g in GUIDES:
         _g.update(_EX1[_g["path"]])
         _g["modified"] = _EX1[_g["path"]].get("modified", "2026-12-03")
         _g["date_label"] = _EX1[_g["path"]].get("date_label", "3 Dec 2026")
+
+# Pages updated directly in this file (not via expand1): set their modified date here
+_MOD = {"/blog/organic-youtube-promotion-what-works.html": ("2026-12-26", "26 Dec 2026")}
+for _g in GUIDES:
+    if _g["path"] in _MOD:
+        _g["modified"], _g["date_label"] = _MOD[_g["path"]]
