@@ -23,6 +23,18 @@ USA_ABOUT = """<h2>What USA YouTube promotion includes</h2>
 <p>This is not a views or subscribers package, and it is not organic traffic. Real ads are watched by people who choose to watch, so results depend on your video, title and thumbnail, and nobody can honestly guarantee US views, subscribers or watch hours. Bought views break YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a>. Drugs, gambling and explicit content aren’t accepted. Want the UK or Canada instead? Message me on Fiverr before ordering for a custom offer.</p>"""
 
 
+ORGANIC_ABOUT = """<h2>What organic YouTube promotion includes</h2>
+<p>Organic YouTube promotion, as I run it, means helping real people find your video through the places they already watch, without a paid ad. You send the link; I place it where people interested in your topic can discover it: niche-related playlists, alongside related and suggested content in your niche, and embedded players on relevant websites. Viewers decide for themselves whether to press play and keep watching.</p>
+<h2>How you can check it</h2>
+<p>Because nothing is hidden, the traffic shows up in your own YouTube Studio. Open the video, select <b>Insights</b> and then the <b>Reach</b> tab: YouTube’s help page on <a href="https://support.google.com/youtube/answer/9314355" rel="noopener">understanding your video reach</a> explains the traffic sources you will see there, such as playlists, suggested videos and external websites. Look at watch time too, not just views: real viewers watch, and views with almost no watch time are a warning sign with any service.</p>
+<h2>Who it suits</h2>
+<p>It suits musicians, educators, vloggers and gaming channels whose videos already hold viewers and who want steady discovery rather than a short burst. It works best on a video with a clear, searchable title, a thumbnail worth clicking and an opening that keeps its promise. For the free things you can do yourself alongside it, read <a href="/blog/organic-youtube-promotion-what-works.html">organic YouTube promotion: what really works</a>.</p>
+<h2>When to choose organic or ads</h2>
+<p>Organic discovery builds over time and costs less, but it is slower and you can’t choose exact countries or audiences. Ads are faster and targetable: if you need viewers this week, or only viewers in the United States, an ad-based service such as <a href="/services/youtube-video-promotion.html">YouTube video promotion</a> or <a href="/services/usa-youtube-promotion.html">USA YouTube promotion</a> fits better. Many creators use both; <a href="/blog/youtube-ads-vs-organic-promotion.html">YouTube ads vs organic promotion</a> compares them side by side.</p>
+<h2>What it is not</h2>
+<p>This is not a views or subscribers package, and nobody can honestly guarantee organic numbers. It never uses bots, view exchanges, sub-for-sub groups or hidden auto-playing players: YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a> bans views from people who didn’t choose to watch, even when someone you hired used those methods. Read <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> for how to tell real promotion from fake.</p>"""
+
+
 PAGES = {
  "youtube-ads": dict(page="youtube-video-promotion", cat="yt", vis="player", c=("#3A2A8C", "#B0263A"),
    title="YouTube Video Promotion with Real Google Ads | From $10",
@@ -93,9 +105,10 @@ PAGES = {
         ("What content isn’t accepted?", "Drugs, gambling and explicit content aren’t accepted.")],
    rel=["youtube-ads", "music", "google-ads"]),
  "organic": dict(cg="playlist", page="organic-youtube-promotion", cat="yt", vis="serp", c=("#1F6B5A", "#3A2A8C"),
-   title="Organic YouTube Video Promotion | From $20",
+   title="Organic YouTube Promotion Service, No Bots | From $20",
    h1="Organic YouTube video promotion",
-   desc="Organic YouTube promotion through niche-related playlists, suggested videos and web placements. No fixed or guaranteed numbers. From $20 on Fiverr.",
+   desc="Organic YouTube video promotion through niche playlists, related videos and website embeds. Real viewers who choose to watch, no bots or guaranteed numbers. From $20.",
+   about=ORGANIC_ABOUT,
    hook="Help your video get discovered through related content in your niche.",
    ticks=["Niche-related playlists", "Suggested and related video placements", "Website placements", "No guaranteed numbers, no bots"],
    who=["Music", "Education", "Vlogs", "Gaming"],
