@@ -982,29 +982,44 @@ ARTICLES = [
   cta=("Want the ads part done for you?", "Google Ads to viewers in your niche, ad spend included, from $10.", "do-top-youtube-channel-promotion", "See video promotion on Fiverr")),
 
  dict(path="/blog/youtube-ads-vs-organic-promotion.html", short="YouTube ads vs organic",
-  title="YouTube Ads vs Organic Promotion: Which Grows Your Channel Faster?",
-  h1="YouTube ads vs organic promotion: which grows your channel faster?",
-  desc="Paid YouTube ads vs organic promotion compared on speed, cost, control and how long results last, with a simple plan to combine both.",
-  answer="<b>Short answer:</b> ads are faster and more controllable; organic growth is slower but compounds. The best plan uses ads to give strong videos an early push to the right audience while search, suggested videos and Shorts carry them afterwards.",
-  published="2026-06-12", modified="2026-12-02", date_label="2 Dec 2026",
-  body=f'''<h2>Side by side</h2>
+  title="YouTube Ads vs Organic Promotion: Which Is Better for Your Channel?",
+  h1="YouTube ads vs organic promotion: which is better for your channel?",
+  desc="YouTube ads vs organic promotion compared: speed, cost, targeting, monetization and long-term growth, plus how to measure both in YouTube Studio.",
+  answer="<b>Short answer:</b> neither is better on its own. Ads are faster and let you choose countries and interests, but stop when the budget stops, and subscribers from YouTube Promote don’t count toward monetization. Organic growth is slower but free and compounding. Most channels do best fixing the video organically first, then putting a small ad budget behind the videos that already hold viewers.",
+  published="2026-06-12", modified="2026-12-27", date_label="27 Dec 2026",
+  body=f'''<h2>What “organic” and “paid” mean on YouTube</h2>
+<p><b>Organic promotion</b> is every way a video gets found without paying YouTube: search, suggested videos, the home feed, Shorts, playlists, your community and links shared on other sites. <b>Paid promotion</b> means a labelled ad, run through <a href="{PROMOTE}" rel="noopener">Promote in YouTube Studio</a> or a Google Ads video campaign. Anything sold as “views” or “subscribers” that isn’t one of these is neither: it’s fake engagement.</p>
+<h2>Side by side</h2>
 <table><thead><tr><th></th><th>Ads</th><th>Organic</th></tr></thead><tbody>
 <tr><td>Speed</td><td>Starts once the ad is approved</td><td>Builds over weeks and months</td></tr>
-<tr><td>Cost</td><td>Ad budget, plus help if you hire it</td><td>Your time</td></tr>
-<tr><td>Control</td><td>Choose countries, interests, topics</td><td>The algorithm decides</td></tr>
+<tr><td>Cost</td><td>Ad budget, plus help if you hire it</td><td>Your time (or a service fee)</td></tr>
+<tr><td>Control</td><td>Choose language, country, age, gender, interests</td><td>The algorithm decides who sees it</td></tr>
 <tr><td>Who you reach</td><td>People who don’t know you yet</td><td>Mostly people already near your niche</td></tr>
-<tr><td>How long it lasts</td><td>Stops when spend stops, though new subscribers stay</td><td>Can keep bringing views for years</td></tr>
+<tr><td>Monetization (YPP)</td><td>Promote subscribers and watch time don’t count</td><td>Counts</td></tr>
+<tr><td>How long it lasts</td><td>Stops when spend stops, though real subscribers stay</td><td>Can keep bringing views for years</td></tr>
 </tbody></table>
+<h2>What each one costs</h2>
+<p>Organic promotion costs nothing in fees, but it costs time: better titles and thumbnails, Shorts cut from the video, playlists and sharing it where the topic is welcome. A paid promotion is billed through the Google Ads account you link in YouTube Studio. You set a budget and an end date, and YouTube’s help page on <a href="https://support.google.com/youtube/answer/16869935" rel="noopener">creating promotions</a> says the cost will not exceed the budget you set. For what a realistic budget looks like, see <a href="/blog/youtube-promotion-cost.html">how much it costs to promote a YouTube video</a>.</p>
+<h2>Do ads help or hurt organic growth?</h2>
+<p>Two points from YouTube’s own help pages matter here. First, the performance of a Promote campaign does not affect organic recommendations, so a weak ad won’t push your video down, and a strong ad doesn’t buy you a spot in suggested videos. Second, YouTube says paid viewers may show different retention and click-through rates from your regular audience, because they are new to your channel. So don’t judge a video only by its paid traffic.</p>
+<p>Ads can still feed organic growth indirectly. The Reach tab in YouTube Studio reports <b>follow-on views</b>: organic views you get when someone watches your videos after seeing your promoted content (<a href="https://support.google.com/youtube/answer/9314355" rel="noopener">YouTube Help: Understand your video reach</a>). A viewer who arrives through an ad, likes the video and subscribes may keep watching for free.</p>
 <h2>When ads make sense</h2>
-<ul><li>A new release you want seen in its first week</li><li>A new channel with no audience to share with yet</li><li>A video that needs a specific country, like the US or UK</li><li>Testing which video or thumbnail resonates before investing more</li></ul>
+<ul><li>A new release you want seen in its first week</li><li>A new channel with no audience to share with yet</li><li>A video that needs a specific country, like the US, UK or Canada</li><li>Testing which video or thumbnail resonates before investing more</li></ul>
 <h2>When organic should come first</h2>
-<ul><li>The packaging isn’t working yet (low click-through rate)</li><li>Viewers leave in the first seconds (weak retention)</li><li>You have an engaged community you haven’t told yet</li></ul>
-<p>Ads amplify what a video already does. If people don’t click or stay, fix that first. For the free side, see <a href="/blog/organic-youtube-promotion-what-works.html">organic YouTube promotion: what actually works</a>.</p>
+<ul><li>The packaging isn’t working yet (low click-through rate)</li><li>Viewers leave in the first seconds (weak retention)</li><li>You have an engaged community you haven’t told yet</li><li>Your goal is reaching the monetization threshold, which promoted subscribers and watch time won’t help</li></ul>
+<p>Ads amplify what a video already does. If people don’t click or stay, fix that first: <a href="/blog/youtube-thumbnail-and-hook-before-ads.html">fix your thumbnail and hook before paying for ads</a>. For the free side, see <a href="/blog/organic-youtube-promotion-what-works.html">organic YouTube promotion: what really works</a>.</p>
+<h2>How to compare the results fairly</h2>
+<ol><li>In YouTube Studio, open the video, then Insights and the Reach tab. The traffic source types report shows how viewers found it, with ad views listed separately from search, suggested videos and external sites.</li>
+<li>Compare average view duration for the advertising traffic with your organic sources. A large gap is normal for new viewers; a near-zero watch time is not.</li>
+<li>In the Promotions tab, check cost, views and subscribers. Promote counts a subscriber when someone subscribes after watching at least 10 seconds or clicking the promotion within the past 3 days.</li>
+<li>Watch follow-on views and organic traffic in the weeks after the campaign, not just during it.</li></ol>
 <h2>How to combine them</h2>
-<ol><li>Publish, then share with your existing audience.</li><li>Check click-through rate and retention after a few days.</li><li>Put ad budget behind the videos that hold attention.</li><li>Cut Shorts from those videos to keep new viewers coming.</li></ol>
-<p>Only use real ads: YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans bought or artificial views. More: <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a></p>''',
-  faq=[("Do YouTube ads help organic growth?", "Ads bring in viewers who may subscribe and keep watching, which can help a channel grow. They work best on videos that already hold attention."),
-       ("Can I grow without paying for ads?", "Yes, through search, suggested videos, Shorts and collaborations. It’s usually slower, especially for a new channel.")],
+<ol><li>Publish, then share with your existing audience.</li><li>Check click-through rate and retention after a few days.</li><li>Put ad budget behind the videos that hold attention, in the countries you care about.</li><li>Cut Shorts from those videos to keep new viewers coming. For Shorts specifically, read <a href="/blog/youtube-shorts-promotion-guide.html">organic vs paid growth for YouTube Shorts</a>.</li></ol>
+<p>Only use real ads: YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans bought or artificial views. More: <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> If you’d rather have help, compare <a href="/services/organic-youtube-promotion.html">organic YouTube promotion</a> with ad-based <a href="/services/youtube-video-promotion.html">YouTube video promotion</a>.</p>''',
+  faq=[("Is YouTube organic promotion better than ads?", "Not always. Organic is free and lasts, but it’s slow and you can’t choose countries. Ads are fast and targetable but stop when spending stops. Most channels use organic work to make a video worth watching and ads to get it in front of the right people sooner."),
+       ("Do YouTube ads help organic growth?", "Not directly: YouTube says Promote performance does not affect organic recommendations. Indirectly, yes: viewers who find you through an ad can subscribe and watch more, which YouTube reports as follow-on views."),
+       ("Do subscribers from YouTube Promote count toward monetization?", "No. YouTube says subscribers and watch time earned through Promote don’t count toward YouTube Partner Program eligibility."),
+       ("Can I grow without paying for ads?", "Yes, through search, suggested videos, Shorts, playlists and collaborations. It’s usually slower, especially for a new channel.")],
   cta=("Give your best video a push", "Labelled Google Ads to the right audience, ad spend included.", "do-top-youtube-channel-promotion", "See video promotion on Fiverr")),
 
  dict(path="/blog/how-to-promote-youtube-shorts-2026/", short="Promote YouTube Shorts in 2026",
