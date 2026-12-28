@@ -735,11 +735,11 @@ ARTICLES = [
        ("Can I run Shorts ads for a music video?", "Yes. Shorts ads appear between Shorts in the Shorts feed. A short vertical clip of the song usually works best, with the call-to-action pointing to the full video.")],
   cta=("Want your new music video in front of music fans?", "I run Google Ads in-stream and in-feed campaigns aimed at people with music interests, with ad spend included.", "do-mega-youtube-video-promotion-to-music-lovers", "See packages on Fiverr")),
  dict(gig="youtube-ads", path="/blog/youtube-ad-views-in-analytics.html", short="YouTube ad views in Analytics",
-  title="How YouTube Ad Views Show in Analytics: Traffic Sources Explained",
-  h1="How YouTube ad views show in YouTube Analytics",
-  desc="Where views from YouTube ads appear in YouTube Studio, what the YouTube advertising traffic source means, how ad views count toward the public view count, and why the numbers can differ from Google Ads.",
+  title="What Are YouTube Advertising Views in Analytics?",
+  h1="What “YouTube advertising” views mean in YouTube Analytics",
+  desc="“YouTube advertising” in YouTube Analytics is the traffic source for views from your video ads. Where to find it, how ad views count, and why they differ from Google Ads.",
   answer="<b>Short answer:</b> in YouTube Studio, open Analytics, go to the Content tab and look at Traffic source types. Views from your video ads appear in the row called <b>YouTube advertising</b>. YouTube says the Views on that row match the public views ads add to your watch-page count, while Engaged views on the same row match the billable TrueView views in Google Ads. Traffic source data can take 48 to 72 hours to settle, so check again after a few days before comparing numbers.",
-  published="2026-12-05", modified="2026-12-05", date_label="5 Dec 2026",
+  published="2026-12-05", modified="2026-12-28", date_label="28 Dec 2026",
   body=f'''<h2>Where to find ad views in YouTube Studio</h2>
 <p>Open YouTube Studio, choose Analytics, then the Content tab (or open a single video’s analytics). The “How viewers find you” section breaks your views down by traffic source. YouTube’s guide to <a href="{REACH}" rel="noopener">understanding your video reach</a> lists every source type, and it is clear about ads: if your video is used as an ad on YouTube, you’ll see “YouTube advertising” as a traffic source. Click the row to see it on its own, and use the date picker to match the days your campaign ran.</p>
 <p>If you don’t see the row at all, either no ad has served yet or the data hasn’t caught up. YouTube says traffic source data runs on a 48- to 72-hour delay, while Google Ads reporting is only a few hours behind. That gap is the most common reason a creator thinks “my ad isn’t working” on day one.</p>

@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Expanded bodies for gig guides (Dec 3 2026). Imported by guides.py to override shorter versions."""
 from content import FAKE, PROMOTE, AUDIENCE, TRANSLATE, LOCTARGET
+YPP = "https://support.google.com/youtube/answer/72851"
 
 EXPANDED = {
 "/blog/how-to-promote-music-video-youtube.html": dict(
@@ -44,7 +45,14 @@ EXPANDED = {
       ("Should I use Premieres?", "Premieres give fans a countdown and live chat, which brings early viewers together on release day.")]),
 
 "/blog/first-1000-youtube-subscribers.html": dict(
+ modified="2026-12-28", date_label="28 Dec 2026",
+ title="How to Get 1,000 YouTube Subscribers (Without Buying)",
+ h1="How to get your first 1,000 YouTube subscribers, without buying them",
+ desc="How to get 1,000 YouTube subscribers the legal way: 10 steps that work for new channels, why 1,000 matters for monetization, and why bought subscribers put your channel at risk.",
+ answer="<b>Short answer:</b> pick one audience, make videos that answer what they search for, package each one so it earns the click, connect videos with playlists and end screens, and use real ads to reach people who don’t know you yet. Never buy subscribers: they don’t watch, they can be removed, and YouTube’s fake engagement policy can lead to action against your channel.",
  body=f'''<p>The first 1,000 subscribers are the hardest, because nobody knows your channel yet. These steps focus on what you control: who you make videos for, how they’re packaged, and how one viewer turns into a subscriber.</p>
+<h2>Why 1,000 subscribers matters</h2>
+<p>1,000 is the subscriber number in both routes into the YouTube Partner Program. YouTube’s <a href="{YPP}" rel="noopener">Partner Program eligibility page</a> lists them as 1,000 subscribers with 4,000 qualified public watch hours in the last 12 months, or 1,000 subscribers with 10 million qualified Shorts views in the last 90 days. Watch hours from Shorts in the Shorts feed don’t count toward the 4,000 hours. Meeting a threshold doesn’t mean automatic approval: the channel is then reviewed against YouTube’s policies. So the goal isn’t just a number of subscribers; it’s subscribers who watch.</p>
 <h2>1. Pick one lane for your next 10 videos</h2>
 <p>New channels grow faster when every video serves the same viewer. If one video is gaming, the next is cooking and the next is a vlog, YouTube can’t tell who to show them to and viewers can’t tell what they’ll get by subscribing. Write one sentence: “I make videos that help <i>who</i> do <i>what</i>.” Make ten videos that fit it before you judge results.</p>
 <h2>2. Make videos people already search for</h2>
@@ -65,12 +73,16 @@ EXPANDED = {
 <p>Early on, every reply builds a relationship, and comments tell you what to make next.</p>
 <h2>9. Add real ads, never bought subscribers</h2>
 <p>Ads put your best video in front of new viewers who choose to watch, labelled as an ad. Bought subscribers break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>, don’t watch your videos and can be removed. One thing to know: YouTube says subscribers and watch hours from its <a href="{PROMOTE}" rel="noopener">Promote</a> tool don’t count toward YouTube Partner Program eligibility. Use ads to find your audience, then let your videos keep them.</p>
+<h2>Can you get 1,000 subscribers fast, legally?</h2>
+<p>Faster, yes; instantly, no. The legal shortcuts are the ones that put a good video in front of more of the right people: a series built around searches, Shorts that lead to a full video, collaborations with channels in your niche, and labelled ads. What isn’t legal under YouTube’s rules is paying for a fixed number of subscribers, sub-for-sub groups or view exchanges. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> covers subscribers and views gained that way, and it applies even when someone you hired did it for you.</p>
+<p>That matters when you shop for promotion, on Fiverr or anywhere else. A real promotion service sells ad placement or organic placement and says plainly that subscriber numbers aren’t guaranteed. A listing that promises “1,000 real subscribers” for a set price is describing exactly what the policy bans. For the difference in practice, see <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a>, or compare <a href="/services/organic-youtube-promotion.html">organic YouTube promotion</a> with ad-based <a href="/services/youtube-video-promotion.html">YouTube video promotion</a>.</p>
 <h2>10. Review every two weeks</h2>
 <p>In YouTube Analytics, compare click-through rate and average view duration across videos. Make more of what works and drop what doesn’t. Related: <a href="/blog/how-to-promote-youtube-video.html">how to promote a YouTube video</a>.</p>''',
  faq=[("How long does it take to get 1,000 subscribers?", "It varies a lot by niche and upload rhythm. Consistent, focused uploads and strong packaging speed it up; there’s no fixed timeline."),
       ("Do subscribers from ads count for monetization?", "YouTube says subscribers and watch hours from Promote don’t count toward YouTube Partner Program eligibility."),
       ("Is it safe to buy subscribers?", "No. Bought subscribers break YouTube’s fake engagement policy, don’t watch your videos and can be removed."),
-      ("Should I make Shorts or long videos?", "Both work well together: Shorts bring new viewers in, long videos give them a reason to subscribe.")]),
+      ("Should I make Shorts or long videos?", "Both work well together: Shorts bring new viewers in, long videos give them a reason to subscribe."),
+      ("How many subscribers do you need to get paid on YouTube?", "For the YouTube Partner Program, 1,000 subscribers plus either 4,000 qualified watch hours in the last 12 months or 10 million qualified Shorts views in the last 90 days, followed by a policy review.")]),
 
 "/blog/get-us-viewers-on-youtube.html": dict(
  modified="2026-12-24", date_label="24 Dec 2026",
