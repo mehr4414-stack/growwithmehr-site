@@ -35,6 +35,16 @@ ORGANIC_ABOUT = """<h2>What organic YouTube promotion includes</h2>
 <p>This is not a views or subscribers package, and nobody can honestly guarantee organic numbers. It never uses bots, view exchanges, sub-for-sub groups or hidden auto-playing players: YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a> bans views from people who didn’t choose to watch, even when someone you hired used those methods. Read <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> for how to tell real promotion from fake.</p>"""
 
 
+PODCAST_ABOUT = """<h2>What YouTube podcast promotion includes</h2>
+<p>YouTube podcast promotion, as I run it, means one of your episodes is shown as a labelled ad through Google Ads to people interested in the episode’s topic. You send the link; I review the episode and who it is for, research matching interests and topics, set the language and placements, launch the campaign, refine the targeting while it runs and send you a summary at the end. The ad budget is included in the package price, and the views show up in YouTube Analytics as advertising traffic.</p>
+<h2>Get the podcast set up first</h2>
+<p>Promotion works best when a new listener can find the rest of your show. On YouTube, a podcast show is a playlist and its episodes are the videos in it. YouTube’s help page on <a href="https://support.google.com/youtube/answer/12751636" rel="noopener">creating a podcast in YouTube Studio</a> explains how to set a playlist as a podcast, which can make it eligible for features such as podcast badges and YouTube Music. Its <a href="https://support.google.com/youtube/answer/12950577" rel="noopener">podcast discovery tips</a> advise keeping only full-length episodes in that podcast, in viewing order, with clips and other shows left out, and titling each episode with its episode name. My guide to <a href="/blog/grow-video-podcast-on-youtube.html">growing a video podcast on YouTube</a> covers titles, chapters and clips.</p>
+<h2>Who it suits and which episode to choose</h2>
+<p>It suits interview, business, true crime, faith, health and comedy shows that already publish full episodes on YouTube and want new listeners who care about the topic. Pick an episode that already holds viewers well, with a clear topic or a guest people search for, and a thumbnail that says what the episode is about. Promoting several episodes or a clip series at once? <a href="/services/promote-multiple-youtube-videos.html">Promote multiple YouTube videos</a> runs a campaign for each one. For a short clip, <a href="/services/youtube-shorts-promotion.html">YouTube Shorts promotion</a> fits better.</p>
+<h2>What it is not</h2>
+<p>This is not a views, subscribers or downloads package, and it is not organic traffic. Real ads are watched by people who choose to watch, so results depend on the episode and how listeners respond, and nobody can honestly guarantee numbers. Bought views break YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a>; read <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> to see the difference. The episode must be eligible for advertising and meet Google Ads, YouTube and Fiverr policies.</p>"""
+
+
 PAGES = {
  "youtube-ads": dict(page="youtube-video-promotion", cat="yt", vis="player", c=("#3A2A8C", "#B0263A"),
    title="YouTube Video Promotion with Real Google Ads | From $10",
@@ -71,9 +81,10 @@ PAGES = {
         ("Can I target one country?", "Yes. Message me on Fiverr before ordering and I’ll send a custom offer for your country.")],
    rel=["youtube-ads", "music", "multi"]),
  "podcast": dict(page="youtube-podcast-promotion", cat="yt", vis="podcast", c=("#1F5A8C", "#7C5CFF"),
-   title="YouTube Podcast Promotion with Google Ads | From $10",
-   h1="YouTube podcast promotion for your episodes",
-   desc="Promote a podcast episode on YouTube to listeners interested in your topic with Google Ads. Ad spend included, no bots. From $10.",
+   title="YouTube Podcast Promotion: Reach New Listeners | From $10",
+   h1="YouTube podcast promotion: put your episode in front of new listeners",
+   desc="YouTube podcast promotion with Google Ads: one episode shown as a labelled ad to people interested in its topic. Ad spend included, no bots or fake views. From $10.",
+   about=PODCAST_ABOUT,
    hook="Put your episode in front of people who care about its topic.",
    ticks=["Targeting by episode topic and audience interest", "Campaign monitored and refined", "Ad budget included", "Final campaign summary"],
    who=["Interviews", "Business", "True crime", "Faith", "Health", "Comedy"],

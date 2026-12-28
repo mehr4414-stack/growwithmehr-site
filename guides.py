@@ -105,7 +105,7 @@ GUIDES = [
 <h2>Guests bring audiences</h2>
 <p>Send guests their clips and ask them to share. Their audience already trusts them.</p>
 <h2>Promote your best episodes</h2>
-<p>Look at which episodes hold viewers longest and promote those first, targeted by the episode’s topic and audience interests. Related: <a href="/blog/youtube-promote-vs-google-ads.html">YouTube Promote vs Google Ads</a>.</p>''',
+<p>Look at which episodes hold viewers longest and promote those first, targeted by the episode’s topic and audience interests; <a href="/services/youtube-podcast-promotion.html">YouTube podcast promotion with topic-targeted Google Ads</a> does this for one episode. Related: <a href="/blog/youtube-promote-vs-google-ads.html">YouTube Promote vs Google Ads</a>.</p>''',
    faq=[("Should I post full episodes or clips?", "Both. Full episodes build loyal listeners; clips and Shorts bring new ones."),
         ("Which episodes should I promote?", "The ones that already keep viewers watching longest.")],
    cta=("Promote your best episode", "Targeted Google Ads by episode topic, from $10.", "promote-your-youtube-podcast-videos-to-relevant-audiences", "See podcast promotion on Fiverr")),
@@ -419,7 +419,8 @@ for _g in GUIDES:
         _g["date_label"] = _EX1[_g["path"]].get("date_label", "3 Dec 2026")
 
 # Pages updated directly in this file (not via expand1): set their modified date here
-_MOD = {"/blog/organic-youtube-promotion-what-works.html": ("2026-12-26", "26 Dec 2026")}
+_MOD = {"/blog/organic-youtube-promotion-what-works.html": ("2026-12-26", "26 Dec 2026"),
+        "/blog/grow-video-podcast-on-youtube.html": ("2026-12-28", "28 Dec 2026")}
 for _g in GUIDES:
     if _g["path"] in _MOD:
         _g["modified"], _g["date_label"] = _MOD[_g["path"]]
