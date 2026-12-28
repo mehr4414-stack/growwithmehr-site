@@ -122,7 +122,7 @@ GUIDES = [
 <h2>Staggered or all at once?</h2>
 <ul><li><b>Staggered</b> (one a week) gives each video its own moment and gives you reasons to post.</li><li><b>All at once</b> suits binge-able series and album visualisers.</li></ul>
 <h2>Different targeting for each video</h2>
-<p>A ballad and a club track don’t have the same audience; neither do a beginner tutorial and an advanced one. Give each video its own interests and topics instead of one broad campaign.</p>
+<p>A ballad and a club track don’t have the same audience; neither do a beginner tutorial and an advanced one. Give each video its own interests and topics instead of one broad campaign. If you want this handled for you, <a href="/services/promote-multiple-youtube-videos.html">promote multiple YouTube videos at once</a> with a separate campaign per video.</p>
 <h2>Follow the data</h2>
 <p>After a few days, compare watch time and engagement across videos and shift budget to the ones that keep viewers watching.</p>
 <h2>Link everything together</h2>
@@ -420,7 +420,8 @@ for _g in GUIDES:
 
 # Pages updated directly in this file (not via expand1): set their modified date here
 _MOD = {"/blog/organic-youtube-promotion-what-works.html": ("2026-12-26", "26 Dec 2026"),
-        "/blog/grow-video-podcast-on-youtube.html": ("2026-12-28", "28 Dec 2026")}
+        "/blog/grow-video-podcast-on-youtube.html": ("2026-12-28", "28 Dec 2026"),
+        "/blog/promote-album-or-video-series-youtube.html": ("2026-12-28", "28 Dec 2026")}
 for _g in GUIDES:
     if _g["path"] in _MOD:
         _g["modified"], _g["date_label"] = _MOD[_g["path"]]

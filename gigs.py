@@ -45,6 +45,16 @@ PODCAST_ABOUT = """<h2>What YouTube podcast promotion includes</h2>
 <p>This is not a views, subscribers or downloads package, and it is not organic traffic. Real ads are watched by people who choose to watch, so results depend on the episode and how listeners respond, and nobody can honestly guarantee numbers. Bought views break YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a>; read <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> to see the difference. The episode must be eligible for advertising and meet Google Ads, YouTube and Fiverr policies.</p>"""
 
 
+MULTI_ABOUT = """<h2>What multi-video YouTube promotion includes</h2>
+<p>Promoting multiple YouTube videos in one order means each of your 2, 3 or 5 videos gets its own Google Ads campaign, shown as a labelled ad to people interested in that video’s topic. You send the links; I research the content and audience, set up promotion for each video with its own interests, topics, audience signals and placements, monitor and adjust the settings while it runs, and send one performance summary for all of them at the end. The ad budget is included in the package price, and each video’s ad views show up in YouTube Analytics as advertising traffic.</p>
+<h2>Why each video gets its own targeting</h2>
+<p>Videos in the same release rarely share one audience: a ballad and a club track, or a beginner tutorial and an advanced one, appeal to different people. Separate targeting per video lets each one reach the viewers it suits, and it lets you compare them fairly afterwards. Move your own effort, and any future budget, towards the videos viewers actually finish. My guide to <a href="/blog/promote-album-or-video-series-youtube.html">promoting an album, EP or video series</a> explains how to order the releases and read the results.</p>
+<h2>Who it suits</h2>
+<p>It suits artists releasing an album or EP, channels launching a series or course, and creators who want to test several uploads side by side before backing one. Put the videos in one playlist first, in the order you want people to watch, so a viewer who finds one can find the rest; YouTube’s help page on <a href="https://support.google.com/youtube/answer/10232933" rel="noopener">managing playlists in YouTube Studio</a> covers creating and ordering one. End screens pointing to the next video help too; see <a href="/blog/youtube-chapters-end-screens-after-ads.html">chapters, end screens and cards</a>. For a single song, <a href="/services/music-video-promotion.html">YouTube music promotion</a> is simpler.</p>
+<h2>What it is not</h2>
+<p>This is paid advertising, not organic promotion, and it is not a views or subscribers package. Results depend on each video, its thumbnail and how viewers respond, so nobody can honestly guarantee views, subscribers, watch time or monetization. No bots, click farms or view exchanges are used: those break YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a>. Have more than 5 videos? Message me on Fiverr for a custom offer.</p>"""
+
+
 PAGES = {
  "youtube-ads": dict(page="youtube-video-promotion", cat="yt", vis="player", c=("#3A2A8C", "#B0263A"),
    title="YouTube Video Promotion with Real Google Ads | From $10",
@@ -93,9 +103,10 @@ PAGES = {
         ("Do you guarantee subscribers?", "No. Results depend on the episode and audience response.")],
    rel=["youtube-ads", "multi", "shorts"]),
  "multi": dict(page="promote-multiple-youtube-videos", cat="yt", vis="thumbs", c=("#8C3A1F", "#3A2A8C"),
-   title="Promote Multiple YouTube Videos With Google Ads (2, 3 or 5)",
-   h1="Promote 2, 3 or 5 YouTube videos in one order",
-   desc="One order, a Google Ads campaign for each of your videos. Worldwide targeting, ad spend included, no bots. From $30 for 2 videos.",
+   title="Promote Multiple YouTube Videos at Once | From $30",
+   h1="Promote multiple YouTube videos at once: 2, 3 or 5 in one order",
+   desc="Promote an album, EP or series: each of your 2, 3 or 5 YouTube videos gets its own Google Ads campaign and targeting. Ad spend included, no bots. From $30.",
+   about=MULTI_ABOUT,
    hook="Several videos, one order, a campaign tuned for each one.",
    ticks=["Separate campaign for every video", "Interests, topics and placements per video", "Ad budget included", "One performance summary for all"],
    who=["Albums & EPs", "Series", "Courses", "Channel launches"],
