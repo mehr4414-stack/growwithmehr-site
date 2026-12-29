@@ -13,6 +13,16 @@ MUSIC_ABOUT = """<h2>What YouTube music promotion includes</h2>
 <p>This is not a views package. Real ads are watched by people who choose to watch, so the numbers depend on your song, video and thumbnail, and nobody can honestly guarantee streams or subscribers. Bought views break YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a>; read <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> to see the difference.</p>"""
 
 
+TIKTOK_ABOUT = """<h2>What TikTok ads setup and management includes</h2>
+<p>This service is for businesses and creators who want to advertise on TikTok but don’t want to learn TikTok Ads Manager first. I build the campaign in your own Ads Manager account, so you keep the account, the data and full control of the money. TikTok organises every account in three levels, as its <a href="https://ads.tiktok.com/help/article/tiktok-ads-structure?lang=en" rel="noopener">guide to TikTok ads structure</a> explains: the campaign holds your objective and an overall budget; the ad group holds placements, audience, budget, schedule, optimisation goal and bid; and the ad holds the video, the text and the call-to-action button. I set up all three around the one result you actually want, such as video views, followers, website visits or leads, then monitor the campaign and report what it did.</p>
+<h2>Spark Ads: boosting posts you already have</h2>
+<p>Where it fits, I use Spark Ads. TikTok describes them as a native format that uses organic TikTok posts in your advertising, either posts from your own account or another creator’s posts with their authorization. According to TikTok’s <a href="https://ads.tiktok.com/help/article/spark-ads" rel="noopener">Spark Ads help page</a>, the views, comments, shares, likes and follows gained while the post is boosted are attributed to the original organic post. That is why boosting a post that is already doing well organically is often the simplest starting point.</p>
+<h2>Who it suits</h2>
+<p>It suits small businesses, online shops, apps, local services and creators who already make vertical videos and want them in front of a chosen audience. If you are starting from zero, read <a href="/blog/tiktok-ads-for-small-business.html">TikTok ads for small businesses: how to start</a> first; it covers objectives, native-looking creative and testing. If your main channel is YouTube, the same short vertical clips can work as Shorts: see <a href="/blog/how-to-promote-youtube-shorts-2026/">how to promote YouTube Shorts</a> or <a href="/services/youtube-shorts-promotion.html">YouTube Shorts promotion</a>.</p>
+<h2>What it is not</h2>
+<p>The gig price covers setup and management only. Your TikTok ad budget is paid separately through your own Ads account, and you decide how much to spend. Nobody can honestly promise a number of followers, views, leads or sales: results depend on your video, your offer, your audience and the competition. For website goals, conversion tracking has to work first; if a campaign brings clicks but no sales, the checks in <a href="/blog/facebook-instagram-ads-not-converting.html">why ads don’t convert</a> apply to TikTok too.</p>"""
+
+
 USA_ABOUT = """<h2>What USA YouTube promotion includes</h2>
 <p>USA YouTube promotion means your video is shown as a labelled ad through Google Ads, with the campaign’s location set to the United States, so the people who see it are viewers Google places in the US. You send the link; I check the video against ad policies, build the campaign around your topic and audience interests, set the placements and run it. The ad budget is included in the package price, and the views show up in YouTube Analytics as advertising traffic, where the Audience tab’s Top geographies lets you see your US share.</p>
 <h2>Who it suits</h2>
@@ -194,9 +204,10 @@ PAGES = {
         ("Which goals can you run?", "Leads, sales, website traffic, app installs, engagement and store visits.")],
    rel=["tiktok-ads", "fb-page", "tracking"]),
  "tiktok-ads": dict(page="tiktok-ads", cat="social", vis="phone", c=("#1F8C8C", "#E0304A"),
-   title="TikTok Ads Campaign Setup and Management | From $65",
-   h1="TikTok ads setup and management",
-   desc="Targeted TikTok ad campaigns for views, followers, traffic, leads or sales, with Spark Ads, testing and reporting. From $65, ad spend paid by you.",
+   title="TikTok Ads Setup and Management, Spark Ads | From $65",
+   h1="TikTok ads setup and management in your own Ads Manager",
+   desc="TikTok ads set up and managed in your own Ads Manager: objective, audience, ad groups, Spark Ads to boost organic posts, testing and reporting. From $65.",
+   about=TIKTOK_ABOUT,
    hook="Put your brand in the For You feed of the right audience.",
    ticks=["Audience and interest research", "Campaign, ad group and ad setup", "Spark Ads where needed", "Monitoring and reporting"],
    who=["Brands", "Ecommerce", "Apps", "Creators"],

@@ -176,6 +176,7 @@ TRANSLATE = "https://support.google.com/youtube/answer/4792576"
 
 ADVIEWS = "https://support.google.com/youtube/answer/2375431"
 REACH = "https://support.google.com/youtube/answer/9314355"
+ENGAGE = "https://support.google.com/youtube/answer/12220281"
 COUNTED = "https://support.google.com/youtube/answer/2991785"
 FORMATS = "https://support.google.com/google-ads/answer/2375464"
 PREMIERE = "https://support.google.com/youtube/answer/9080341"
@@ -839,12 +840,13 @@ ARTICLES = [
        ("When should I upload for UK viewers?", "Check the “When your viewers are on YouTube” report in YouTube Analytics. If you live outside the UK, schedule uploads for UK afternoon or evening, remembering the UK switches between GMT and BST.")],
   cta=("Want UK-targeted YouTube ads?", "Message me before ordering and I’ll set up a custom offer for United Kingdom targeting through Google Ads.", "do-targeted-countries-youtube-promotion", "Message me on Fiverr")),
  dict(path="/blog/youtube-promote-vs-google-ads.html", short="YouTube Promote vs Google Ads",
-  title="YouTube Ads vs Google Ads: Which Should You Use in 2026?",
+  title="YouTube Ads vs Google Ads: Promote or a Campaign? (2026)",
   h1="YouTube Promote vs Google Ads: which should you use?",
-  desc="YouTube ads vs Google Ads: YouTube’s Promote button or a Google Ads video campaign? Targeting, control, cost, what counts toward YPP, and which to pick.",
+  desc="YouTube ads vs Google Ads explained: when the Promote button is enough, when a Google Ads campaign is better (songs, US/UK-only viewers), and what each counts.",
   answer="<b>Short answer:</b> use YouTube Promote for a quick, simple boost of one video or Short with broad targeting. Use Google Ads when you need precise audiences, specific countries, detailed reporting or several campaigns at once. Both are real ads that YouTube allows; neither is the same as buying views.",
-  published="2026-12-02", modified="2026-12-02", date_label="2 Dec 2026",
-  body=f'''<h2>What YouTube Promote is</h2>
+  published="2026-12-02", modified="2026-12-29", date_label="29 Dec 2026",
+  body=f'''<p>“YouTube ads” and “Google Ads” are not two rival ad networks. Every ad on YouTube runs on Google’s ad system; the real choice is <b>where you build it</b>: inside YouTube with the Promote button, or in a Google Ads account. YouTube itself describes Promote as powered by Google Ads.</p>
+<h2>What YouTube Promote is</h2>
 <p><a href="{PROMOTE}" rel="noopener">Promote</a> is YouTube’s built-in tool for turning a video or Short into an ad. On desktop you start it from a video’s menu, the Promote button on the watch page, or the Promotions tab in YouTube Studio; on Android it’s in the video’s menu. You choose a goal (more subscribers, more views or more website clicks), set targeting by location, language, demographics and interests, then pick a budget and how long it runs. Promote shows estimates before you start and live results once it’s running.</p>
 <h2>What Google Ads gives you on top</h2>
 <p>Promote is a simplified version of the same ad system that powers Google Ads. YouTube’s own help page says that for advanced targeting and in-depth analytics you should build the campaign in Google Ads instead, and that promotions created in YouTube can only be managed in YouTube, not in Google Ads. In practice Google Ads lets you:</p>
@@ -869,10 +871,17 @@ ARTICLES = [
 <li><b>They don’t hurt organic reach.</b> YouTube says promotions don’t affect your channel’s or video’s organic performance.</li>
 <li><b>Your video still has to earn the watch.</b> A weak hook or thumbnail wastes budget on either platform.</li>
 </ul>
+<h2>Choosing countries: “show to viewers in these countries”</h2>
+<p>Both tools let you pick where viewers are. In Promote you choose the locations, languages, demographics and interests that matter to you, so you can limit a promotion to, say, the United States, the United Kingdom or Canada. Google Ads adds finer options: a whole country, an area within it or a radius around a place, plus the choice between people who are in a location and people who show interest in it. Google says <a href="{LOCTARGET}" rel="noopener">location targeting</a> uses signals such as settings, devices and behaviour and can’t be 100% accurate, so a few views from elsewhere are normal with either tool. Our guide to <a href="/blog/youtube-ads-location-targeting-us-uk-canada.html">location targeting for the US, UK and Canada</a> walks through the settings.</p>
+<h2>Promoting a song or music video</h2>
+<p>For one new single and a fan base that is still small, Promote is a fair first test: pick the music interests, a country or two and a short timeline, and see whether new viewers watch to the end. When you want to reach fans of specific similar artists, run a release-week plan across several videos, or split the budget by country, Google Ads is the better tool. See <a href="/blog/target-youtube-ads-fans-of-similar-artists.html">targeting fans of similar artists</a> and <a href="/blog/how-to-promote-music-video-youtube.html">how to promote a music video on YouTube</a>.</p>
+<h2>Where you see the results</h2>
+<p>A Promote campaign reports in the Promotions tab of YouTube Studio, with live results and follow-on views: the organic views people make after seeing the promoted video. A Google Ads campaign reports in Google Ads. With either one, YouTube Analytics shows the paid views under the “YouTube advertising” traffic source, as YouTube’s guide to <a href="{REACH}" rel="noopener">understanding your video reach</a> explains, so you can compare paid and organic side by side; see <a href="/blog/youtube-ad-views-in-analytics.html">what advertising views mean in Analytics</a>.</p>
 <h2>Which should you pick?</h2>
 <p>Pick <b>Promote</b> if you want to test whether a video resonates with new people and you’re fine with broad targeting. Pick <b>Google Ads</b> if you need US-only or UK-only viewers, fans of a specific genre, website sales or leads, or you’re promoting several videos at once. If you don’t want to learn Google Ads, a specialist can run it for you: see <a href="/services/youtube-video-promotion.html">YouTube video promotion</a> (ad spend included) or <a href="/services/google-ads-for-youtube.html">Google Ads setup on your own account</a>. Related: <a href="/blog/youtube-promotion-cost.html">what promotion costs</a> and <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a></p>''',
   faq=[("Is YouTube Promote the same as Google Ads?", "Promote is a simplified ad tool inside YouTube that runs on the same ad system. Google Ads gives more targeting, control and reporting, and promotions made in YouTube can only be managed in YouTube."),
        ("Do subscribers from YouTube Promote count for monetization?", "No. YouTube says watch hours and subscribers from promotions don’t count toward YouTube Partner Program eligibility."),
+       ("Is there a difference between YouTube ads and Google Ads?", "YouTube ads run on Google’s ad system either way. The difference is the tool: Promote inside YouTube is quick and simple, while a Google Ads account gives finer targeting, several campaigns and deeper reporting."),
        ("Can I use YouTube Promote on iPhone?", "YouTube’s help page lists Promote on desktop and Android. If you’re on iPhone, use YouTube Studio on a computer.")],
   cta=("Want Google Ads done for you?", "Targeted YouTube ads to the right viewers, ad spend included, from $10.", "do-top-youtube-channel-promotion", "See video promotion on Fiverr")),
  dict(path="/blog/is-youtube-promotion-safe.html", short="Is YouTube promotion safe?",
@@ -1023,11 +1032,11 @@ ARTICLES = [
   cta=("Give your best video a push", "Labelled Google Ads to the right audience, ad spend included.", "do-top-youtube-channel-promotion", "See video promotion on Fiverr")),
 
  dict(path="/blog/how-to-promote-youtube-shorts-2026/", short="Promote YouTube Shorts in 2026",
-  title="How to Promote YouTube Shorts in 2026 (Safe, Real Growth)",
-  h1="How to promote YouTube Shorts in 2026",
-  desc="How to promote YouTube Shorts in 2026: hooks, loops, linking Shorts to long videos, consistent posting, real Shorts ads and the metrics that matter.",
-  answer="<b>Short answer:</b> win the first second, make the Short satisfying to rewatch, link it to a related long video, post consistently, and add real Shorts ads when a Short is already holding viewers. Skip anything that sells views.",
-  published="2026-06-15", modified="2026-12-10", date_label="10 Dec 2026",
+  title="How to Promote YouTube Shorts in 2026 (and Boost a Short)",
+  h1="How to promote YouTube Shorts in 2026: organic steps and how to boost a Short",
+  desc="How to promote YouTube Shorts: hooks, search titles, related videos, the Shorts metrics to watch, and how to boost a Short with YouTube’s Promote button.",
+  answer="<b>Short answer:</b> win the first second, make the Short satisfying to rewatch, link it to a related long video and post consistently. Then check “Stayed to watch” in YouTube Studio, and boost the Short that holds viewers best with the Promote button (desktop or Android) or a Google Ads campaign. Skip anything that sells views.",
+  published="2026-06-15", modified="2026-12-29", date_label="29 Dec 2026",
   body=f'''<h2>What counts as a Short in 2026</h2>
 <p>A Short is a vertical or square video up to three minutes long. YouTube’s help page on <a href="{SHORTS3}" rel="noopener">three-minute Shorts</a> explains which uploads are treated as Shorts and which music you can use in longer ones. Shorts are shown in the Shorts feed, on your channel’s Shorts tab and in search results, so one good Short can keep finding viewers for months.</p>
 <h2>1. Win the first second</h2>
@@ -1046,9 +1055,12 @@ ARTICLES = [
 <h2>7. Reply to comments and join conversations</h2>
 <p>Answering comments, including with a reply Short where it fits, gives viewers a reason to come back and shows new viewers the channel is active.</p>
 <h2>8. Watch the Shorts numbers</h2>
-<p>In YouTube Studio, check how many people chose to keep watching rather than swiping away, and where retention drops. Compare Shorts against each other and rework the hooks on ones that lose people early. Also watch subscribers gained and clicks on the related video.</p>
-<h2>9. Add real Shorts ads</h2>
-<p>YouTube’s <a href="{PROMOTE}" rel="noopener">Promote</a> tool and Google Ads can both run your Short as a labelled ad to the interests and countries you choose, such as the US, UK or Canada. Put budget behind Shorts that already hold attention organically, because ads amplify what a Short already does. See the <a href="/blog/youtube-shorts-promotion-guide.html">guide to how Shorts ads work</a> and <a href="/blog/youtube-promotion-cost.html">what YouTube promotion costs</a>.</p>
+<p>YouTube Studio has metrics made for Shorts. Its help page on <a href="{ENGAGE}" rel="noopener">content reach and engagement</a> defines <b>Stayed to watch</b> as the percentage of times viewers stayed to watch past the initial seconds of a Short, and <b>Engaged views</b> as how many times they did so, not counting loops. The Shorts tab also shows how viewers find your Shorts: the Shorts feed, YouTube search, channel pages, browse features, external sources and others. In the traffic-source report described in <a href="{REACH}" rel="noopener">understand your video reach</a>, “Shorts” is traffic from the vertical Shorts player and “Sound pages” is traffic from the shared-audio page, which matters for music.</p>
+<ul><li><b>Low “Stayed to watch”:</b> the hook is the problem. Rework the first second before you change anything else.</li><li><b>Good retention but few views:</b> keep posting in that style and give the Short time; this is the one worth boosting.</li><li><b>Views but few subscribers:</b> add a related video and make the series obvious; see the link in the section below.</li></ul>
+<h2>9. How to boost a Short with the Promote button</h2>
+<p>If you’ve seen “Promote” next to a Short and wondered what it does: YouTube’s <a href="{PROMOTE}" rel="noopener">Promote</a> tool turns your video or Short into a labelled ad, powered by Google Ads. According to YouTube’s help page you can start it on a computer from the three-dot menu of any of your videos, the Promote button on the watch page, or the Promotions tab under Content in YouTube Studio; on Android, from the video’s three-dot menu. The help page doesn’t list iPhone, so use a computer if you’re on iOS.</p>
+<ol><li>Pick the Short that already has the best “Stayed to watch”.</li><li>Choose the goal: engagement and subscriptions, more views, or website clicks.</li><li>Choose who should see it: locations (for example the US, UK or Canada), languages, demographics and interests.</li><li>Give it a budget and a timeline; Promote then estimates engagements, views and impressions before you start.</li><li>Watch the live results in the Promotions tab, including follow-on views: organic views people make after seeing the promoted video.</li></ol>
+<p>Three rules from the same help page are worth knowing: promotions don’t affect your channel’s or video’s organic performance; watch hours and subscribers gained through ad campaigns don’t count toward YouTube Partner Program thresholds; and promotions created in YouTube can only be managed in YouTube, not in Google Ads. If you need finer targeting or several campaigns, use Google Ads instead; <a href="/blog/youtube-promote-vs-google-ads.html">YouTube Promote vs Google Ads</a> compares the two, and the <a href="/blog/youtube-shorts-promotion-guide.html">organic vs paid Shorts guide</a> explains when paying makes sense. Costs are covered in <a href="/blog/youtube-promotion-cost.html">what YouTube promotion costs</a>.</p>
 <h2>What to avoid</h2>
 <p>Never buy views, use view exchanges or bots. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans them, and they can be removed. If a Short gets views but few subscribers, read <a href="/blog/shorts-views-but-no-subscribers.html">why Shorts views don’t turn into subscribers</a>.</p>
 <h2>A simple weekly Shorts routine</h2>
@@ -1056,6 +1068,7 @@ ARTICLES = [
   faq=[("What is the best way to promote YouTube Shorts?", "Combine a strong first-second hook, search-friendly titles, a related video link to your long content and a steady posting rhythm. Then add real Shorts ads behind the Shorts that already hold viewers."),
        ("How long can a YouTube Short be in 2026?", "Up to three minutes, in a vertical or square format."),
        ("Can you advertise YouTube Shorts?", "Yes. Shorts can run as ads through YouTube’s Promote tool or Google Ads, shown to viewers with a Sponsored label."),
+       ("What does “Promote” on a YouTube Short do?", "It turns the Short into a labelled ad. You pick a goal, the locations, languages and interests of the viewers you want, and a budget and timeline. YouTube says it doesn’t affect organic performance, and subscribers from it don’t count toward YPP."),
        ("How often should I post Shorts?", "As often as you can keep quality up. Consistency matters more than any specific number.")],
   cta=("Promote your Short", "Shorts ads through Google Ads, ad spend included, from $10.", "do-youtube-shorts-video-promotion", "See Shorts promotion on Fiverr")),
 

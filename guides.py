@@ -315,7 +315,7 @@ GUIDES = [
 <h2>Test before scaling</h2>
 <p>Run 3–5 creatives with different hooks, keep the winners, refresh regularly. Creative is usually the biggest lever on TikTok.</p>
 <h2>Budget</h2>
-<p>Start with an amount you can let run for a week, then scale what works. Related: <a href="/blog/facebook-instagram-ads-not-converting.html">why Meta ads don’t convert</a>.</p>''',
+<p>Start with an amount you can let run for a week, then scale what works. If you’d rather not build it yourself, see <a href="/services/tiktok-ads.html">TikTok ads setup and management in your own Ads Manager</a>. Related: <a href="/blog/facebook-instagram-ads-not-converting.html">why Meta ads don’t convert</a>.</p>''',
    faq=[("What are TikTok Spark Ads?", "Ads that promote an existing organic TikTok post, yours or a creator’s with permission."),
         ("Do I need the TikTok Pixel?", "For website goals like leads or sales, yes, so TikTok can measure and optimise.")],
    cta=("Get your TikTok ads set up", "Targeted TikTok campaigns with testing and reporting, from $65.", "set-up-and-manage-targeted-tiktok-ads-campaigns", "See TikTok ads on Fiverr")),
