@@ -11,7 +11,7 @@ SEO_TITLES = {
  "/blog/retarget-youtube-viewers-google-ads.html": "Retarget YouTube Viewers With Google Ads (Data Segments)",
  "/blog/youtube-ads-budget-release-week.html": "YouTube Ads Budget for a Release Week: Daily vs Total",
  "/blog/youtube-ads-location-targeting-us-uk-canada.html": "YouTube Ads Location Targeting: US, UK and Canada",
- "/blog/youtube-video-ad-disapproved-or-limited.html": "YouTube Video Ad Disapproved or Limited? How to Fix It",
+ "/blog/youtube-video-ad-disapproved-or-limited.html": "YouTube Ad or Promotion Limited? What It Means and Fixes",
  "/blog/youtube-chapters-end-screens-after-ads.html": "YouTube Chapters, End Screens and Cards After Ads",
  "/blog/youtube-video-title-for-search.html": "How to Write a YouTube Title for Search (2026)",
  "/blog/target-youtube-ads-fans-of-similar-artists.html": "Target YouTube Ads at Fans of Similar Artists",

@@ -338,7 +338,8 @@ GUIDES = [
 <h2>Content before ads</h2>
 <p>Post a few useful updates and pin your best one, so new visitors see an active business.</p>
 <h2>Link it to your other channels</h2>
-<p>Connect Instagram and add the page link to your website and Google Business Profile. Ready to advertise? See <a href="/blog/facebook-instagram-ads-not-converting.html">Meta ads: 9 things to check</a>.</p>''',
+<p>Connect Instagram and add the page link to your website and Google Business Profile. Ready to advertise? See <a href="/blog/facebook-instagram-ads-not-converting.html">Meta ads: 9 things to check</a>.</p>
+<p>Prefer to have it done for you? My <a href="/services/facebook-business-page-setup.html">Facebook business page setup and optimization service</a> covers every item on this checklist, following the steps in Meta’s <a href="https://www.facebook.com/help/104002523024878" rel="noopener">Create a Facebook Page</a> help article.</p>''',
    faq=[("Should I use a personal profile for my business?", "No. A business Page is built for businesses and is required for running ads."),
         ("What should my Facebook cover photo show?", "What you do or your current offer, with key text away from the edges.")],
    cta=("Get a professional page set up", "Complete, optimised Facebook business page, from $55.", "create-a-professional-facebook-business-page", "See page setup on Fiverr")),
@@ -419,7 +420,8 @@ for _g in GUIDES:
         _g["date_label"] = _EX1[_g["path"]].get("date_label", "3 Dec 2026")
 
 # Pages updated directly in this file (not via expand1): set their modified date here
-_MOD = {"/blog/organic-youtube-promotion-what-works.html": ("2026-12-26", "26 Dec 2026"),
+_MOD = {"/blog/facebook-business-page-checklist.html": ("2026-12-29", "29 Dec 2026"),
+        "/blog/organic-youtube-promotion-what-works.html": ("2026-12-26", "26 Dec 2026"),
         "/blog/grow-video-podcast-on-youtube.html": ("2026-12-28", "28 Dec 2026"),
         "/blog/promote-album-or-video-series-youtube.html": ("2026-12-28", "28 Dec 2026")}
 for _g in GUIDES:

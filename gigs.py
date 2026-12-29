@@ -55,6 +55,20 @@ PODCAST_ABOUT = """<h2>What YouTube podcast promotion includes</h2>
 <p>This is not a views, subscribers or downloads package, and it is not organic traffic. Real ads are watched by people who choose to watch, so results depend on the episode and how listeners respond, and nobody can honestly guarantee numbers. Bought views break YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a>; read <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> to see the difference. The episode must be eligible for advertising and meet Google Ads, YouTube and Fiverr policies.</p>"""
 
 
+FB_ABOUT = """<h2>What Facebook business page setup includes</h2>
+<p>This service creates and configures a Facebook business Page for you so that it looks complete and trustworthy when a customer lands on it. Meta’s help page <a href="https://www.facebook.com/help/104002523024878" rel="noopener">Create a Facebook Page</a> describes the same building blocks I work through: the Page name and category, a short bio, contact information, location and hours, profile and cover photos, and the action button. Each package adds more:</p>
+<ul>
+<li><b>Basic page:</b> Page creation, buttons, settings and basic details, using profile and cover images you provide.</li>
+<li><b>Complete page:</b> everything in Basic plus full business details and optimisation of the Page’s information.</li>
+<li><b>Full branding:</b> the Complete page plus a cover slider, social tabs, advanced settings, a shop and automated responses.</li>
+</ul>
+<h2>Who it suits</h2>
+<p>It suits new businesses that need a Page before they launch or advertise, local shops, restaurants and service businesses that want customers to find their hours, location and booking or contact button quickly. Meta notes that a Page is different from a personal profile with professional mode and from a Group, so if you have been running the business from a personal profile, a Page is the right place to move it.</p>
+<h2>When to use it</h2>
+<p>Use it before you run Facebook or Instagram ads, because ads send people to your Page and an unfinished Page wastes those visits. It is also worth doing when you launch a new brand or start selling online. Have an existing Page that needs work? Message me on Fiverr first so I can check what it needs. For a do-it-yourself version, my <a href="/blog/facebook-business-page-checklist.html">Facebook business page setup checklist</a> lists what a trustworthy Page needs.</p>
+<h2>What it is not</h2>
+<p>This is setup and optimisation of your Page, not an advertising campaign and not a follower package: it does not include ad spend, and I don’t sell followers, likes or reviews. Growth after setup depends on what you post and how customers respond. If you also want paid reach, see <a href="/services/facebook-instagram-ads.html">Facebook and Instagram ads</a>, and if ads are already running without results, read <a href="/blog/facebook-instagram-ads-not-converting.html">why Facebook and Instagram ads don’t convert</a>.</p>"""
+
 MULTI_ABOUT = """<h2>What multi-video YouTube promotion includes</h2>
 <p>Promoting multiple YouTube videos in one order means each of your 2, 3 or 5 videos gets its own Google Ads campaign, shown as a labelled ad to people interested in that video’s topic. You send the links; I research the content and audience, set up promotion for each video with its own interests, topics, audience signals and placements, monitor and adjust the settings while it runs, and send one performance summary for all of them at the end. The ad budget is included in the package price, and each video’s ad views show up in YouTube Analytics as advertising traffic.</p>
 <h2>Why each video gets its own targeting</h2>
@@ -216,15 +230,16 @@ PAGES = {
         ("Do you guarantee followers?", "No. Results depend on your content, offer and budget.")],
    rel=["meta-ads", "fb-page", "shorts"]),
  "fb-page": dict(page="facebook-business-page-setup", cat="social", vis="page", c=("#1F4F8C", "#5B3BE0"),
-   title="Professional Facebook Business Page Setup | From $55",
-   h1="Professional Facebook business page setup",
-   desc="A complete, optimised Facebook business page: buttons, settings, business details and, on the full package, shop, tabs and automated replies. From $55.",
+   title="Facebook Business Page Setup and Optimization | From $55",
+   h1="Facebook business page setup and optimization, done for you",
+   desc="Get a Facebook business Page created and optimized: name, category, contact details, hours, photos, action button and settings; shop, tabs and auto-replies on Full Branding. From $55.",
    hook="A business page that looks trustworthy the moment someone lands on it.",
    ticks=["Page created and configured", "Buttons and business details", "Optimised for search", "Shop, tabs and auto-replies on Full Branding"],
    who=["New businesses", "Shops", "Restaurants", "Services"],
    faq=[("Do I need to provide images?", "Yes, profile and cover images are provided by you on the Basic package."),
         ("Can you add a shop?", "Yes, on the Full Branding package."),
         ("Can you run ads too?", "Yes, see Facebook and Instagram ads.")],
+   about=FB_ABOUT,
    rel=["meta-ads", "tiktok-ads", "seo-audit"]),
  "seo-audit": dict(page="seo-audit", cat="seo", vis="serp", c=("#1F6B3A", "#1F3A8C"),
    title="SEO and AI Search Visibility Audit | $295",
