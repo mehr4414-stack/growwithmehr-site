@@ -609,8 +609,13 @@ def misc():
     write("/404.html", head("Page not found | Grow With Mehr", "This page doesn't exist.", "/404.html", []) + header("") + body + footer())
     urls = [("/", "1.0"), ("/services.html", "0.9")] + [(gp(k), "0.9") for k in ORDER] + \
            [("/results.html", "0.6"), ("/about.html", "0.5"), ("/faq.html", "0.6"), ("/blog/", "0.6")] + [(a["path"], "0.7") for a in ARTICLES]
+    # real last-changed dates; pages without a known date get no lastmod
+    amod = {a["path"]: a["modified"] for a in ARTICLES}
+    amod["/blog/"] = max(amod.values())
+    amod.update({gp(k): PAGES[k].get("modified", "2026-12-18") for k in ORDER})
+    lm = lambda u: f"<lastmod>{amod[u]}</lastmod>" if u in amod else ""
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-        f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n" for u, p in urls) + "</urlset>\n"
+        f"  <url><loc>{SITE}{u}</loc>{lm(u)}<priority>{p}</priority></url>\n" for u, p in urls) + "</urlset>\n"
     write("/sitemap.xml", sm)
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     write("/.htaccess", HTACCESS)

@@ -928,6 +928,7 @@ ARTICLES = [
 <h2>Does promoting YouTube videos work?</h2>
 <p>It works when the video is ready for new viewers: a clear title, a thumbnail worth clicking and an opening that holds attention. Promotion then speeds up discovery among people who are likely to care. It works poorly on a video people skip organically, because ads amplify what a video already does. Before paying, read <a href="/blog/youtube-thumbnail-and-hook-before-ads.html">fix your thumbnail and hook before paying for ads</a>, and compare options in <a href="/blog/youtube-ads-vs-organic-promotion.html">YouTube ads vs organic promotion</a>.</p>
 <h2>Six checks before you pay anyone</h2>
+<p>For a longer version with the types of provider compared and the questions to ask, see <a href="/blog/how-to-choose-youtube-promotion-service.html">how to choose a legit YouTube promotion service</a>.</p>
 <ol>
 <li><b>The method is named.</b> A safe provider says “Google Ads” or “YouTube Promote”. Vague phrases like “our network” or “partner sites” are a warning sign.</li>
 <li><b>No exact guarantees.</b> Ads deliver impressions; how many people watch depends on your video. Promising an exact number of views or subscribers usually means artificial traffic.</li>

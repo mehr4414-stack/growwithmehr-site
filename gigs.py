@@ -95,11 +95,28 @@ MULTI_ABOUT = """<h2>What multi-video YouTube promotion includes</h2>
 <p>This is paid advertising, not organic promotion, and it is not a views or subscribers package. Results depend on each video, its thumbnail and how viewers respond, so nobody can honestly guarantee views, subscribers, watch time or monetization. No bots, click farms or view exchanges are used: those break YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a>. Have more than 5 videos? Message me on Fiverr for a custom offer.</p>"""
 
 
+VIDEO_ABOUT = """<h2>What my YouTube promotion service includes</h2>
+<p>You send one video link. I check the video against Google’s ad policies, build a Google Ads video campaign around your topic and the interests of your ideal viewer, and run it as a labelled ad on YouTube. The ad budget is already in the package price, so there is nothing else to pay. While it runs, you can watch the views arrive in YouTube Analytics under the YouTube advertising traffic source, and you get a summary when the campaign ends.</p>
+<h2>Promoting a video or a whole channel</h2>
+<p>YouTube ads promote one video at a time, so to promote a YouTube channel you promote the video that best shows what the channel is about. Pick one that already turns viewers into subscribers: in YouTube Analytics, compare subscribers gained per video. Then make the next step easy with an end screen, a playlist and a clear channel page. Want several videos promoted at once? See <a href="/services/promote-multiple-youtube-videos.html">multi-video promotion</a>.</p>
+<h2>Which service fits you</h2>
+<ul>
+<li><b>Any niche, viewers worldwide:</b> this page, from $10.</li>
+<li><b>Songs and music videos:</b> <a href="/services/music-video-promotion.html">YouTube music promotion</a>, aimed at music fans.</li>
+<li><b>Vertical clips:</b> <a href="/services/youtube-shorts-promotion.html">YouTube Shorts promotion</a>.</li>
+<li><b>Only viewers in the United States:</b> <a href="/services/usa-youtube-promotion.html">USA YouTube promotion</a>.</li>
+<li><b>Ads in your own account, with full control:</b> <a href="/services/google-ads-for-youtube.html">Google Ads setup for YouTube</a>.</li>
+</ul>
+<h2>What it is not</h2>
+<p>This is advertising, not a views or subscribers package. The package describes the audience your ad is shown to; people decide for themselves whether to watch, like or subscribe, so nobody can honestly guarantee those numbers. Bots, view exchanges and bought subscribers break YouTube’s <a href="https://support.google.com/youtube/answer/3399767" rel="noopener">fake engagement policy</a>, and I don’t use them. Comparing providers? Read <a href="/blog/how-to-choose-youtube-promotion-service.html">how to choose a YouTube promotion service</a> first, and check <a href="/blog/youtube-promotion-cost.html">what YouTube promotion costs</a>.</p>"""
+
+
 PAGES = {
- "youtube-ads": dict(page="youtube-video-promotion", cat="yt", vis="player", c=("#3A2A8C", "#B0263A"),
-   title="YouTube Video Promotion with Real Google Ads | From $10",
-   h1="YouTube video promotion with real Google Ads",
-   desc="Get your YouTube video seen by real viewers in your niche with Google Ads. Ad spend included, no bots, Fiverr Pro seller rated 4.9 from 4,845 reviews. From $10.",
+ "youtube-ads": dict(page="youtube-video-promotion", modified="2026-12-30", cat="yt", vis="player", c=("#3A2A8C", "#B0263A"),
+   title="YouTube Promotion Services With Real Ads | From $10",
+   h1="YouTube promotion services with real Google Ads",
+   desc="Promote your YouTube video or channel to real viewers with Google Ads. Ad budget included, no bots. Fiverr Pro, 4.9 stars from 4,860 reviews. From $10.",
+   about=VIDEO_ABOUT,
    hook="Send a link. Your video runs as a labelled ad to people who actually like your kind of content.",
    ticks=["Google Ads campaign built around your niche", "Ad budget included in the price", "Views show up as advertising traffic in your Analytics", "No bots, view exchanges or click farms"],
    who=["Music", "Vlogs", "Gaming", "Tutorials", "Podcasts", "Business"],
@@ -107,7 +124,7 @@ PAGES = {
         ("Will this hurt my channel?", "No. These are normal YouTube ads through Google Ads, which YouTube fully supports. What hurts channels is fake views from bots, which I never use."),
         ("Can I promote a video that isn’t mine?", "No. You need to own the video or have permission, and it must meet YouTube and Google Ads policies.")],
    rel=["music", "shorts", "niche-targeted"]),
- "music": dict(page="music-video-promotion", cat="yt", vis="music", c=("#5B1F8C", "#E0304A"),
+ "music": dict(page="music-video-promotion", modified="2026-12-25", cat="yt", vis="music", c=("#5B1F8C", "#E0304A"),
    title="YouTube Music Promotion for Artists | From $15",
    h1="YouTube music video promotion for artists",
    desc="YouTube music promotion for artists and labels: your music video shown as a real ad to fans of your genre. Ad spend included, no fake views. From $15.",
@@ -130,7 +147,7 @@ PAGES = {
         ("Which Short should I promote?", "One with a strong first second and good organic retention. Ads amplify what a Short already does."),
         ("Can I target one country?", "Yes. Message me on Fiverr before ordering and I’ll send a custom offer for your country.")],
    rel=["youtube-ads", "music", "multi"]),
- "podcast": dict(page="youtube-podcast-promotion", cat="yt", vis="podcast", c=("#1F5A8C", "#7C5CFF"),
+ "podcast": dict(page="youtube-podcast-promotion", modified="2026-12-28", cat="yt", vis="podcast", c=("#1F5A8C", "#7C5CFF"),
    title="YouTube Podcast Promotion: Reach New Listeners | From $10",
    h1="YouTube podcast promotion: put your episode in front of new listeners",
    desc="YouTube podcast promotion with Google Ads: one episode shown as a labelled ad to people interested in its topic. Ad spend included, no bots or fake views. From $10.",
@@ -142,7 +159,7 @@ PAGES = {
         ("Should I promote clips or full episodes?", "Both work. Clips are great for discovery; full episodes are better for building loyal listeners."),
         ("Do you guarantee subscribers?", "No. Results depend on the episode and audience response.")],
    rel=["youtube-ads", "multi", "shorts"]),
- "multi": dict(page="promote-multiple-youtube-videos", cat="yt", vis="thumbs", c=("#8C3A1F", "#3A2A8C"),
+ "multi": dict(page="promote-multiple-youtube-videos", modified="2026-12-28", cat="yt", vis="thumbs", c=("#8C3A1F", "#3A2A8C"),
    title="Promote Multiple YouTube Videos at Once | From $30",
    h1="Promote multiple YouTube videos at once: 2, 3 or 5 in one order",
    desc="Promote an album, EP or series: each of your 2, 3 or 5 YouTube videos gets its own Google Ads campaign and targeting. Ad spend included, no bots. From $30.",
@@ -154,7 +171,7 @@ PAGES = {
         ("Have more than 5 videos?", "Message me on Fiverr for a custom offer."),
         ("Is this organic promotion?", "No, it’s paid advertising through Google Ads, which is why it’s fast and targetable.")],
    rel=["youtube-ads", "music", "podcast"]),
- "niche-targeted": dict(page="usa-youtube-promotion", cat="yt", vis="target", c=("#1F3A8C", "#B0263A"),
+ "niche-targeted": dict(page="usa-youtube-promotion", modified="2026-12-26", cat="yt", vis="target", c=("#1F3A8C", "#B0263A"),
    title="USA YouTube Promotion: Reach US Viewers | From $125",
    h1="USA YouTube promotion: your video shown to US viewers",
    desc="USA YouTube promotion with Google Ads: your video runs as a labelled ad to viewers in the United States only. Ad spend included, no bots or fake views. From $125.",
@@ -166,7 +183,7 @@ PAGES = {
         ("Can you target the UK or Canada instead?", "Yes. Message me on Fiverr before ordering and I’ll send a custom offer for your country."),
         ("What content isn’t accepted?", "Drugs, gambling and explicit content aren’t accepted.")],
    rel=["youtube-ads", "music", "google-ads"]),
- "organic": dict(cg="playlist", page="organic-youtube-promotion", cat="yt", vis="serp", c=("#1F6B5A", "#3A2A8C"),
+ "organic": dict(cg="playlist", page="organic-youtube-promotion", modified="2026-12-27", cat="yt", vis="serp", c=("#1F6B5A", "#3A2A8C"),
    title="Organic YouTube Promotion Service, No Bots | From $20",
    h1="Organic YouTube video promotion",
    desc="Organic YouTube video promotion through niche playlists, related videos and website embeds. Real viewers who choose to watch, no bots or guaranteed numbers. From $20.",
@@ -189,7 +206,7 @@ PAGES = {
         ("Do I keep the account?", "Yes. Everything is built in your own Google Ads account, so you keep full control and history."),
         ("Why message before ordering?", "So I can check your goals and that your video is eligible for ads before you pay.")],
    rel=["search-ads", "tracking", "consulting"]),
- "search-ads": dict(page="google-search-ads", cat="gads", vis="serp", c=("#1F5A8C", "#1F8C6B"),
+ "search-ads": dict(page="google-search-ads", modified="2026-12-30", cat="gads", vis="serp", c=("#1F5A8C", "#1F8C6B"),
    title="Google Search Ads Setup and Management | From $105",
    h1="Google Search Ads (PPC) campaign setup and management",
    desc="Google Search Ads campaign setup in your own account: keyword research, match types, ad copy, negative keywords, bids and country targeting; 7 or 30 days of management on Standard and Premium. From $105, ad spend paid by you.",
@@ -234,7 +251,7 @@ PAGES = {
         ("Can you fix campaigns that aren’t working?", "Yes, I can optimise existing campaigns."),
         ("Which goals can you run?", "Leads, sales, website traffic, app installs, engagement and store visits.")],
    rel=["tiktok-ads", "fb-page", "tracking"]),
- "tiktok-ads": dict(page="tiktok-ads", cat="social", vis="phone", c=("#1F8C8C", "#E0304A"),
+ "tiktok-ads": dict(page="tiktok-ads", modified="2026-12-29", cat="social", vis="phone", c=("#1F8C8C", "#E0304A"),
    title="TikTok Ads Setup and Management, Spark Ads | From $65",
    h1="TikTok ads setup and management in your own Ads Manager",
    desc="TikTok ads set up and managed in your own Ads Manager: objective, audience, ad groups, Spark Ads to boost organic posts, testing and reporting. From $65.",
@@ -246,7 +263,7 @@ PAGES = {
         ("What goals can you run?", "Views, followers, profile visits, website traffic, leads and conversions."),
         ("Do you guarantee followers?", "No. Results depend on your content, offer and budget.")],
    rel=["meta-ads", "fb-page", "shorts"]),
- "fb-page": dict(page="facebook-business-page-setup", cat="social", vis="page", c=("#1F4F8C", "#5B3BE0"),
+ "fb-page": dict(page="facebook-business-page-setup", modified="2026-12-29", cat="social", vis="page", c=("#1F4F8C", "#5B3BE0"),
    title="Facebook Business Page Setup and Optimization | From $55",
    h1="Facebook business page setup and optimization, done for you",
    desc="Get a Facebook business Page created and optimized: name, category, contact details, hours, photos, action button and settings; shop, tabs and auto-replies on Full Branding. From $55.",
