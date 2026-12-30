@@ -10,7 +10,7 @@ ARTICLES = GUIDES + ARTICLES
 SEO_TITLES = {
  "/blog/retarget-youtube-viewers-google-ads.html": "Retarget YouTube Viewers With Google Ads (Data Segments)",
  "/blog/youtube-ads-budget-release-week.html": "YouTube Ads Budget for a Release Week: Daily vs Total",
- "/blog/youtube-ads-location-targeting-us-uk-canada.html": "YouTube Ads Location Targeting: US, UK and Canada",
+ "/blog/youtube-ads-location-targeting-us-uk-canada.html": "How to Show YouTube Ads Only in the US, UK or Canada",
  "/blog/youtube-video-ad-disapproved-or-limited.html": "YouTube Ad or Promotion Limited? What It Means and Fixes",
  "/blog/youtube-chapters-end-screens-after-ads.html": "YouTube Chapters, End Screens and Cards After Ads",
  "/blog/youtube-video-title-for-search.html": "How to Write a YouTube Title for Search (2026)",
@@ -411,7 +411,7 @@ def gig_page(k):
     <div><h1>{e(p["h1"])}</h1><p class="lead">{e(p["hook"])}</p>
       <ul class="ticks">{"".join(f"<li>{e(t)}</li>" for t in p["ticks"])}</ul>
       <div class="btns"><a class="btn btn-go" href="{fv(k)}" data-gig="{g['slug']}" rel="noopener">Order from ${lowest(k)} on Fiverr</a><a class="btn btn-ghost" href="#packages">Compare packages</a></div>
-      <p class="src">{e(price_note)}. Prices checked 28 Dec 2026; Fiverr always shows the latest.</p></div>
+      <p class="src">{e(price_note)}. Prices checked 30 Dec 2026; Fiverr always shows the latest.</p></div>
     {visual(p["vis"], k)}
   </div>
 </div></section>

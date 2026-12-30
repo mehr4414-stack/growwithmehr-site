@@ -226,7 +226,8 @@ GUIDES = [
 <h2>6. A landing page that matches</h2>
 <p>Send the click to the page about that exact service, with a clear way to call or enquire.</p>
 <h2>7. Conversion tracking first</h2>
-<p>Without tracking you’re guessing. Set up calls, forms or purchases as conversions before increasing budget. See <a href="/blog/check-google-ads-conversion-tracking.html">how to check your tracking works</a>.</p>''',
+<p>Without tracking you’re guessing. Set up calls, forms or purchases as conversions before increasing budget. See <a href="/blog/check-google-ads-conversion-tracking.html">how to check your tracking works</a>.</p>
+<p>Prefer to have it built for you? My <a href="/services/google-search-ads.html">Google Search Ads setup and management service</a> covers keyword research, match types, negative keywords and ad copy in your own account.</p>''',
    faq=[("Which match type should I start with?", "Phrase or exact match give more control while you learn which searches convert."),
         ("How often should I add negative keywords?", "Check the search terms report at least weekly in the first months.")],
    cta=("Get a search campaign built right", "Keyword research, ad copy and setup, from $105.", "setup-google-search-ads-adwords-ppc-campaigns", "See Search Ads setup on Fiverr")),
@@ -420,7 +421,8 @@ for _g in GUIDES:
         _g["date_label"] = _EX1[_g["path"]].get("date_label", "3 Dec 2026")
 
 # Pages updated directly in this file (not via expand1): set their modified date here
-_MOD = {"/blog/facebook-business-page-checklist.html": ("2026-12-29", "29 Dec 2026"),
+_MOD = {"/blog/google-search-ads-small-business-checklist.html": ("2026-12-30", "30 Dec 2026"),
+        "/blog/facebook-business-page-checklist.html": ("2026-12-29", "29 Dec 2026"),
         "/blog/organic-youtube-promotion-what-works.html": ("2026-12-26", "26 Dec 2026"),
         "/blog/grow-video-podcast-on-youtube.html": ("2026-12-28", "28 Dec 2026"),
         "/blog/promote-album-or-video-series-youtube.html": ("2026-12-28", "28 Dec 2026")}

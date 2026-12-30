@@ -69,6 +69,22 @@ FB_ABOUT = """<h2>What Facebook business page setup includes</h2>
 <h2>What it is not</h2>
 <p>This is setup and optimisation of your Page, not an advertising campaign and not a follower package: it does not include ad spend, and I don’t sell followers, likes or reviews. Growth after setup depends on what you post and how customers respond. If you also want paid reach, see <a href="/services/facebook-instagram-ads.html">Facebook and Instagram ads</a>, and if ads are already running without results, read <a href="/blog/facebook-instagram-ads-not-converting.html">why Facebook and Instagram ads don’t convert</a>.</p>"""
 
+SEARCH_ABOUT = """<h2>What Google Search Ads setup includes</h2>
+<p>This service builds a Google Search campaign in your own Google Ads account, so your text ads can show when people search Google for what you sell. Every package starts with the same groundwork: keyword research around the searches your customers actually make, ad copy written to match those searches, negative keywords and placements cleaned so you don’t pay for irrelevant clicks, and bids, devices, demographics and country targeting set for your market. The packages differ in how long I stay with the campaign:</p>
+<ul>
+<li><b>Basic:</b> setup of 1 Google Search Ads campaign.</li>
+<li><b>Standard:</b> the same setup plus 7 days of management and optimisation after delivery.</li>
+<li><b>Premium:</b> the same setup plus 30 days of management and optimisation after delivery.</li>
+</ul>
+<h2>How keywords and match types are chosen</h2>
+<p>Google’s help page <a href="https://support.google.com/google-ads/answer/7478529" rel="noopener">About keyword matching options</a> explains that match types decide how closely a search has to match your keyword before your ad can enter the auction: broad match reaches the widest range of related searches, phrase and exact match narrow it down, and negative keywords stop your ads from showing on searches that contain a term you exclude. I pick the mix that fits your budget and how much search data you already have, and I add negatives for searches that look like research, jobs or free alternatives rather than buyers.</p>
+<h2>Who it suits</h2>
+<p>It suits local service businesses, online shops, SaaS products and coaches who sell something people already search for, and who want a campaign built properly from the start instead of learning by spending. Everything stays in your account, so you keep the history and control.</p>
+<h2>When to use it</h2>
+<p>Use it when you have a landing page for the service you want to advertise and a way to count enquiries or sales. Without conversion tracking you can’t tell which keywords bring customers, so check that first: my guide on <a href="/blog/check-google-ads-conversion-tracking.html">how to check Google Ads conversion tracking</a> shows how, and <a href="/services/google-ads-conversion-tracking.html">conversion tracking setup</a> fixes it if it’s missing. For the do-it-yourself version, see the <a href="/blog/google-search-ads-small-business-checklist.html">Google Search Ads checklist for small businesses</a>.</p>
+<h2>What it is not</h2>
+<p>The price covers setup and management only: ad spend is not included, and you pay Google directly for clicks at whatever budget you choose. I don’t promise a number of leads, sales or a set position on Google, because results depend on your market, offer, landing page and budget. If you’re not ready to pay for clicks, an <a href="/services/seo-audit.html">SEO audit</a> shows what is holding back your organic rankings instead.</p>"""
+
 MULTI_ABOUT = """<h2>What multi-video YouTube promotion includes</h2>
 <p>Promoting multiple YouTube videos in one order means each of your 2, 3 or 5 videos gets its own Google Ads campaign, shown as a labelled ad to people interested in that video’s topic. You send the links; I research the content and audience, set up promotion for each video with its own interests, topics, audience signals and placements, monitor and adjust the settings while it runs, and send one performance summary for all of them at the end. The ad budget is included in the package price, and each video’s ad views show up in YouTube Analytics as advertising traffic.</p>
 <h2>Why each video gets its own targeting</h2>
@@ -174,15 +190,16 @@ PAGES = {
         ("Why message before ordering?", "So I can check your goals and that your video is eligible for ads before you pay.")],
    rel=["search-ads", "tracking", "consulting"]),
  "search-ads": dict(page="google-search-ads", cat="gads", vis="serp", c=("#1F5A8C", "#1F8C6B"),
-   title="Google Search Ads (PPC) Campaign Setup and Management",
-   h1="Google Search Ads campaign setup",
-   desc="Google Search Ads campaigns built from scratch: keyword research, ad copy, negative keywords and bid management. From $105, ad spend paid by you.",
+   title="Google Search Ads Setup and Management | From $105",
+   h1="Google Search Ads (PPC) campaign setup and management",
+   desc="Google Search Ads campaign setup in your own account: keyword research, match types, ad copy, negative keywords, bids and country targeting; 7 or 30 days of management on Standard and Premium. From $105, ad spend paid by you.",
    hook="Show up at the top of Google when buyers search for what you sell.",
    ticks=["Keyword and competitor research", "Ad copy written for clicks", "Negative keywords and placements cleaned", "Bids, devices and countries set"],
    who=["Local services", "Ecommerce", "SaaS", "Coaches"],
    faq=[("How much should I spend on ads?", "It depends on your market. I’ll recommend a starting budget based on keyword costs."),
         ("Do you manage after setup?", "Standard includes 7 days and Premium 30 days of management and optimisation."),
         ("Is ad spend included?", "No. You pay Google directly for clicks.")],
+   about=SEARCH_ABOUT,
    rel=["tracking", "google-ads", "seo-audit"]),
  "tracking": dict(cg="funnel", page="google-ads-conversion-tracking", cat="gads", vis="dash", c=("#5A1F8C", "#1F6B8C"),
    title="Google Ads Conversion Tracking Setup with GTM and GA4",
