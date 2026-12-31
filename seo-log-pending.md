@@ -23,3 +23,6 @@ Merge these into seo-log.md on the next run that has the computer, then delete t
 - Published 30 Dec evening: /services/youtube-video-promotion.html retitled for "youtube promotion services" + about section; new guide /blog/how-to-choose-youtube-promotion-service.html ("best/legit youtube promotion services"); sitemap lastmod now uses real dates (set `modified` on a PAGES entry in gigs.py whenever a service page changes).
 - NEXT TOPICS, in this order: (1) "How to promote your YouTube channel for free" (100-1K x several phrasings), (2) "How to advertise a YouTube channel / Google Ads for YouTube promotion" pointing to /services/google-ads-for-youtube.html, (3) strengthen /blog/how-to-promote-youtube-video.html for "promote youtube video". No more new pages for phrases under 100 searches a month.
 - LINKS are the main limit (Ahrefs DR 1.2). Good targets: "best YouTube promotion services" lists that already feature Fiverr sellers, e.g. websiteplanet.com/blog/best-youtube-promotion-services.
+
+## Merged
+- 2026-12-31: both sections above were merged into seo-log.md by the 31 Dec scheduled run.

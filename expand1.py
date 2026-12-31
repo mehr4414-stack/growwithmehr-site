@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Expanded bodies for gig guides (Dec 3 2026). Imported by guides.py to override shorter versions."""
-from content import FAKE, PROMOTE, AUDIENCE, TRANSLATE, LOCTARGET
+from content import FAKE, PROMOTE, AUDIENCE, TRANSLATE, LOCTARGET, REACH, RELATED
 YPP = "https://support.google.com/youtube/answer/72851"
 
 EXPANDED = {
@@ -85,7 +85,7 @@ EXPANDED = {
       ("How many subscribers do you need to get paid on YouTube?", "For the YouTube Partner Program, 1,000 subscribers plus either 4,000 qualified watch hours in the last 12 months or 10 million qualified Shorts views in the last 90 days, followed by a policy review.")]),
 
 "/blog/get-us-viewers-on-youtube.html": dict(
- modified="2026-12-24", date_label="24 Dec 2026",
+ modified="2026-12-31", date_label="31 Dec 2026",
  body=f'''<p>You don’t need to live in the United States to build a US audience on YouTube. Viewers in the US find videos the same way everyone else does: through search, the home feed, suggested videos and Shorts. What changes is the wording they search with, the hours they are online and, if you advertise, the location you choose. This guide covers how to target, attract and reach US viewers from anywhere, including from India, Pakistan, the Philippines, Nigeria or Europe.</p>
 <h2>1. Measure your US share first</h2>
 <p>In YouTube Studio, open <b>Analytics</b> and then the <b>Audience</b> tab. YouTube’s help page on <a href="{AUDIENCE}" rel="noopener">understanding your audience</a> lists the reports you need: <b>Top geographies</b> shows which countries give your channel the most watch time, and <b>When your viewers are on YouTube</b> shows when your viewers were online over the last 28 days. Write down your current US share of watch time. That number is your baseline, and it tells you whether the changes below are working.</p>
@@ -103,11 +103,20 @@ EXPANDED = {
 <p>Organic changes take time. If you want US viewers now, ads let you choose the country. YouTube’s own <a href="https://support.google.com/youtube/answer/16869935" rel="noopener">Promote tool</a> lets you define the language, country, age, gender or interests of the viewers you want to reach. Google Ads goes further: its <a href="{LOCTARGET}" rel="noopener">location targeting</a> can show ads in a whole country, an area within a country or a radius around a place. Google says this is based on signals such as users’ settings, devices and behavior, and is a best effort, so 100% accuracy isn’t guaranteed. Your own location doesn’t matter: a creator in India can run a campaign shown only to viewers in the United States. Our guide to <a href="/blog/youtube-ads-location-targeting-us-uk-canada.html">US, UK and Canada location settings</a> explains the options in detail.</p>
 <h2>8. Expect US viewers to cost more, and check they are real</h2>
 <p>More advertisers compete for US audiences, so each view in a US-only campaign usually costs more than in a worldwide one. That is why US-only promotion packages are priced higher. Many creators test a video worldwide first, then put US budget behind the videos that keep people watching. Be wary of anyone selling thousands of cheap “US views”: real ads carry a Sponsored label and are watched by people who chose to watch, while bought views break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>. After any campaign, check that the views show as advertising traffic from the United States in your Analytics; see <a href="/blog/youtube-ad-views-in-analytics.html">how ad views show in YouTube Analytics</a>.</p>
+<h2>How to get a US audience on YouTube Shorts</h2>
+<p>Shorts follow the same rules with a few differences. YouTube’s <a href="{REACH}" rel="noopener">traffic sources</a> report counts Shorts views separately (“Shorts”, the vertical viewing experience) and also shows <b>Sound pages</b>, the shared-audio pages in Shorts, so check those rows together with Top geographies to see whether US viewers are already finding your Shorts.</p>
+<ul>
+<li><b>Use sounds and trends that are popular in the US</b> when they genuinely fit your niche, and put American English words in the Short’s title, because Shorts are also found through search.</li>
+<li><b>Link each Short to a long video</b> with the <a href="{RELATED}" rel="noopener">related video</a> option, so US viewers who like the Short can go deeper into your channel.</li>
+<li><b>Promote the Short to the United States only.</b> YouTube’s <a href="{PROMOTE}" rel="noopener">Promote</a> tool works for videos and Shorts and lets you choose locations, languages, demographics and interests, so you can run a Short as an ad shown only in the US from any country. Shorts must be public or unlisted and at least 10 seconds long to be promoted.</li>
+</ul>
+<p>For more on why Shorts views don’t always turn into followers, see <a href="/blog/shorts-views-but-no-subscribers.html">Shorts views but no subscribers</a>; for done-for-you Shorts ads, see <a href="/services/youtube-shorts-promotion.html">YouTube Shorts promotion</a> (worldwide by default; message first for a specific country).</p>
 <h2>UK or Canada instead?</h2>
 <p>The same steps work for any English-speaking market: research local wording, publish at local times and set ad locations to that country. See <a href="/blog/youtube-promotion-uk-artists-creators.html">YouTube promotion in the UK</a>, <a href="/blog/youtube-promotion-canada-artists-creators.html">YouTube promotion in Canada</a> and <a href="/blog/youtube-promotion-cost.html">what YouTube promotion costs</a>. If you’d rather have it done for you, see <a href="/services/usa-youtube-promotion.html">USA YouTube promotion with US-only ad targeting</a>.</p>''',
  faq=[("Can I get a US audience on YouTube if I live in India or another country?", "Yes. Viewers find videos through search, suggestions and Shorts wherever the creator lives. Use US wording, publish when US viewers are online, add good English captions and, if you advertise, set the ad location to the United States."),
       ("How do I see how many of my viewers are from the US?", "In YouTube Studio, go to Analytics, then the Audience tab, and open the Top geographies report. It shows which countries give your channel the most watch time."),
       ("Do US wording and US upload times guarantee US viewers?", "No. They make your videos easier for US viewers to find and watch, but how far a video travels still depends on how viewers respond to it."),
+      ("How do I target a US audience on YouTube Shorts?", "Use American English in the Short’s title, sounds that fit your niche and are popular in the US, link each Short to a related long video, and if you advertise, promote the Short with YouTube Promote or Google Ads with the location set to the United States."),
       ("Is it safe to buy US views?", "Bought views break YouTube’s fake engagement policy and can be removed. Real ads targeted to the United States are allowed and show as advertising traffic in your Analytics.")]),
 "/blog/shorts-views-but-no-subscribers.html": dict(
  modified="2026-12-26", date_label="26 Dec 2026",

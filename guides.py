@@ -279,7 +279,7 @@ GUIDES = [
    desc="Getting clicks but no sales from Meta ads? Check the objective, tracking, audience, creative, offer, landing page, frequency, budget and the learning phase.",
    answer="<b>Short answer:</b> most non-converting Meta campaigns have a mismatch: the wrong objective, broken tracking, an offer people don’t want, a landing page that doesn’t match the ad, or creative that stops the scroll but doesn’t sell. Check these in order.",
    body='''<h2>1. The objective</h2>
-<p>If you chose traffic or engagement, Meta finds people who click or like, not people who buy. For sales or leads, choose that objective.</p>
+<p>If you chose traffic or engagement, Meta finds people who click or like, not people who buy. Meta’s help page on <a href="https://www.facebook.com/business/help/1438417719786914" rel="noopener">choosing an ad objective</a> lists six objectives (Awareness, Traffic, Engagement, Leads, App promotion and Sales) and says Sales finds people likely to purchase. For sales or leads, choose that objective and set the conversion location to where the action happens, such as your website.</p>
 <h2>2. Tracking</h2>
 <p>Make sure the Meta Pixel (and ideally the Conversions API) records your purchases or leads. Without signals, optimisation can’t work.</p>
 <h2>3. The audience</h2>
@@ -295,7 +295,8 @@ GUIDES = [
 <h2>8. Budget and patience</h2>
 <p>Changing campaigns every day resets learning. Give tests enough time and budget to read.</p>
 <h2>9. Retargeting</h2>
-<p>Many buyers need a second touch. Retarget site visitors and video viewers with a reason to come back.</p>''',
+<p>Many buyers need a second touch. Retarget site visitors and video viewers with a reason to come back.</p>
+<p>If you would rather have someone build or fix the campaign, see <a href="/services/facebook-instagram-ads.html">Facebook and Instagram ads setup and management</a>, run in your own Ads Manager.</p>''',
    faq=[("Why do my Meta ads get clicks but no sales?", "Usually an objective, tracking, offer or landing-page mismatch. Check those first."),
         ("Do I need the Conversions API?", "It’s recommended alongside the Pixel to send more reliable conversion signals.")],
    cta=("Get your Meta ads fixed or built", "Facebook and Instagram campaigns for leads and sales, from $105.", "set-up-and-manage-facebook-and-instagram-ads", "See Meta ads on Fiverr")),
@@ -474,7 +475,8 @@ for _g in GUIDES:
         _g["date_label"] = _EX1[_g["path"]].get("date_label", "3 Dec 2026")
 
 # Pages updated directly in this file (not via expand1): set their modified date here
-_MOD = {"/blog/google-search-ads-small-business-checklist.html": ("2026-12-30", "30 Dec 2026"),
+_MOD = {"/blog/facebook-instagram-ads-not-converting.html": ("2026-12-31", "31 Dec 2026"),
+        "/blog/google-search-ads-small-business-checklist.html": ("2026-12-30", "30 Dec 2026"),
         "/blog/facebook-business-page-checklist.html": ("2026-12-29", "29 Dec 2026"),
         "/blog/organic-youtube-promotion-what-works.html": ("2026-12-26", "26 Dec 2026"),
         "/blog/grow-video-podcast-on-youtube.html": ("2026-12-28", "28 Dec 2026"),

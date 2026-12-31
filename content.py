@@ -1000,31 +1000,45 @@ ARTICLES = [
   cta=("Start from $10", "Done-for-you YouTube promotion with the ad budget included.", "do-top-youtube-channel-promotion", "See packages on Fiverr")),
 
  dict(path="/blog/how-to-promote-youtube-video.html", short="How to promote a YouTube video",
-  title="How to Promote a YouTube Video in 2026: A Step-by-Step Guide",
-  h1="How to promote a YouTube video in 2026: a step-by-step guide",
-  desc="A practical 2026 checklist to promote a YouTube video: packaging, search, sharing, Shorts, collaborations, real ads and the Analytics numbers to watch.",
-  answer="<b>Short answer:</b> make the title, thumbnail and first seconds earn the click, help search understand the video, share it where your audience already is, use Shorts as trailers, then add real ads to reach people who don’t know you yet. Measure each step in YouTube Analytics.",
-  published="2026-06-12", modified="2026-12-02", date_label="2 Dec 2026",
-  body=f'''<h2>1. Fix the packaging first</h2>
-<p>Every other step sends people to your title and thumbnail. If they don’t earn the click, promotion is wasted. Keep the title specific and short, make the thumbnail readable at phone size, and make the opening seconds deliver what the title promised.</p>
-<h2>2. Help search understand the video</h2>
-<p>Put the words people would search in the title and the first lines of the description, add chapters to longer videos, and add captions. Search and suggested videos keep sending viewers long after launch day.</p>
-<h2>3. Share where your audience already is</h2>
-<p>Post to your own newsletter, community tab, Discord or group chats, and to communities where the topic is welcome. Add something useful to each post, not just a link, and follow each community’s rules. Spammy link-dropping does more harm than good.</p>
-<h2>4. Use Shorts as trailers</h2>
-<p>Cut the strongest moment into a Short and link it to the full video. Shorts reach people who don’t follow you yet and can send the curious ones to the long version.</p>
-<h2>5. Collaborate</h2>
-<p>A guest appearance, a duet or a shout-out from a creator in your niche puts you in front of an audience that already trusts them.</p>
-<h2>6. Add real ads for reach</h2>
-<p>Organic steps work on people who already find you. Ads reach people who don’t. You can use YouTube’s own <a href="{PROMOTE}" rel="noopener">Promote</a> tool or a Google Ads video campaign, targeted by country, interests and topics. Avoid anything that sells guaranteed views: YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans artificial traffic.</p>
-<h2>7. Measure and adjust</h2>
+  title="How to Promote a YouTube Video: 10 Free and Paid Ways",
+  h1="How to promote a YouTube video: 10 free and paid ways that work in 2026",
+  desc="How to promote your YouTube video step by step: free ways (title, thumbnail, search, Shorts, playlists, end screens, sharing) and paid ways (Promote, Google Ads).",
+  answer="<b>Short answer:</b> first make the title, thumbnail and opening earn the click, then use the free ways (search wording, a Short that links to the video, playlists, end screens, sharing where your audience already is) and, if you want reach beyond people who already find you, a real ad through YouTube Promote or Google Ads. Check Traffic sources in YouTube Analytics to see which one worked.",
+  published="2026-06-12", modified="2026-12-31", date_label="31 Dec 2026",
+  body=f'''<p>Promoting a YouTube video means getting it in front of people who don’t yet know it exists. YouTube sends viewers through a handful of routes, and each route has a free way and a paid way to use it. YouTube’s help page on <a href="{REACH}" rel="noopener">traffic sources</a> lists them: <b>YouTube search</b>, <b>Browse features</b> (the home page and subscription feed), <b>Suggested videos</b>, <b>Shorts</b>, <b>Playlists</b>, <b>End screens</b>, <b>External</b> (websites and apps that link to or embed the video) and <b>YouTube advertising</b>. The ten steps below work through those routes in the order that wastes the least effort.</p>
+<h2>Free ways to promote a YouTube video</h2>
+<h3>1. Fix the title and thumbnail before anything else</h3>
+<p>Every other step sends people to your title and thumbnail, so if they don’t earn the click, the promotion is wasted. YouTube’s <a href="{TITLETIPS}" rel="noopener">thumbnail and title tips</a> say that 90% of the best-performing videos have custom thumbnails. They recommend keeping titles accurate and short, putting the most important words first, and limiting all caps and emoji; for thumbnails, a simple design, a large subject and an easy-to-read font if you add text. If you can, test two versions with YouTube’s <a href="{ABTEST}" rel="noopener">Test &amp; Compare</a> feature.</p>
+<h3>2. Use the words people search for</h3>
+<p>YouTube’s tips for <a href="{DESCTIPS}" rel="noopener">video descriptions</a> recommend using your one or two main words in both the title and the description, and describing the video in the first lines that show before “Show more”. Type your topic into YouTube search and read the autocomplete suggestions: they are phrases real people search. A title that matches one of them keeps bringing search traffic long after launch day. Step by step: <a href="/blog/youtube-video-title-for-search.html">how to write a YouTube title for search</a>.</p>
+<h3>3. Make the first 30 seconds deliver the promise</h3>
+<p>A viewer who clicks and leaves straight away tells YouTube the video didn’t match the title. Open with the thing the title promised, not a long intro. Add <a href="{CHAPTERS}" rel="noopener">chapters</a> to longer videos so people can jump to the part they came for instead of leaving.</p>
+<h3>4. Cut a Short that links to the video</h3>
+<p>Shorts have their own traffic source and reach people who don’t follow you yet. Cut the strongest 20 to 40 seconds into a Short and add the full video as its <a href="{RELATED}" rel="noopener">related video</a>, which shows as a link viewers can tap. Make the Short work on its own, so it earns the tap rather than just teasing.</p>
+<h3>5. Put it in a playlist and on your end screens</h3>
+<p>Playlists and <a href="{ENDSCREEN}" rel="noopener">end screens</a> are both traffic sources in YouTube Analytics. Add the new video to a playlist with your related videos, and point the end screens of your most-watched older videos to it. Your existing viewers then carry the new video forward.</p>
+<h3>6. Share it where your audience already is</h3>
+<p>Post it to your newsletter, website, Discord, group chats and the communities where your topic is welcome. Embeds and links show up as <b>External</b> traffic. Add something useful to each post rather than a bare link, follow each community’s rules, and never paste links into other creators’ comment sections: repetitive link comments are treated as spam.</p>
+<h3>7. Collaborate with a creator in your niche</h3>
+<p>A guest appearance, a shout-out or a joint video puts you in front of an audience that already trusts that creator. The Audience tab in YouTube Analytics shows which other channels your viewers watch, which is a good list of people to ask.</p>
+<h2>Paid ways to promote a YouTube video</h2>
+<h3>8. Boost it with YouTube Promote</h3>
+<p>YouTube’s <a href="{PROMOTE}" rel="noopener">Promote</a> tool is a simplified advertising tool “powered by Google Ads” that puts videos and Shorts in front of new audiences. You start it from the Promote button on the watch page, the three-dot menu of a video, or the <b>Promotions</b> tab under <b>Content</b> in YouTube Studio, pick a goal such as views, subscribers or website clicks, and target by location, language, demographics and interests. YouTube’s page on <a href="https://support.google.com/youtube/answer/16869935" rel="noopener">creating promotions</a> says the video must be public or unlisted and at least 10 seconds long, and you set a budget and end date that spending won’t exceed. Note that subscribers and watch hours gained through Promote don’t count toward YouTube Partner Program thresholds.</p>
+<h3>9. Run a Google Ads video campaign</h3>
+<p>For more control over audiences, placements and reporting, build a video campaign in Google Ads instead. It lets you target by interests, topics, keywords and custom segments, and set country targeting precisely. Compare the two options in <a href="/blog/youtube-promote-vs-google-ads.html">YouTube Promote vs Google Ads</a>, and check budgets in <a href="/blog/youtube-promotion-cost.html">how much it costs to promote a YouTube video</a>.</p>
+<h3>10. Or hire someone to run the ads</h3>
+<p>If you don’t want to learn ad settings, a promotion service can run the campaign for you. The test of a real one is simple: it runs ads that carry a Sponsored label and never sells a fixed number of views or subscribers, because bought views break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>. My <a href="/services/youtube-video-promotion.html">YouTube video promotion service</a> runs Google Ads to viewers in your niche, with ad spend included, from $10 for Basic, $30 for Standard and $90 for Premium; for slower discovery without ads see <a href="/services/organic-youtube-promotion.html">organic YouTube promotion</a>. Before you hire anyone, read <a href="/blog/how-to-choose-youtube-promotion-service.html">how to choose a YouTube promotion service</a>.</p>
+<h2>How to tell which promotion worked</h2>
+<p>In YouTube Studio, open the video’s Analytics and check three numbers a week after each step:</p>
 <ul>
-<li><b>Impressions click-through rate:</b> are people choosing your thumbnail?</li>
-<li><b>Average view duration and retention:</b> where do viewers leave?</li>
-<li><b>Traffic sources:</b> which channel (search, suggested, external, advertising) is working?</li>
+<li><b>Traffic sources:</b> which route (search, Shorts, suggested, external, advertising) brought the views.</li>
+<li><b>Impressions click-through rate:</b> whether people choose your thumbnail when they see it.</li>
+<li><b>Average view duration and retention:</b> whether viewers stay once they click.</li>
 </ul>
-<p>Fix the weakest number first, then promote again. Related: <a href="/blog/youtube-promotion-cost.html">what promotion costs</a> and <a href="/blog/youtube-ads-vs-organic-promotion.html">ads vs organic</a>.</p>''',
-  faq=[("What’s the fastest way to promote a YouTube video?", "Real ads through Google Ads or YouTube Promote reach new viewers as soon as the ad is approved. Organic methods build more slowly but keep working over time."),
+<p>Paid views show under <b>YouTube advertising</b>; see <a href="/blog/youtube-ad-views-in-analytics.html">how ad views show in YouTube Analytics</a>. Fix the weakest number first, then promote again. For the long-term organic side, read <a href="/blog/organic-youtube-promotion-what-works.html">what really works in organic YouTube promotion</a>.</p>''',
+  faq=[("How can I promote my YouTube video for free?", "Fix the title and thumbnail, use the words people search in the title and description, cut a Short that links to the video, add it to a playlist and to end screens of older videos, share it where your audience already is and collaborate with creators in your niche."),
+       ("What’s the fastest way to promote a YouTube video?", "A real ad through YouTube Promote or a Google Ads video campaign reaches new viewers as soon as it is approved. Free methods build more slowly but keep working over time."),
+       ("Is it safe to pay for YouTube video promotion?", "Paying for real ads is allowed: they carry a Sponsored label and are watched by people who chose to watch. Buying fixed numbers of views or subscribers breaks YouTube’s fake engagement policy and can get them removed."),
        ("Should I share my video in comment sections of other videos?", "No. YouTube treats repetitive, untargeted link comments as spam. Share where the topic is welcome and add something useful.")],
   cta=("Want the ads part done for you?", "Google Ads to viewers in your niche, ad spend included, from $10.", "do-top-youtube-channel-promotion", "See video promotion on Fiverr")),
 

@@ -69,6 +69,21 @@ FB_ABOUT = """<h2>What Facebook business page setup includes</h2>
 <h2>What it is not</h2>
 <p>This is setup and optimisation of your Page, not an advertising campaign and not a follower package: it does not include ad spend, and I don’t sell followers, likes or reviews. Growth after setup depends on what you post and how customers respond. If you also want paid reach, see <a href="/services/facebook-instagram-ads.html">Facebook and Instagram ads</a>, and if ads are already running without results, read <a href="/blog/facebook-instagram-ads-not-converting.html">why Facebook and Instagram ads don’t convert</a>.</p>"""
 
+META_ABOUT = """<h2>What Facebook and Instagram ads setup includes</h2>
+<p>This service builds a Meta ads campaign in your own Ads Manager, so the ads can run on Facebook and Instagram, or optimises a campaign you already have. The first decision is the objective. Meta’s help page <a href="https://www.facebook.com/business/help/1438417719786914" rel="noopener">How to choose an ad objective</a> lists six: <b>Awareness</b>, <b>Traffic</b>, <b>Engagement</b>, <b>Leads</b>, <b>App promotion</b> and <b>Sales</b>, and in Ads Manager you also choose the conversion location (such as your website or a messaging app) and the performance goal. I match those to what you actually want: sales, leads, website visitors, app installs, messages or store visits. Each package then adds more:</p>
+<ul>
+<li><b>Starter:</b> one Facebook ad with a targeted audience, set up and launched, without ongoing management.</li>
+<li><b>Leads maker:</b> one optimised ad with a targeted audience, plus 7 days of management after delivery.</li>
+<li><b>Sky Rocket:</b> one ad with a targeted audience, plus 30 days of management after delivery.</li>
+</ul>
+<p>Targeting uses demographics, interests and behaviours, retargeting of people who already visited or engaged, and lookalike audiences. Meta’s page <a href="https://www.facebook.com/business/help/164749007013531" rel="noopener">About lookalike audiences</a> explains that a lookalike reaches new people who share characteristics with a source audience, such as your existing customers, and that smaller percentages match the source more closely while larger ones are broader.</p>
+<h2>Who it suits</h2>
+<p>Ecommerce and dropshipping stores, local businesses that want leads or bookings, apps that want installs, and anyone whose Meta campaigns already run but bring clicks without sales.</p>
+<h2>When to use it</h2>
+<p>Use it once you have a Page that looks trustworthy, a clear offer and a landing page that loads fast on mobile; for the Page itself see my <a href="/blog/facebook-business-page-checklist.html">Facebook business page checklist</a>. If ads are already running without results, start with <a href="/blog/facebook-instagram-ads-not-converting.html">why Facebook and Instagram ads don’t convert</a>, because a tracking or offer problem has to be fixed before more budget helps.</p>
+<h2>What it is not</h2>
+<p>The gig price covers setup and management only: your ad budget is paid to Meta through your own account, and you decide how much to spend. It is not a likes or followers package, and nobody can honestly promise a number of leads, sales or a return on ad spend; results depend on your offer, creative, audience and budget. For TikTok instead, see <a href="/services/tiktok-ads.html">TikTok ads setup and management</a>.</p>"""
+
 SEARCH_ABOUT = """<h2>What Google Search Ads setup includes</h2>
 <p>This service builds a Google Search campaign in your own Google Ads account, so your text ads can show when people search Google for what you sell. Every package starts with the same groundwork: keyword research around the searches your customers actually make, ad copy written to match those searches, negative keywords and placements cleaned so you don’t pay for irrelevant clicks, and bids, devices, demographics and country targeting set for your market. The packages differ in how long I stay with the campaign:</p>
 <ul>
@@ -240,10 +255,11 @@ PAGES = {
         ("Where do calls happen?", "Online video call; we agree a time on Fiverr first."),
         ("Can you audit my existing account?", "Yes, audits are included in the larger packages.")],
    rel=["google-ads", "search-ads", "tracking"]),
- "meta-ads": dict(cg="people", page="facebook-instagram-ads", cat="social", vis="dash", c=("#1F3A8C", "#8C1F6B"),
-   title="Facebook and Instagram Ads Setup and Management | From $105",
-   h1="Facebook and Instagram ads that bring leads and sales",
-   desc="Meta ads set up or optimised for leads, sales, traffic and engagement, with interest, retargeting and lookalike audiences. From $105, ad spend paid by you.",
+ "meta-ads": dict(cg="people", page="facebook-instagram-ads", modified="2026-12-31", cat="social", vis="dash", c=("#1F3A8C", "#8C1F6B"),
+   title="Facebook and Instagram Ads Management | From $105",
+   h1="Facebook and Instagram ads setup and management in your own Ads Manager",
+   desc="Meta ads for Facebook and Instagram set up or managed in your own Ads Manager: objective, interest, retargeting and lookalike audiences. From $105, ad spend paid by you.",
+   about=META_ABOUT,
    hook="Reach buyers on Facebook and Instagram with campaigns built for your goal.",
    ticks=["Campaign type matched to your goal", "Interest, behaviour and lookalike audiences", "Retargeting set up", "Management options up to 30 days"],
    who=["Ecommerce", "Dropshipping", "Local business", "Apps"],
