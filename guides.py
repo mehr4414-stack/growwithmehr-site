@@ -466,6 +466,105 @@ GUIDES.append(dict(path="/blog/how-to-choose-youtube-promotion-service.html", sh
        ("How much should I spend on a first test?", "Start with the smallest package or budget offered. A small test on one good video tells you the cost per view and per subscriber before you decide to spend more.")],
   cta=("Try one video first", "Real Google Ads to viewers in your niche, ad budget included, from $10. No bots and no guaranteed numbers.", "do-top-youtube-channel-promotion", "See packages on Fiverr")))
 
+# --- New guides 2027-01-01 (inserted at the top so they show in related-guide lists) ---
+from content import RELATED, REACH, LINKYT, YTENGAGE, ENDSCREEN, TITLETIPS, DESCTIPS
+LAYOUT = "https://support.google.com/youtube/answer/3219384"
+CUSTOMIZE = "https://support.google.com/youtube/answer/3027950"
+SECTIONS = "https://support.google.com/youtube/answer/3027787"
+POSTS = "https://support.google.com/youtube/answer/9409631"
+COLLAB = "https://support.google.com/youtube/answer/16554898"
+PROMOTE_MANAGE = "https://support.google.com/youtube/answer/16869935"
+
+GUIDES.insert(0, dict(path="/blog/promote-youtube-channel-free.html", short="Promote your YouTube channel for free", gig="organic",
+  title="How to Promote Your YouTube Channel for Free (2026)",
+  h1="How to promote your YouTube channel for free: 9 channel-level steps",
+  desc="Free ways to promote a YouTube channel, not just one video: channel trailer, Home tab sections, playlists, Shorts, posts, the collaboration feature and where to share. Based on YouTube Help.",
+  answer="<b>Short answer:</b> make the channel page itself do the selling (a clear description, a channel trailer for new visitors, a featured video for subscribers and playlists on the Home tab), then bring people to it with Shorts that link to your long videos, posts in the Subscriptions feed, collaborations with creators in your niche and sharing where your audience already spends time. None of this costs money; it costs consistency.",
+  published="2027-01-01", modified="2027-01-01", date_label="1 Jan 2027",
+  body=f'''<p>Most advice on free YouTube promotion is about one video: a better title, a better thumbnail, a share in the right group. That matters, and it’s covered in <a href="/blog/how-to-promote-youtube-video.html">how to promote a YouTube video</a>. But a channel grows when someone who liked one video finds a reason to watch the next one and subscribe. This guide is about that step: promoting the <b>channel</b>, for free, with the tools YouTube already gives you.</p>
+<h2>1. Make the channel page explain itself in five seconds</h2>
+<p>When a viewer taps your name, they land on your channel page and decide quickly whether it’s for them. YouTube’s help page on <a href="{CUSTOMIZE}" rel="noopener">channel customization</a> splits the settings into two tabs in YouTube Studio under <b>Customization</b>: the <b>Home tab</b> (channel trailer, featured video and sections) and the <b>Profile tab</b> (profile picture, banner, video watermark, name, handle, description and links).</p>
+<ul>
+<li><b>Description:</b> say who the channel is for and what they’ll get, in plain words, in the first sentence. Use the words people would search for your topic, once, naturally.</li>
+<li><b>Banner:</b> your topic and, if you have one, your upload schedule.</li>
+<li><b>Links:</b> your website, music links or newsletter, so fans can follow you off YouTube too.</li>
+</ul>
+<h2>2. Add a channel trailer for people who haven’t subscribed</h2>
+<p>YouTube lets you show a different video to new visitors and to returning subscribers. According to YouTube Help on <a href="{LAYOUT}" rel="noopener">customizing your channel layout</a>, you add a <b>Channel trailer</b> for non-subscribers and a <b>Spotlight</b> (featured) video for returning subscribers from <b>Customization &gt; Home tab &gt; Layout &gt; Add section</b>. The same page notes that ads don’t show on the channel trailer by default (unless the video has third-party claimed content).</p>
+<p>A good trailer is short and answers one question: why subscribe? Show the best 20 to 40 seconds of what you make and say what comes next. For subscribers, spotlight your newest upload or your best video that leads into a series.</p>
+<h2>3. Organise the Home tab into sections and playlists</h2>
+<p>The Home tab can hold up to 12 custom sections, per the same <a href="{LAYOUT}" rel="noopener">layout help page</a>; by default it shows Shorts, uploads, created playlists and public subscriptions. Replace the defaults with sections that guide a new viewer: “Start here”, your most popular videos, then one playlist per series or topic (YouTube Help on <a href="{SECTIONS}" rel="noopener">channel sections</a> explains the options). Playlists matter because they play one video after another, so a visitor who starts one often watches several, which is exactly what turns a viewer into a subscriber.</p>
+<h2>4. Use Shorts as trailers for your long videos</h2>
+<p>Shorts reach people who don’t follow you yet, through their own feed. The free trick is to connect them to your channel’s long videos: cut the strongest 20 to 40 seconds of a video into a Short and add the full video as its <a href="{RELATED}" rel="noopener">related video</a>, which shows as a tappable link. If your Shorts get views but few subscribers, read <a href="/blog/shorts-views-but-no-subscribers.html">Shorts views but no subscribers</a>.</p>
+<h2>5. Post to the Subscriptions feed between uploads</h2>
+<p>YouTube <a href="{POSTS}" rel="noopener">posts</a> let you share text, images, polls, quizzes, GIFs, music and videos with your audience. YouTube says posts appear on your channel’s Posts tab or Home tab shelf and may also show on viewers’ home page and Subscriptions feed; image posts can also appear in the Shorts feed. Posts aren’t available if the channel is set as made for kids or on a supervised account. Use them to ask what people want next, share a behind-the-scenes photo or point to an older video that fits a current trend. Each one reminds subscribers you exist, for free.</p>
+<h2>6. Collaborate with the built-in collaboration feature</h2>
+<p>Collaborating used to mean a shout-out and hoping viewers followed the link. YouTube now has a feature for it: per YouTube Help on <a href="{COLLAB}" rel="noopener">inviting collaborators</a>, you can add up to 10 creators as collaborators on a video or Short. Once they accept, each collaborator’s name and a subscribe button appear on the video, it shows on their channel page, and YouTube aims to recommend it to the audiences of all the channels involved. You add collaborators in the upload flow under <b>Details &gt; Show more &gt; Collaboration</b>. Revenue and public views stay with the channel that uploaded it.</p>
+<p>The easiest partners are channels your viewers already watch: the Audience tab in YouTube Analytics lists them. Offer something useful to their audience, not just a swap.</p>
+<h2>7. Share where your audience already is</h2>
+<p>Put your channel link in your email signature, website, newsletter, Discord and other social profiles, and share new videos in communities where your topic is welcome. Add something useful to each post instead of a bare link, follow each community’s rules and never paste links into other creators’ comments, which YouTube treats as spam. Views from these places show as External in your traffic sources, so you can see which ones work.</p>
+<h2>8. Be findable in search</h2>
+<p>Search keeps sending viewers to a channel long after an upload. YouTube’s <a href="{TITLETIPS}" rel="noopener">title and thumbnail tips</a> and <a href="{DESCTIPS}" rel="noopener">description tips</a> recommend accurate titles with the important words first, and describing the video in the first lines of the description. For a step-by-step method, see <a href="/blog/youtube-video-title-for-search.html">how to write a YouTube title for search</a>.</p>
+<h2>9. Keep a schedule you can actually keep</h2>
+<p>Promotion works best when there is something new to find. Pick a pace you can sustain, whether that’s weekly or twice a month, say it on your banner and keep it. Reply to early comments on each upload: it turns one-off viewers into a community that comes back.</p>
+<h2>What not to do</h2>
+<p>Skip sub-for-sub groups, view exchanges and anyone selling a fixed number of subscribers. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> names sub-for-sub offers as not allowed, and warns that methods used by someone you hire can lead to content removal. More in <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a></p>
+<h2>How to tell what’s working</h2>
+<p>Once a month, open YouTube Analytics and check <a href="{REACH}" rel="noopener">traffic sources</a> (which routes bring viewers), subscribers gained by video, and returning versus new viewers. Do more of what brings subscribers, less of what only brings views. When you want to reach people beyond what free methods can, add a small ad: see <a href="/blog/advertise-youtube-channel.html">how to advertise a YouTube channel</a>, or let someone handle discovery through <a href="/services/organic-youtube-promotion.html">organic YouTube promotion</a>. For the wider picture, read <a href="/blog/organic-youtube-promotion-what-works.html">what really works in organic YouTube promotion</a> and <a href="/blog/first-1000-youtube-subscribers.html">how to get your first 1,000 subscribers</a>.</p>''',
+  faq=[("How can I promote my YouTube channel for free?", "Set up the channel page (description, channel trailer, featured video, playlists on the Home tab), cut Shorts that link to your long videos, use posts between uploads, collaborate with creators through YouTube’s collaboration feature, share in communities where your topic is welcome and keep a steady upload schedule."),
+       ("What is the difference between promoting a video and promoting a channel?", "Promoting a video gets one upload seen. Promoting a channel gives people who liked that video a reason to watch the next one and subscribe: a clear channel page, playlists, a trailer for new visitors and regular uploads."),
+       ("Do YouTube collaborations help a small channel grow?", "They can. With YouTube’s collaboration feature, up to 10 creators can be added to one video, each gets a subscribe button on it, and YouTube aims to recommend the video to all of their audiences."),
+       ("Is sub-for-sub a good way to promote a channel?", "No. YouTube’s fake engagement policy names sub-for-sub offers as not allowed, and subscribers gained that way rarely watch your videos.")],
+  cta=("Want help with discovery?", "Organic YouTube promotion through niche playlists, suggested videos and web placements, from $20. No bots and no guaranteed numbers.", "promote-your-youtube-video-in-usa-and-canada", "See organic promotion on Fiverr")))
+
+GUIDES.insert(1, dict(path="/blog/advertise-youtube-channel.html", short="Advertise your YouTube channel", gig="youtube-ads",
+  title="How to Advertise Your YouTube Channel (2026 Guide)",
+  h1="How to advertise your YouTube channel: Promote, Google Ads or hiring help",
+  desc="How to advertise a YouTube channel to get subscribers, not just views: which video to run as the ad, YouTube Promote steps and goals, when to use Google Ads, budgets and how to read results.",
+  answer="<b>Short answer:</b> pick one video that already holds viewers and leads into more of your videos, then run it as an ad with YouTube Promote (in YouTube Studio under Content &gt; Promotions) or a Google Ads video campaign, with the goal set to subscribers or views. Set a small budget and end date, send paid viewers to a playlist or series, and judge the ad by subscribers and returning viewers, not by views alone.",
+  published="2027-01-01", modified="2027-01-01", date_label="1 Jan 2027",
+  body=f'''<p>You can’t advertise a channel as such: YouTube ads are always a video. So advertising a channel means choosing the right video to run as the ad, the right goal and the right place to send people afterwards. Done well, the ad brings viewers who stay for a second and third video and subscribe. This guide covers how to do that with YouTube’s own tool, with Google Ads, or by hiring help. If you’d rather start free, read <a href="/blog/promote-youtube-channel-free.html">how to promote your YouTube channel for free</a> first.</p>
+<h2>Step 1: choose the video that sells the channel</h2>
+<p>The best ad for a channel is rarely the channel trailer or your newest upload. It is the video that already does the job organically:</p>
+<ul>
+<li><b>It holds viewers.</b> Check average view duration in YouTube Analytics; ads amplify what a video already does.</li>
+<li><b>It represents the channel.</b> A viewer who likes it should like your other videos too.</li>
+<li><b>It leads somewhere.</b> It’s part of a series or playlist, and its end screen points to the next video.</li>
+</ul>
+<p>If the title, thumbnail or first seconds are weak, fix them before paying: see <a href="/blog/youtube-thumbnail-and-hook-before-ads.html">fix your thumbnail and hook before ads</a>.</p>
+<h2>Step 2: the simplest way, YouTube Promote</h2>
+<p>YouTube’s help page on <a href="{PROMOTE_MANAGE}" rel="noopener">creating and managing promotions</a> says Promote helps bring new subscribers to your channel, increase views and engagement, and get more clicks to your website. To start one:</p>
+<ol>
+<li>In YouTube Studio, select <b>Content</b>, then the <b>Promotions</b> tab, then <b>New Promotion</b>.</li>
+<li>The first time, link an existing Google Ads account or create one (billing must be set up). Only one Google Ads account can be linked to Promotions at a time.</li>
+<li>Choose a <b>goal</b>. For channel growth, pick the subscriber goal if it’s offered for your video.</li>
+<li>Choose the <b>video</b> and check the auto-filled headline and description.</li>
+<li>Set <b>targeting</b>: language, country, age, gender or interests. YouTube says the promotion is shown to people most likely to engage with your channel.</li>
+<li>Set a <b>budget and end date</b>, then select Promote.</li>
+</ol>
+<p>The video must be public or unlisted, at least 10 seconds long and meet Google’s ad policies. To show it only in certain countries, see <a href="/blog/youtube-ads-location-targeting-us-uk-canada.html">how to show YouTube ads only in the US, UK or Canada</a>.</p>
+<h2>Step 3: when to use Google Ads instead</h2>
+<p>Promote is built for speed. A Google Ads video campaign gives more control: several audiences and videos in one campaign, placements, detailed reports and conversion goals. After you <a href="{LINKYT}" rel="noopener">link your YouTube channel to Google Ads</a>, Google Ads can also <a href="{YTENGAGE}" rel="noopener">count channel subscriptions as conversions</a> and optimise a Demand Gen campaign for them; here is <a href="/blog/youtube-subscribers-as-google-ads-conversions.html">how that setup works</a>. For a side-by-side comparison, read <a href="/blog/youtube-promote-vs-google-ads.html">YouTube Promote vs Google Ads</a>.</p>
+<h2>How much to spend</h2>
+<p>There is no fixed price: you set the budget. Start with a small test on one video, run it for about a week and change nothing else on the video meanwhile, so you can see what the ad did. Then keep, adjust or stop it. What promotion costs in practice, including done-for-you packages, is in <a href="/blog/youtube-promotion-cost.html">how much it costs to promote a YouTube video</a>.</p>
+<h2>Send paid viewers somewhere</h2>
+<p>An ad view is only the start. Make sure the promoted video’s <a href="{ENDSCREEN}" rel="noopener">end screen</a> shows a subscribe element and the next video or playlist, pin a comment pointing to the series, and keep the Home tab tidy, with a trailer for new visitors, because some viewers tap your name before they subscribe.</p>
+<h2>How to read the results</h2>
+<p>Promote reports cost, impressions, views, engagement, website visits and subscribers. YouTube defines subscribers here as people who subscribed after watching at least 10 seconds of the video or clicking the promotion within the past 3 days. Three points from the same help page are worth knowing before you judge:</p>
+<ul>
+<li>Subscribers and watch time earned through Promote <b>don’t count toward YouTube Partner Program eligibility</b>.</li>
+<li>Promotion performance <b>does not affect organic recommendations</b>, either up or down.</li>
+<li>Paid viewers are new to you, so their retention and click-through rate can differ from your regular audience’s.</li>
+</ul>
+<p>So judge the ad by what it’s for: new subscribers at a cost you’re happy with, and whether those people come back for your next upload. In Analytics, paid views appear under YouTube advertising; see <a href="/blog/youtube-ad-views-in-analytics.html">what YouTube advertising views mean</a>.</p>
+<h2>Or hire someone to run it</h2>
+<p>If you don’t want to learn ad settings, a specialist can run the campaign. The rule is the same as for any promotion: real ads with a Sponsored label, no fixed numbers of views or subscribers. My <a href="/services/youtube-video-promotion.html">YouTube video promotion</a> runs Google Ads to viewers in your niche with the ad spend included (from $10 for Basic, $30 Standard, $90 Premium at the current year-end offer prices). If you want campaigns built in your own Google Ads account, see <a href="/services/google-ads-for-youtube.html">Google Ads setup for YouTube videos</a> (from $155, ad spend paid by you). Before you hire anyone, read <a href="/blog/how-to-choose-youtube-promotion-service.html">how to choose a YouTube promotion service</a>.</p>''',
+  faq=[("Can you advertise a whole YouTube channel?", "Not directly: YouTube ads always run a video. To advertise a channel, run the video that best represents it, choose a subscriber or views goal, and point its end screen to a playlist or the next video."),
+       ("How do I advertise my YouTube channel?", "Use YouTube Promote in YouTube Studio (Content, Promotions, New Promotion) or a Google Ads video campaign. Choose a goal, a video, targeting, a budget and an end date. Google Ads gives more control; Promote is quicker."),
+       ("Do subscribers from ads count for monetization?", "No. YouTube says subscribers and watch time earned through Promote don’t count toward YouTube Partner Program eligibility."),
+       ("Will advertising hurt my channel’s organic reach?", "YouTube’s help page says the performance of your promotions does not affect organic recommendations.")],
+  cta=("Want the ads run for you?", "Google Ads to viewers in your niche, ad spend included, from $10. No bots and no guaranteed numbers.", "do-top-youtube-channel-promotion", "See video promotion on Fiverr")))
+
 # Apply expanded versions (deeper guides), keeping published date and updating modified date
 from expand1 import EXPANDED as _EX1
 for _g in GUIDES:
