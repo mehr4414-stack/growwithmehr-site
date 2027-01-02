@@ -153,9 +153,9 @@ GUIDES = [
    cta=("Get your video seen in the US", "Google Ads shown only to US viewers, ad spend included, from $125.", "do-targeted-countries-youtube-promotion", "See USA promotion on Fiverr")),
 
  A(gig="organic", path="/blog/organic-youtube-promotion-what-works.html", short="Organic YouTube promotion",
-   title="Organic YouTube Promotion: What Really Works (2026)",
-   h1="Organic YouTube promotion: what really works without ads",
-   desc="Organic YouTube promotion explained: how to get real viewers without ads, how to spot fake “organic” services, and how to check the results in YouTube Analytics.",
+   title="Real Organic YouTube Promotion: What Works in 2027",
+   h1="Real organic YouTube promotion: what works without ads",
+   desc="Real organic YouTube promotion: 8 ways to get viewers without ads, how to vet an organic YouTube promotion service before you pay, and how to check the traffic in Analytics.",
    answer="<b>Short answer:</b> organic YouTube promotion means real people choosing your video without a paid ad. What works: search-friendly titles, a strong thumbnail and opening, playlists and end screens, Shorts that point to the full video, collaborations, and sharing where your audience already is. Real organic promotion shows up in YouTube Analytics as named traffic sources; bots and view exchanges break YouTube’s rules.",
    body='''<p>Organic YouTube promotion means getting real viewers to choose your video without paying for ads: through YouTube search, the home feed, suggested videos, Shorts, playlists, collaborations and the places your audience already spends time. It is slower than ads, but the work keeps paying off for as long as the video is live. This guide covers what works, how to tell real organic promotion from fake, and how to check the results yourself.</p>
 <h2>How viewers find a video without ads</h2>
@@ -178,12 +178,23 @@ GUIDES = [
 <p>Tell your existing audience before a release, use a Premiere or a scheduled upload, and be around to answer comments in the first hours. Early engagement from people who chose to watch is a good start. See <a href="/blog/youtube-premiere-music-video-release.html">how to use a YouTube Premiere</a>.</p>
 <h2>Real organic promotion vs fake “organic” services</h2>
 <p>Many services call themselves “organic” but send views from bots, view exchanges, sub-for-sub groups or hidden autoplaying players. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans views from people who didn’t choose to watch, and it says plainly that if you hire someone to promote your channel, their decisions may affect your channel: methods that break the policy can lead to content removal or a channel takedown, whether you used them or someone you hired did. Before you pay anyone, ask which methods they use and whether you will be able to see the traffic in your own Reach reports. Be wary of guaranteed numbers, very low prices for large view counts, and views that arrive with almost no watch time. For a full checklist, read <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a></p>
+<h2>How to vet an organic YouTube promotion service</h2>
+<p>If you pay someone for organic video promotion, you are paying for placement in front of real people, never for a number. Ask these questions before you order, on Fiverr or anywhere else:</p>
+<ul>
+<li><b>Which methods, exactly?</b> A real service names them: website embeds, niche playlists, suggested-video placements, social posts or communities. “Secret network” or “organic traffic from our system” is not an answer.</li>
+<li><b>Where will I see it?</b> Each real method has a row in the video’s <b>Reach</b> tab: embeds and social posts appear under <b>External</b> with the site or app named, playlists under <b>Playlists featuring this video</b>. Ask which rows you should watch.</li>
+<li><b>Is a number guaranteed?</b> A fixed count of views or subscribers for a fixed price is what YouTube’s fake engagement policy describes. Honest sellers say results depend on the video.</li>
+<li><b>What watch time should I expect?</b> Real viewers watch for a while and some drop off; views with almost no watch time are a warning sign.</li>
+<li><b>Will you need my login?</b> Organic promotion only needs the video link. Never share your Google account password.</li>
+</ul>
+<p>For the same reason, I describe my own <a href="/services/organic-youtube-promotion.html">organic YouTube promotion</a> by its methods (web embedding, content-related playlists, suggested and related video placements), with no fixed or guaranteed views or subscribers; packages are $20, $55 and $115 on Fiverr. If you want to grow a whole channel rather than one video, start with <a href="/blog/promote-youtube-channel-free.html">how to promote your YouTube channel for free</a>.</p>
 <h2>When to add ads</h2>
 <p>If you need results this week, real ads are faster. Many channels do both: organic work for long-term discovery and a small ad budget on the videos that already hold viewers. See <a href="/blog/youtube-ads-vs-organic-promotion.html">YouTube ads vs organic promotion</a>, or <a href="/services/organic-youtube-promotion.html">organic YouTube promotion through niche playlists and website embeds</a> if you want help with discovery.</p>'''.replace("{FAKE}", FAKE).replace("{REACH}", "https://support.google.com/youtube/answer/9314355"),
    faq=[("What is organic YouTube promotion?", "Getting real viewers to choose your video without paying for ads, through search, suggested videos, Shorts, playlists, collaborations, communities and your own website."),
         ("How can I tell if organic promotion is real?", "In YouTube Studio, open the video’s Insights and the Reach tab. Real promotion shows up as named traffic sources (search terms, suggested videos, playlists, external sites) with real watch time. Views with almost no watch time from sources you can’t identify are a warning sign."),
         ("Can a YouTube video grow without ads?", "Yes, through search, suggested videos, Shorts and collaborations, but it’s usually slower than ads."),
-        ("Are view exchanges allowed?", "No. YouTube’s fake engagement policy bans views from people who didn’t choose to watch, and it applies even if someone you hired used those methods.")],
+        ("Are view exchanges allowed?", "No. YouTube’s fake engagement policy bans views from people who didn’t choose to watch, and it applies even if someone you hired used those methods."),
+        ("Are organic YouTube promotion services legit?", "Some are. A legit service names its methods (embeds, playlists, social posts), needs only your video link, promises no fixed numbers, and its traffic shows up as named sources in your video’s Reach tab. A service that guarantees a number of views or subscribers for a price is describing what YouTube’s fake engagement policy bans.")],
    cta=("Want help with discovery?", "Promotion through niche-related playlists and placements, no fixed numbers.", "promote-your-youtube-video-in-usa-and-canada", "See organic promotion on Fiverr")),
 
  A(gig="google-ads", path="/blog/youtube-ads-campaign-checklist.html", short="YouTube ad campaign checklist",
@@ -577,7 +588,7 @@ for _g in GUIDES:
 _MOD = {"/blog/facebook-instagram-ads-not-converting.html": ("2026-12-31", "31 Dec 2026"),
         "/blog/google-search-ads-small-business-checklist.html": ("2026-12-30", "30 Dec 2026"),
         "/blog/facebook-business-page-checklist.html": ("2026-12-29", "29 Dec 2026"),
-        "/blog/organic-youtube-promotion-what-works.html": ("2026-12-26", "26 Dec 2026"),
+        "/blog/organic-youtube-promotion-what-works.html": ("2027-01-02", "2 Jan 2027"),
         "/blog/grow-video-podcast-on-youtube.html": ("2026-12-28", "28 Dec 2026"),
         "/blog/promote-album-or-video-series-youtube.html": ("2026-12-28", "28 Dec 2026")}
 for _g in GUIDES:

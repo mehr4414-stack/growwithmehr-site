@@ -23,9 +23,9 @@ SEO_TITLES = {
  "/blog/is-youtube-promotion-safe.html": "Is YouTube Promotion Safe? Are the Subscribers Real?",
  "/blog/youtube-promotion-cost.html": "How Much Does It Cost to Promote a YouTube Video?",
  "/blog/youtube-ads-vs-organic-promotion.html": "YouTube Ads vs Organic Promotion: Which Is Better?",
- "/blog/organic-youtube-promotion-what-works.html": "Organic YouTube Promotion: What Really Works (2026)",
+ "/blog/organic-youtube-promotion-what-works.html": "Real Organic YouTube Promotion: What Works in 2027",
  "/blog/first-1000-youtube-subscribers.html": "How to Get 1,000 YouTube Subscribers (Without Buying)",
- "/blog/how-to-promote-music-video-youtube.html": "How to Promote a Music Video on YouTube in 2026",
+ "/blog/how-to-promote-music-video-youtube.html": "How to Promote Your Music on YouTube (2027 Guide)",
  "/blog/get-us-viewers-on-youtube.html": "How to Target a US Audience on YouTube (8 Ways)",
  "/blog/youtube-ads-campaign-checklist.html": "How to Set Up a YouTube Ad Campaign: Checklist",
  "/blog/check-google-ads-conversion-tracking.html": "Is Your Google Ads Conversion Tracking Working?",
@@ -411,7 +411,7 @@ def gig_page(k):
     <div><h1>{e(p["h1"])}</h1><p class="lead">{e(p["hook"])}</p>
       <ul class="ticks">{"".join(f"<li>{e(t)}</li>" for t in p["ticks"])}</ul>
       <div class="btns"><a class="btn btn-go" href="{fv(k)}" data-gig="{g['slug']}" rel="noopener">Order from ${lowest(k)} on Fiverr</a><a class="btn btn-ghost" href="#packages">Compare packages</a></div>
-      <p class="src">{e(price_note)}. Prices checked 1 Jan 2027; Fiverr always shows the latest.</p></div>
+      <p class="src">{e(price_note)}. Prices checked 2 Jan 2027; Fiverr always shows the latest.</p></div>
     {visual(p["vis"], k)}
   </div>
 </div></section>

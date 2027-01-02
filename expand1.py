@@ -1,48 +1,53 @@
 # -*- coding: utf-8 -*-
 """Expanded bodies for gig guides (Dec 3 2026). Imported by guides.py to override shorter versions."""
-from content import FAKE, PROMOTE, AUDIENCE, TRANSLATE, LOCTARGET, REACH, RELATED
+from content import FAKE, PROMOTE, AUDIENCE, TRANSLATE, LOCTARGET, REACH, RELATED, ENDSCREEN
 YPP = "https://support.google.com/youtube/answer/72851"
 
 EXPANDED = {
 "/blog/how-to-promote-music-video-youtube.html": dict(
- body=f'''<p>A music video gets most of its chance in the first week. This plan walks through what to do before release, on release day and after, so every view you earn has somewhere to go next.</p>
-<h2>Two weeks before release</h2>
+ modified="2027-01-02", date_label="2 Jan 2027",
+ title="How to Promote Your Music on YouTube (2027 Guide)",
+ h1="How to promote your music on YouTube: a release plan for independent artists",
+ desc="Music promotion on YouTube for independent artists: set up your artist channel, premiere the video, cut Shorts, link everything, and run real music-fan ads in release week.",
+ answer="<b>Short answer:</b> to promote music on YouTube, get your releases and channel in order (an Official Artist Channel if you qualify), upload the music video early and set it as a Premiere, cut Shorts from the hook that link to the full video, connect every video with playlists and end screens, and in release week put a small ad budget behind the video for fans of your genre. Avoid anyone selling guaranteed views or streams.",
+ body=f'''<p>Most people who search for YouTube music promotion want one thing: more of the right listeners hearing a new song. YouTube gives artists free tools for that (Premieres, Shorts, playlists, end screens and, for eligible artists, an Official Artist Channel) and two paid ones (YouTube Promote and Google Ads). This guide puts them in the order that works for an independent release, with the official YouTube help page behind each step.</p>
+<h2>1. Get your artist channel in order</h2>
+<p>If your music is released through a distributor or label, you may have two YouTube presences: your own channel and an automatically created “topic” channel that holds your audio tracks. YouTube’s <a href="https://support.google.com/youtube/answer/7336634" rel="noopener">Official Artist Channel</a> (OAC) page explains that an OAC merges the subscribers from your topic channel and your existing channel into one, and that your subscribers then see your new music videos whichever of your channels they originally subscribed to. It also unlocks artist tools such as Insights for Artists, ticketing and merch.</p>
+<p>YouTube lists the requirements: a channel that belongs to a single artist or band and is focused on their music, at least one official release on YouTube delivered by a music distributor or label, compliance with YouTube’s policies, and at least one of: working with a YouTube Partner Manager, being in the YouTube Partner Program, being in a label network that works with a Partner Manager, or having your music distributed by a partner listed in YouTube’s Services Directory. You don’t apply inside YouTube Studio: you ask your label or distributor to request it. YouTube also recommends having at least one public video on the channel besides the official release. An OAC isn’t required to promote music, but it stops your audience being split across channels before you spend time or money on a release.</p>
+<h2>2. Two weeks before release: upload and set a Premiere</h2>
 <ul>
-<li><b>Finish the upload early.</b> Upload the video as private or scheduled so YouTube has processed it in full quality well before release.</li>
-<li><b>Title it the way fans search.</b> “Artist – Song (Official Music Video)” is what people type. Add featured artists in the title, not only the description.</li>
-<li><b>Write a useful description.</b> Put streaming links, credits and your socials near the top. Lyrics help fans who search a line from the chorus.</li>
-<li><b>Make a phone-first thumbnail.</b> Your face or the strongest frame, high contrast, little or no text. Check it at the size it appears on a phone.</li>
-<li><b>Prepare 3–5 Shorts.</b> Cut the hook, the chorus and one striking visual moment, each starting on its most interesting frame.</li>
-<li><b>Line up your channels.</b> Tell your mailing list, Instagram, TikTok and any community you belong to when the video drops.</li>
+<li><b>Upload early.</b> Upload the video as scheduled so it has finished processing in full quality well before release day.</li>
+<li><b>Title it the way fans search:</b> “Artist – Song (Official Music Video)”, with featured artists in the title, not only in the description. Put streaming links, credits and lyrics in the description.</li>
+<li><b>Set it as a Premiere.</b> YouTube’s <a href="https://support.google.com/youtube/answer/9080341" rel="noopener">Premieres help page</a> explains that scheduling a Premiere creates a public watch page straight away. You can share that URL, and fans can set a reminder, comment and chat before the video starts. People who set a reminder get a notification about 30 minutes before the Premiere and another when it starts. Premieres show up in search, on the home page and in recommendations like regular uploads, and the view count from the Premiere stays with the video afterwards. Premieres don’t support Shorts or output above 1080p.</li>
+<li><b>Add a trailer.</b> The watch page can play a short trailer before the Premiere, and YouTube suggests setting the Premiere as your channel trailer for the days before release.</li>
+<li><b>Prepare 3–5 Shorts</b> from the hook, the chorus and one striking visual moment.</li>
 </ul>
-<h2>Release day</h2>
+<h2>3. Release day: bring fans to one place</h2>
+<p>Share the Premiere watch page on your other platforms and mailing list, and be in the live chat when it starts. YouTube’s <a href="https://support.google.com/youtube/answer/18736733" rel="noopener">release strategy guide</a> also suggests going live just before or after the Premiere and using Live Redirect to move viewers between the stream and the Premiere. Pin a comment that asks a real question about the song and reply to early comments yourself. After the countdown, the video stays on your channel as a normal upload.</p>
+<h2>4. Shorts: how new listeners find the song</h2>
+<p>Post a different Short every few days during release month: the hook, a behind-the-scenes clip, a lyric moment, a performance take. On each one, add the music video as the <a href="{RELATED}" rel="noopener">related video</a>, which gives viewers a link to tap through to the full video. Then check which Short sends the most viewers to it and make more like that one.</p>
+<h2>5. Connect every video to the next</h2>
+<p>A new listener who watches two of your videos is far more likely to stay. Add the new video to an “Official music videos” playlist and, if it belongs to an album or era, to a playlist for that project. Use <a href="https://support.google.com/youtube/answer/6388789" rel="noopener">end screens</a>: they can appear in the last 5–20 seconds of a video (the video must be at least 25 seconds long), with up to four elements on a standard 16:9 video, including a video, a playlist and a subscribe button. YouTube notes that end screens don’t show in the YouTube Music app, so they help on YouTube itself. For multi-video releases, see <a href="/blog/promote-album-or-video-series-youtube.html">how to promote an album or video series</a>.</p>
+<h2>6. Reach people who have never heard you</h2>
 <ul>
-<li><b>Premiere it.</b> A YouTube Premiere gives fans a countdown and a live chat, so early viewers arrive together.</li>
-<li><b>Pin a comment</b> that asks a real question about the song, the story or the shoot. Reply to early comments yourself.</li>
-<li><b>Post your first Short</b> on the same day and link the full video to it.</li>
-<li><b>Add it to playlists:</b> an “Official videos” playlist and, if you have one, a playlist for the album or era.</li>
+<li><b>Communities that welcome new music:</b> genre forums, Discord servers and playlist curators who accept submissions. Follow each community’s rules and never drop links in strangers’ comments.</li>
+<li><b>Collaborations:</b> a feature, a remix or a duet with an artist whose audience overlaps yours introduces you to fans who already trust them.</li>
+<li><b>Real ads to music fans.</b> YouTube’s <a href="{PROMOTE}" rel="noopener">Promote</a> tool in YouTube Studio and Google Ads video campaigns both show your video, labelled as an ad, to people interested in your genre. A video must be public or unlisted and at least 10 seconds long to be promoted, and YouTube says subscribers and watch time from Promote don’t count toward YouTube Partner Program eligibility. For targeting ideas, see <a href="/blog/target-youtube-ads-fans-of-similar-artists.html">how to target fans of similar artists</a>.</li>
 </ul>
-<h2>Release week: get it in front of new listeners</h2>
-<p>Your existing fans watch first; growth comes from people who have never heard you. Two honest ways to reach them:</p>
+<h2>7. What not to pay for</h2>
+<p>Stay away from anyone selling a guaranteed number of views, streams or subscribers. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans artificial views, they can be removed from your count, and the policy applies even when someone you hired used those methods. A real YouTube music promotion service runs labelled ads or genuine placements and says plainly that results aren’t guaranteed. Read <a href="/blog/is-youtube-promotion-safe.html">is YouTube promotion safe?</a> before you hire anyone.</p>
+<h2>8. After release: read the data</h2>
 <ul>
-<li><b>Communities that welcome new music.</b> Genre forums, Discord servers and playlist curators who accept submissions. Follow each community’s rules and say something about the song, not just “check this out”. Never drop links in strangers’ comment sections.</li>
-<li><b>Ads targeted to music fans.</b> Release week is when paid promotion works hardest, because new viewers arrive while the song is fresh. YouTube’s own <a href="{PROMOTE}" rel="noopener">Promote</a> tool or a Google Ads campaign can show the video, labelled as an ad, to people interested in your genre or similar artists.</li>
+<li><b>Traffic sources</b> (in the video’s <a href="{REACH}" rel="noopener">Reach</a> tab) show whether viewers came from Shorts, search, suggested videos, playlists, external links or ads.</li>
+<li><b>Audience retention:</b> if many viewers leave in the first seconds, the thumbnail or opening may not match the song.</li>
+<li><b>Geography:</b> if you want US, UK or Canadian fans, check where viewers actually are; see <a href="/blog/get-us-viewers-on-youtube.html">how to get US viewers on YouTube</a>.</li>
 </ul>
-<p>Stay away from anyone selling guaranteed views or “streams”. YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a> bans artificial views, and they can be removed from your count.</p>
-<h2>Shorts strategy for songs</h2>
-<p>Shorts are how most new listeners discover a track today. Post a different Short every few days during release month: the hook, a behind-the-scenes clip, a lyric moment, a dance or reaction. Link each one to the full video, and look at which Short sends the most viewers to it.</p>
-<h2>After release: read the data</h2>
-<ul>
-<li><b>Audience retention:</b> if many viewers leave in the first seconds, the opening or thumbnail may not match the song.</li>
-<li><b>Traffic sources:</b> see whether viewers come from Shorts, search, suggested videos, external links or ads, and do more of what works.</li>
-<li><b>Geography:</b> if you want US, UK or Canadian fans, check where viewers actually are and target ads there.</li>
-</ul>
-<h2>Older songs deserve promotion too</h2>
-<p>A track doesn’t expire after release week. Promote older videos when you play a show, when a song fits a season, or to warm up an audience before your next release. Related: <a href="/blog/promote-album-or-video-series-youtube.html">promoting an album or series</a> and <a href="/blog/youtube-promotion-cost.html">what promotion costs</a>. If you’d like it handled for you, see <a href="/services/music-video-promotion.html">YouTube music promotion</a> with ad spend included.</p>''',
- faq=[("When should I promote a music video?", "Release week is ideal because new viewers arrive while the song is fresh, but older videos can be promoted any time, for example before a show or your next release."),
-      ("Can explicit music videos be promoted with ads?", "It depends on Google’s ad policies; explicit content can limit where ads show or stop them running."),
-      ("Is buying views for a music video safe?", "No. Artificial views break YouTube’s fake engagement policy and can be removed from your count."),
-      ("Should I use Premieres?", "Premieres give fans a countdown and live chat, which brings early viewers together on release day.")]),
+<p>Older songs can be promoted too: before a show, when a track fits a season, or to warm up an audience before your next single. See <a href="/blog/youtube-premiere-music-video-release.html">YouTube Premieres for a music video</a> and <a href="/blog/youtube-promotion-cost.html">what YouTube promotion costs</a>. If you’d like the ads handled for you, my <a href="/services/music-video-promotion.html">YouTube music promotion service</a> runs Google Ads to music lovers with the ad spend included ($15 Basic, $60 Standard, $145 Premium on Fiverr), with no fixed numbers promised.</p>''',
+ faq=[("How do I promote my music on YouTube for free?", "Set the music video as a Premiere and share its watch page, cut Shorts from the hook with the video as their related video, add it to playlists and end screens, collaborate with artists whose fans overlap yours, and share it in communities that welcome new music."),
+      ("How do I get an Official Artist Channel?", "Ask your label or distributor to request it. YouTube requires a single-artist channel focused on your music, at least one official release delivered by a distributor or label, compliance with its policies, and one of several partner conditions such as being in the YouTube Partner Program."),
+      ("When should I promote a music video?", "Release week is ideal because new listeners arrive while the song is fresh, but older videos can be promoted any time, for example before a show or your next release."),
+      ("Is buying views for a music video safe?", "No. Artificial views break YouTube’s fake engagement policy and can be removed from your count, even if someone you hired bought them."),
+      ("Can explicit music videos be promoted with ads?", "It depends on Google’s ad policies; explicit content can limit where ads show or stop them running.")]),
 
 "/blog/first-1000-youtube-subscribers.html": dict(
  modified="2026-12-28", date_label="28 Dec 2026",
@@ -119,7 +124,7 @@ EXPANDED = {
       ("How do I target a US audience on YouTube Shorts?", "Use American English in the Short’s title, sounds that fit your niche and are popular in the US, link each Short to a related long video, and if you advertise, promote the Short with YouTube Promote or Google Ads with the location set to the United States."),
       ("Is it safe to buy US views?", "Bought views break YouTube’s fake engagement policy and can be removed. Real ads targeted to the United States are allowed and show as advertising traffic in your Analytics.")]),
 "/blog/shorts-views-but-no-subscribers.html": dict(
- modified="2026-12-26", date_label="26 Dec 2026",
+ modified="2027-01-02", date_label="2 Jan 2027",
  title="YouTube Shorts Views but No Subscribers? 7 Fixes",
  desc="Getting views on YouTube Shorts but not subscribers? Find which Shorts win subscribers in Analytics, then fix your series, endings, related video and channel page.",
  answer="<b>Short answer:</b> Shorts are watched fast in a feed, so viewers only subscribe when they can tell more of the same is coming. Find the Shorts that already gain subscribers in YouTube Analytics, turn them into a recognisable series, end each one with a reason to follow, link a related long video, and make your channel page match the promise.",
@@ -146,11 +151,20 @@ EXPANDED = {
 <p>Subscribing only makes sense if new videos will keep arriving. You don’t need to post daily, but a steady, realistic schedule for each series gives returning viewers something to come back to.</p>
 <h2>Fix 7: if you advertise, target your niche, never buy subscribers</h2>
 <p>Paid promotion can put a Short in front of people interested in your topic, which helps when your organic reach is going to the wrong crowd. YouTube’s <a href="{PROMOTE}" rel="noopener">Promote tool</a> and Google Ads both label these as ads. Bought subscribers or views are a different thing: they break YouTube’s <a href="{FAKE}" rel="noopener">fake engagement policy</a>, can be removed, and the accounts never watch your next video anyway. For a side-by-side comparison, read the <a href="/blog/youtube-shorts-promotion-guide.html">YouTube Shorts promotion guide: organic vs paid</a>.</p>
+<h2>Getting views but not subscribers on long videos too?</h2>
+<p>The same idea applies to regular videos: people subscribe when they expect more of what they just watched. Three places to check:</p>
+<ul>
+<li><b>Where subscribers come from.</b> The <a href="https://support.google.com/youtube/answer/9717879" rel="noopener">Subscription source</a> report shows where viewers were when they subscribed. If almost nobody subscribes from a watch page, the video ends without pointing anywhere.</li>
+<li><b>The end screen.</b> YouTube’s <a href="{ENDSCREEN}" rel="noopener">end screens</a> can appear in the last 5–20 seconds of a video that is at least 25 seconds long, with up to four elements on a standard 16:9 video, including a subscribe element and a video or playlist. Say out loud what the next video is, and put that video in the end screen next to the subscribe button. End screens aren’t available on videos set as made for kids.</li>
+<li><b>Which videos bring the views.</b> A video that ranks for a broad, one-off question can draw many viewers who never need a second video. Compare subscribers gained per video in the <b>Content</b> tab and make more of the topics that convert, not just the ones that get views.</li>
+</ul>
+<p>For a step-by-step plan from zero, see <a href="/blog/first-1000-youtube-subscribers.html">how to get your first 1,000 subscribers</a>; for channel-level changes (trailer, Home sections, playlists), see <a href="/blog/promote-youtube-channel-free.html">how to promote your YouTube channel for free</a>.</p>
 <h2>Check again after two weeks</h2>
 <p>Post several Shorts in your chosen series, then go back to the Content tab. Compare subscribers gained per Short with your old average. Keep the series that converts, drop the one that doesn’t, and repeat. For more organic ideas, see <a href="/blog/how-to-promote-youtube-shorts-2026/">how to promote YouTube Shorts in 2026</a> and <a href="/blog/first-1000-youtube-subscribers.html">how to get your first 1,000 subscribers</a>.</p>''',
  faq=[("Why am I getting views but not subscribers on YouTube Shorts?", "Shorts are watched quickly in a feed, and many viewers watch one video and swipe on. Give them a reason to subscribe by showing that more of the same is coming: use a clear series, an ending that says what is next, a related long video and a channel page that matches."),
       ("How do I see which Shorts bring subscribers?", "In YouTube Studio, open Analytics, then the Content tab. The Subscribers report shows subscribers gained by content type, and the Shorts view shows how each Short did on subscribers compared with your typical performance."),
       ("Should I stop making Shorts if they don't bring subscribers?", "No. Make them part of a consistent series, aim the hook at your niche and link each one to a related long video, then keep the formats that convert."),
+      ("I am getting views but not subscribers on my long videos. Why?", "Usually the video answers a one-off question or ends without pointing to more. Check the Subscription source report, add an end screen with a subscribe element and your next video or playlist, and make more of the topics that gain subscribers per view."),
       ("Can I buy subscribers to fix the problem?", "No. Bought subscribers break YouTube's fake engagement policy and can be removed. Real ads targeted to your niche are allowed and show as advertising in your analytics.")],
 ),
 }
